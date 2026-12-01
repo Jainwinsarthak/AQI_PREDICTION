@@ -1510,6 +1510,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Tripura,Agartala,PM10,100,Satisfactory
 2026-11-28,Tripura,Agartala,PM10,70,Satisfactory
 2026-11-29,Tripura,Agartala,PM10,93,Satisfactory
+2026-12-01,Tripura,Agartala,PM10,92,Satisfactory
 2022-04-01,Uttar Pradesh,Agra,PM10,150,Moderate
 2022-04-02,Uttar Pradesh,Agra,"O3,PM2.5,PM10",137,Moderate
 2022-04-03,Uttar Pradesh,Agra,PM10,106,Moderate
@@ -3206,6 +3207,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Uttar Pradesh,Agra,PM2.5 PM10,142,Moderate
 2026-11-28,Uttar Pradesh,Agra,PM2.5 PM10,156,Moderate
 2026-11-29,Uttar Pradesh,Agra,PM2.5 PM10,173,Moderate
+2026-12-01,Uttar Pradesh,Agra,PM10,144,Moderate
 2022-04-01,Gujarat,Ahmedabad,"PM2.5,PM10",242,Poor
 2022-04-02,Gujarat,Ahmedabad,"PM2.5,PM10",259,Poor
 2022-04-03,Gujarat,Ahmedabad,PM2.5,202,Poor
@@ -4892,6 +4894,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Gujarat,Ahmedabad,PM10 NO2,117,Moderate
 2026-11-28,Gujarat,Ahmedabad,PM10,122,Moderate
 2026-11-29,Gujarat,Ahmedabad,PM10,108,Moderate
+2026-12-01,Gujarat,Ahmedabad,PM10,114,Moderate
 2024-03-01,Maharashtra,Ahmednagar,PM10,144,Moderate
 2024-03-02,Maharashtra,Ahmednagar,PM10,109,Moderate
 2024-03-03,Maharashtra,Ahmednagar,O3,63,Satisfactory
@@ -5781,6 +5784,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-26,Maharashtra,Ahmednagar,PM10,99,Satisfactory
 2026-11-27,Maharashtra,Ahmednagar,PM10,93,Satisfactory
 2026-11-28,Maharashtra,Ahmednagar,PM10,101,Moderate
+2026-12-01,Maharashtra,Ahmednagar,PM10,99,Satisfactory
 2022-04-01,Mizoram,Aizawl,O3,90,Satisfactory
 2022-04-02,Mizoram,Aizawl,PM10,73,Satisfactory
 2022-04-03,Mizoram,Aizawl,O3,91,Satisfactory
@@ -7168,6 +7172,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Mizoram,Aizawl,PM10,26,Good
 2026-11-28,Mizoram,Aizawl,PM10,24,Good
 2026-11-29,Mizoram,Aizawl,PM10,13,Good
+2026-12-01,Mizoram,Aizawl,PM10,16,Good
 2022-04-01,Rajasthan,Ajmer,PM10,103,Moderate
 2022-04-02,Rajasthan,Ajmer,PM10,106,Moderate
 2022-04-03,Rajasthan,Ajmer,PM10,111,Moderate
@@ -8777,6 +8782,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Rajasthan,Ajmer,PM10,109,Moderate
 2026-11-28,Rajasthan,Ajmer,O3,92,Satisfactory
 2026-11-29,Rajasthan,Ajmer,PM2.5,103,Moderate
+2026-12-01,Rajasthan,Ajmer,PM2.5,194,Moderate
 2023-06-13,Maharashtra,Akola,PM10,73,Satisfactory
 2023-06-14,Maharashtra,Akola,PM10,78,Satisfactory
 2023-06-15,Maharashtra,Akola,PM10,92,Satisfactory
@@ -10012,6 +10018,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Maharashtra,Akola,PM10,98,Satisfactory
 2026-11-28,Maharashtra,Akola,PM10,86,Satisfactory
 2026-11-29,Maharashtra,Akola,PM10,91,Satisfactory
+2026-12-01,Maharashtra,Akola,PM10,103,Moderate
 2022-04-01,Rajasthan,Alwar,PM10,101,Moderate
 2022-04-02,Rajasthan,Alwar,PM10,88,Satisfactory
 2022-04-03,Rajasthan,Alwar,PM10,119,Moderate
@@ -11668,6 +11675,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Rajasthan,Alwar,PM2.5,129,Moderate
 2026-11-28,Rajasthan,Alwar,PM2.5,130,Moderate
 2026-11-29,Rajasthan,Alwar,PM2.5,244,Poor
+2026-12-01,Rajasthan,Alwar,PM2.5,256,Poor
 2022-04-01,Andhra Pradesh,Amaravati,O3,44,Good
 2022-04-02,Andhra Pradesh,Amaravati,O3,42,Good
 2022-04-03,Andhra Pradesh,Amaravati,O3,37,Good
@@ -14548,6 +14556,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Haryana,Ambala,PM2.5,187,Moderate
 2026-11-28,Haryana,Ambala,PM2.5,191,Moderate
 2026-11-29,Haryana,Ambala,PM2.5,154,Moderate
+2026-12-01,Haryana,Ambala,PM2.5,155,Moderate
 2026-07-01,,Ambernath,PM2.5,22,Good
 2026-07-02,,Ambernath,PM2.5,23,Good
 2026-07-03,Maharashtra,Ambernath,NO2,25,Good
@@ -14684,6 +14693,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Maharashtra,Ambernath,PM10,111,Moderate
 2026-11-28,Maharashtra,Ambernath,PM10,181,Moderate
 2026-11-29,Maharashtra,Ambernath,PM10,125,Moderate
+2026-12-01,Maharashtra,Ambernath,PM10,111,Moderate
 2023-06-01,Maharashtra,Amravati,PM10,112,Moderate
 2023-06-02,Maharashtra,Amravati,PM10,108,Moderate
 2023-06-03,Maharashtra,Amravati,PM10,108,Moderate
@@ -15943,6 +15953,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Maharashtra,Amravati,PM10,121,Moderate
 2026-11-28,Maharashtra,Amravati,PM10,111,Moderate
 2026-11-29,Maharashtra,Amravati,PM10,131,Moderate
+2026-12-01,Maharashtra,Amravati,PM10,140,Moderate
 2022-04-01,Punjab,Amritsar,PM10,101,Moderate
 2022-04-02,Punjab,Amritsar,PM10,116,Moderate
 2022-04-03,Punjab,Amritsar,PM10,97,Satisfactory
@@ -17535,6 +17546,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Punjab,Amritsar,PM2.5,179,Moderate
 2026-11-28,Punjab,Amritsar,PM2.5,167,Moderate
 2026-11-29,Punjab,Amritsar,PM2.5,165,Moderate
+2026-12-01,Punjab,Amritsar,PM10,155,Moderate
 2022-08-27,Andhra Pradesh,Anantapur,PM2.5,42,Good
 2022-08-28,Andhra Pradesh,Anantapur,PM2.5,44,Good
 2022-08-29,Andhra Pradesh,Anantapur,PM10,56,Satisfactory
@@ -18829,6 +18841,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Andhra Pradesh,Anantapur,PM10,77,Satisfactory
 2026-11-28,Andhra Pradesh,Anantapur,PM10,71,Satisfactory
 2026-11-29,Andhra Pradesh,Anantapur,PM10,76,Satisfactory
+2026-12-01,Andhra Pradesh,Anantapur,PM10,72,Satisfactory
 2023-10-26,Odisha,Angul,O3,163,Moderate
 2023-10-27,Odisha,Angul,PM2.5,228,Poor
 2023-10-28,Odisha,Angul,PM2.5,187,Moderate
@@ -19891,6 +19904,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Odisha,Angul,PM2.5,101,Moderate
 2026-11-28,Odisha,Angul,PM10,94,Satisfactory
 2026-11-29,Odisha,Angul,PM10,87,Satisfactory
+2026-12-01,Odisha,Angul,PM10,85,Satisfactory
 2022-04-01,Gujarat,Ankleshwar,PM2.5,223,Poor
 2022-04-02,Gujarat,Ankleshwar,PM2.5,226,Poor
 2022-04-03,Gujarat,Ankleshwar,PM2.5,144,Moderate
@@ -21340,6 +21354,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Gujarat,Ankleshwar,PM2.5,149,Moderate
 2026-11-28,Gujarat,Ankleshwar,PM2.5,171,Moderate
 2026-11-29,Gujarat,Ankleshwar,PM2.5,170,Moderate
+2026-12-01,Gujarat,Ankleshwar,PM2.5,175,Moderate
 2026-10-10,,Anpara,PM10,60,Satisfactory
 2026-10-11,,Anpara,PM10,59,Satisfactory
 2026-10-14,,Anpara,PM2.5,73,Satisfactory
@@ -21375,6 +21390,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,,Anpara,PM2.5,318,Very Poor
 2026-11-28,,Anpara,PM2.5,307,Very Poor
 2026-11-29,,Anpara,PM2.5,291,Poor
+2026-12-01,,Anpara,PM2.5,267,Poor
 2022-04-02,Bihar,Araria,PM10,71,Satisfactory
 2022-04-05,Bihar,Araria,PM2.5,112,Moderate
 2022-04-06,Bihar,Araria,PM2.5,150,Moderate
@@ -22715,6 +22731,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Bihar,Araria,PM2.5,229,Poor
 2026-11-28,Bihar,Araria,PM2.5,169,Moderate
 2026-11-29,Bihar,Araria,PM10,132,Moderate
+2026-12-01,Bihar,Araria,PM2.5,175,Moderate
 2022-12-21,Tamil Nadu,Ariyalur,CO,157,Moderate
 2022-12-22,Tamil Nadu,Ariyalur,CO,146,Moderate
 2022-12-23,Tamil Nadu,Ariyalur,PM2.5,148,Moderate
@@ -24898,6 +24915,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Bihar,Arrah,PM2.5,143,Moderate
 2026-11-28,Bihar,Arrah,PM2.5,161,Moderate
 2026-11-29,Bihar,Arrah,PM2.5,198,Moderate
+2026-12-01,Bihar,Arrah,PM2.5,141,Moderate
 2022-04-01,West Bengal,Asansol,PM10,119,Moderate
 2022-04-02,West Bengal,Asansol,PM10,90,Satisfactory
 2022-04-03,West Bengal,Asansol,PM10,84,Satisfactory
@@ -26530,6 +26548,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,West Bengal,Asansol,PM2.5,143,Moderate
 2026-11-28,West Bengal,Asansol,PM2.5,113,Moderate
 2026-11-29,West Bengal,Asansol,PM2.5,107,Moderate
+2026-12-01,West Bengal,Asansol,PM2.5,80,Satisfactory
 2022-04-01,Bihar,Aurangabad,PM10,312,Very Poor
 2022-04-02,Maharashtra,Aurangabad,PM10,117,Moderate
 2022-04-03,Bihar,Aurangabad,PM10,317,Very Poor
@@ -27705,6 +27724,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Bihar,Aurangabad (Bihar),PM10,120,Moderate
 2026-11-28,Bihar,Aurangabad (Bihar),PM2.5,133,Moderate
 2026-11-29,Bihar,Aurangabad (Bihar),PM10,135,Moderate
+2026-12-01,Bihar,Aurangabad (Bihar),PM10,114,Moderate
 2026-06-30,Maharashtra,Aurangabad (Maharashtra),PM2.5 PM10,48,Good
 2026-07-01,,Aurangabad (Maharashtra),PM2.5 PM10,41,Good
 2026-07-02,,Aurangabad (Maharashtra),PM10,41,Good
@@ -27851,6 +27871,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Maharashtra,Aurangabad (Maharashtra),PM10,112,Moderate
 2026-11-28,Maharashtra,Aurangabad (Maharashtra),PM10,115,Moderate
 2026-11-29,Maharashtra,Aurangabad (Maharashtra),PM2.5 PM10,131,Moderate
+2026-12-01,Maharashtra,Aurangabad (Maharashtra),UNKNOWN,122,Moderate
 2022-04-01,Himachal Pradesh,Baddi,PM10,182,Moderate
 2022-04-02,Himachal Pradesh,Baddi,PM10,130,Moderate
 2022-04-03,Himachal Pradesh,Baddi,PM10,111,Moderate
@@ -29476,6 +29497,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Himachal Pradesh,Baddi,PM2.5,184,Moderate
 2026-11-28,Himachal Pradesh,Baddi,PM2.5,235,Poor
 2026-11-29,Himachal Pradesh,Baddi,PM2.5,227,Poor
+2026-12-01,Himachal Pradesh,Baddi,PM2.5,191,Moderate
 2023-06-17,Maharashtra,Badlapur,PM10,47,Good
 2023-06-18,Maharashtra,Badlapur,PM10,66,Satisfactory
 2023-06-19,Maharashtra,Badlapur,PM10,88,Satisfactory
@@ -33553,6 +33575,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Uttar Pradesh,Baghpat,PM2.5,227,Poor
 2026-11-28,Uttar Pradesh,Baghpat,PM2.5,266,Poor
 2026-11-29,Uttar Pradesh,Baghpat,PM2.5,191,Moderate
+2026-12-01,Uttar Pradesh,Baghpat,PM2.5,165,Moderate
 2022-04-01,Haryana,Bahadurgarh,PM2.5,226,Poor
 2022-04-02,Haryana,Bahadurgarh,PM2.5,224,Poor
 2022-04-03,Haryana,Bahadurgarh,PM10,254,Poor
@@ -34852,6 +34875,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Haryana,Bahadurgarh,PM2.5,221,Poor
 2026-11-28,Haryana,Bahadurgarh,PM2.5,277,Poor
 2026-11-29,Haryana,Bahadurgarh,PM2.5,273,Poor
+2026-12-01,Haryana,Bahadurgarh,PM10,216,Poor
 2023-10-24,Odisha,Balasore,O3,38,Good
 2023-10-25,Odisha,Balasore,O3,68,Satisfactory
 2023-10-26,Odisha,Balasore,PM10,103,Moderate
@@ -35934,6 +35958,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Odisha,Balasore,PM2.5,135,Moderate
 2026-11-28,Odisha,Balasore,PM2.5,118,Moderate
 2026-11-29,Odisha,Balasore,PM2.5,82,Satisfactory
+2026-12-01,Odisha,Balasore,PM10,77,Satisfactory
 2022-04-01,Haryana,Ballabgarh,PM10,262,Poor
 2022-04-02,Haryana,Ballabgarh,PM10,204,Poor
 2022-04-03,Haryana,Ballabgarh,PM10,121,Moderate
@@ -37249,6 +37274,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Haryana,Ballabgarh,PM10,349,Very Poor
 2026-11-28,Haryana,Ballabgarh,PM10,333,Very Poor
 2026-11-29,Haryana,Ballabgarh,PM10,253,Poor
+2026-12-01,Haryana,Ballabgarh,PM10,291,Poor
 2023-03-15,Rajasthan,Banswara,PM10,115,Moderate
 2023-03-16,Rajasthan,Banswara,O3,111,Moderate
 2023-03-17,Rajasthan,Banswara,O3,110,Moderate
@@ -38527,6 +38553,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Rajasthan,Banswara,O3,132,Moderate
 2026-11-28,Rajasthan,Banswara,O3,125,Moderate
 2026-11-29,Rajasthan,Banswara,O3,122,Moderate
+2026-12-01,Rajasthan,Banswara,O3,142,Moderate
 2023-06-20,Rajasthan,Baran,PM10,89,Satisfactory
 2023-06-21,Rajasthan,Baran,PM2.5,85,Satisfactory
 2023-06-22,Rajasthan,Baran,PM10,80,Satisfactory
@@ -39725,6 +39752,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Rajasthan,Baran,O3,142,Moderate
 2026-11-28,Rajasthan,Baran,O3,134,Moderate
 2026-11-29,Rajasthan,Baran,O3,153,Moderate
+2026-12-01,Rajasthan,Baran,PM2.5,249,Poor
 2026-08-14,,Baraut,PM2.5,220,Poor
 2026-08-15,,Baraut,CO,94,Satisfactory
 2026-08-16,,Baraut,PM2.5,130,Moderate
@@ -39803,6 +39831,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-26,,Baraut,PM2.5,268,Poor
 2026-11-28,,Baraut,PM2.5,250,Poor
 2026-11-29,,Baraut,PM2.5,181,Moderate
+2026-12-01,,Baraut,PM2.5,211,Poor
 2023-11-03,Odisha,Barbil,PM10,122,Moderate
 2023-11-04,Odisha,Barbil,PM10,89,Satisfactory
 2023-11-05,Odisha,Barbil,PM10,93,Satisfactory
@@ -40882,6 +40911,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Odisha,Barbil,PM10,83,Satisfactory
 2026-11-28,Odisha,Barbil,PM2.5,77,Satisfactory
 2026-11-29,Odisha,Barbil,PM10,69,Satisfactory
+2026-12-01,Odisha,Barbil,PM10,75,Satisfactory
 2022-06-03,Uttar Pradesh,Bareilly,PM10,208,Poor
 2022-06-04,Uttar Pradesh,Bareilly,PM10,153,Moderate
 2022-06-05,Uttar Pradesh,Bareilly,PM10,158,Moderate
@@ -42465,6 +42495,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Uttar Pradesh,Bareilly,CO,78,Satisfactory
 2026-11-28,Uttar Pradesh,Bareilly,PM10,69,Satisfactory
 2026-11-29,Uttar Pradesh,Bareilly,PM10,69,Satisfactory
+2026-12-01,Uttar Pradesh,Bareilly,PM10,81,Satisfactory
 2022-11-27,Odisha,Baripada,PM10,143,Moderate
 2022-11-28,Odisha,Baripada,PM2.5,199,Moderate
 2022-11-29,Odisha,Baripada,PM2.5,218,Poor
@@ -43798,6 +43829,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-26,Odisha,Baripada,PM2.5,137,Moderate
 2026-11-27,Odisha,Baripada,PM2.5,144,Moderate
 2026-11-28,Odisha,Baripada,PM2.5,140,Moderate
+2026-12-01,Odisha,Baripada,PM10,102,Moderate
 2023-03-13,Rajasthan,Barmer,O3,147,Moderate
 2023-03-14,Rajasthan,Barmer,O3,192,Moderate
 2023-03-15,Rajasthan,Barmer,O3,179,Moderate
@@ -45113,6 +45145,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Rajasthan,Barmer,O3,156,Moderate
 2026-11-28,Rajasthan,Barmer,O3,134,Moderate
 2026-11-29,Rajasthan,Barmer,O3,112,Moderate
+2026-12-01,Rajasthan,Barmer,O3,109,Moderate
 2023-12-02,West Bengal,Barrackpore,PM2.5,224,Poor
 2023-12-03,West Bengal,Barrackpore,PM2.5,320,Very Poor
 2023-12-05,West Bengal,Barrackpore,PM2.5,210,Poor
@@ -46125,6 +46158,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,West Bengal,Barrackpore,PM10,96,Satisfactory
 2026-11-28,West Bengal,Barrackpore,CO,80,Satisfactory
 2026-11-29,West Bengal,Barrackpore,CO,75,Satisfactory
+2026-12-01,West Bengal,Barrackpore,CO,82,Satisfactory
 2022-04-01,Punjab,Bathinda,PM10,60,Satisfactory
 2022-04-02,Punjab,Bathinda,PM10,74,Satisfactory
 2022-04-03,Punjab,Bathinda,PM10,87,Satisfactory
@@ -47618,6 +47652,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Punjab,Bathinda,PM2.5,188,Moderate
 2026-11-28,Punjab,Bathinda,PM2.5,211,Poor
 2026-11-29,Punjab,Bathinda,PM2.5,296,Poor
+2026-12-01,Punjab,Bathinda,PM2.5,143,Moderate
 2026-06-30,Maharashtra,Beed,PM10,57,Satisfactory
 2026-07-01,,Beed,PM10,33,Good
 2026-07-02,,Beed,PM10,42,Good
@@ -47759,6 +47794,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Maharashtra,Beed,PM10,87,Satisfactory
 2026-11-28,Maharashtra,Beed,PM10,80,Satisfactory
 2026-11-29,Maharashtra,Beed,O3,73,Satisfactory
+2026-12-01,Maharashtra,Beed,PM10,79,Satisfactory
 2022-04-05,Bihar,Begusarai,PM2.5,197,Moderate
 2022-04-07,Bihar,Begusarai,PM10,177,Moderate
 2022-04-08,Bihar,Begusarai,PM10,119,Moderate
@@ -48846,6 +48882,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-26,Bihar,Begusarai,PM2.5,105,Moderate
 2026-11-27,Bihar,Begusarai,PM2.5,110,Moderate
 2026-11-29,Bihar,Begusarai,PM2.5,94,Satisfactory
+2026-12-01,Bihar,Begusarai,PM10,77,Satisfactory
 2023-06-20,Maharashtra,Belapur,PM10,78,Satisfactory
 2023-06-21,Maharashtra,Belapur,PM10,83,Satisfactory
 2023-06-22,Maharashtra,Belapur,PM10,73,Satisfactory
@@ -50002,6 +50039,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Maharashtra,Belapur,PM10,139,Moderate
 2026-11-28,Maharashtra,Belapur,PM10,133,Moderate
 2026-11-29,Maharashtra,Belapur,PM10,129,Moderate
+2026-12-01,Maharashtra,Belapur,PM10,136,Moderate
 2022-08-09,Karnataka,Belgaum,CO,46,Good
 2022-08-10,Karnataka,Belgaum,PM10,50,Good
 2022-08-11,Karnataka,Belgaum,CO,45,Good
@@ -51032,6 +51070,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-18,Karnataka,Belgaum,PM10,87,Satisfactory
 2026-11-20,Karnataka,Belgaum,PM10,92,Satisfactory
 2026-11-26,Karnataka,Belgaum,PM10,65,Satisfactory
+2026-12-01,Karnataka,Belgaum,PM10,92,Satisfactory
 2022-04-01,Karnataka,Bengaluru,"PM2.5,PM10,CO",97,Satisfactory
 2022-04-02,Karnataka,Bengaluru,"PM2.5,PM10,CO",91,Satisfactory
 2022-04-03,Karnataka,Bengaluru,"PM2.5,PM10,CO",104,Moderate
@@ -52719,6 +52758,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Karnataka,Bengaluru,PM10 CO,69,Satisfactory
 2026-11-28,Karnataka,Bengaluru,PM10,76,Satisfactory
 2026-11-29,Karnataka,Bengaluru,PM10,95,Satisfactory
+2026-12-01,Karnataka,Bengaluru,UNKNOWN,109,Moderate
 2022-04-03,Bihar,Bettiah,PM10,138,Moderate
 2022-04-04,Bihar,Bettiah,PM10,145,Moderate
 2022-04-05,Bihar,Bettiah,PM2.5,244,Poor
@@ -55552,6 +55592,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Bihar,Bhagalpur,PM2.5,187,Moderate
 2026-11-28,Bihar,Bhagalpur,PM2.5,180,Moderate
 2026-11-29,Bihar,Bhagalpur,PM2.5 PM10,106,Moderate
+2026-12-01,Bihar,Bhagalpur,PM10,91,Satisfactory
 2023-02-02,Rajasthan,Bharatpur,PM2.5,140,Moderate
 2023-02-03,Rajasthan,Bharatpur,PM2.5,151,Moderate
 2023-02-04,Rajasthan,Bharatpur,PM2.5,190,Moderate
@@ -56899,6 +56940,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Rajasthan,Bharatpur,PM10,220,Poor
 2026-11-28,Rajasthan,Bharatpur,PM10,155,Moderate
 2026-11-29,Rajasthan,Bharatpur,PM2.5,230,Poor
+2026-12-01,Rajasthan,Bharatpur,PM2.5,191,Moderate
 2026-06-30,Gujarat,Bhavnagar,PM10,88,Satisfactory
 2026-07-01,,Bhavnagar,PM10,123,Moderate
 2026-07-02,,Bhavnagar,CO,81,Satisfactory
@@ -57046,6 +57088,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-26,Gujarat,Bhavnagar,PM10,117,Moderate
 2026-11-28,Gujarat,Bhavnagar,PM10,114,Moderate
 2026-11-29,Gujarat,Bhavnagar,PM10,105,Moderate
+2026-12-01,Gujarat,Bhavnagar,PM10,102,Moderate
 2022-06-28,Chhattisgarh,Bhilai,NO2,25,Good
 2022-08-19,Chhattisgarh,Bhilai,NO2,25,Good
 2022-08-20,Chhattisgarh,Bhilai,CO,22,Good
@@ -58474,6 +58517,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Chhattisgarh,Bhilai,PM10,72,Satisfactory
 2026-11-28,Chhattisgarh,Bhilai,PM2.5 PM10,75,Satisfactory
 2026-11-29,Chhattisgarh,Bhilai,PM2.5 PM10,84,Satisfactory
+2026-12-01,Chhattisgarh,Bhilai,PM2.5 PM10,63,Satisfactory
 2023-05-16,Rajasthan,Bhilwara,PM10,144,Moderate
 2023-05-17,Rajasthan,Bhilwara,PM10,75,Satisfactory
 2023-05-18,Rajasthan,Bhilwara,PM10,88,Satisfactory
@@ -59639,6 +59683,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Rajasthan,Bhilwara,O3,119,Moderate
 2026-11-28,Rajasthan,Bhilwara,PM10,99,Satisfactory
 2026-11-29,Rajasthan,Bhilwara,O3,154,Moderate
+2026-12-01,Rajasthan,Bhilwara,PM2.5,198,Moderate
 2022-04-01,Rajasthan,Bhiwadi,PM2.5,258,Poor
 2022-04-02,Rajasthan,Bhiwadi,PM2.5,261,Poor
 2022-04-03,Rajasthan,Bhiwadi,PM2.5,248,Poor
@@ -61297,6 +61342,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Rajasthan,Bhiwadi,PM10,252,Poor
 2026-11-28,Rajasthan,Bhiwadi,PM2.5,296,Poor
 2026-11-29,Rajasthan,Bhiwadi,PM10,335,Very Poor
+2026-12-01,Rajasthan,Bhiwadi,PM10,299,Poor
 2023-06-21,Maharashtra,Bhiwandi,PM10,70,Satisfactory
 2023-06-22,Maharashtra,Bhiwandi,PM10,65,Satisfactory
 2023-06-23,Maharashtra,Bhiwandi,PM10,62,Satisfactory
@@ -62433,6 +62479,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Maharashtra,Bhiwandi,PM2.5,175,Moderate
 2026-11-28,Maharashtra,Bhiwandi,PM2.5,174,Moderate
 2026-11-29,Maharashtra,Bhiwandi,PM2.5,125,Moderate
+2026-12-01,Maharashtra,Bhiwandi,PM2.5,114,Moderate
 2022-04-01,Haryana,Bhiwani,PM2.5,161,Moderate
 2022-04-02,Haryana,Bhiwani,PM2.5,170,Moderate
 2022-04-03,Haryana,Bhiwani,PM2.5,183,Moderate
@@ -63748,6 +63795,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Haryana,Bhiwani,PM2.5,233,Poor
 2026-11-28,Haryana,Bhiwani,PM2.5,255,Poor
 2026-11-29,Haryana,Bhiwani,PM2.5,284,Poor
+2026-12-01,Haryana,Bhiwani,PM2.5,289,Poor
 2022-04-01,Madhya Pradesh,Bhopal,O3,133,Moderate
 2022-04-02,Madhya Pradesh,Bhopal,O3,197,Moderate
 2022-04-03,Madhya Pradesh,Bhopal,O3,165,Moderate
@@ -65416,6 +65464,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Madhya Pradesh,Bhopal,PM2.5 PM10,175,Moderate
 2026-11-28,Madhya Pradesh,Bhopal,UNKNOWN,151,Moderate
 2026-11-29,Madhya Pradesh,Bhopal,UNKNOWN,163,Moderate
+2026-12-01,Madhya Pradesh,Bhopal,PM2.5,230,Poor
 2023-11-02,Odisha,Bhubaneswar,PM10,93,Satisfactory
 2023-11-03,Odisha,Bhubaneswar,CO,64,Satisfactory
 2023-11-04,Odisha,Bhubaneswar,CO,84,Satisfactory
@@ -66474,6 +66523,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Odisha,Bhubaneswar,PM2.5,152,Moderate
 2026-11-28,Odisha,Bhubaneswar,PM2.5,149,Moderate
 2026-11-29,Odisha,Bhubaneswar,PM2.5,100,Satisfactory
+2026-12-01,Odisha,Bhubaneswar,PM10,91,Satisfactory
 2022-04-03,Karnataka,Bidar,PM10,96,Satisfactory
 2022-04-05,Karnataka,Bidar,PM10,100,Satisfactory
 2022-04-06,Karnataka,Bidar,PM10,86,Satisfactory
@@ -69568,6 +69618,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Rajasthan,Bikaner,PM10,225,Poor
 2026-11-28,Rajasthan,Bikaner,PM10,198,Moderate
 2026-11-29,Rajasthan,Bikaner,PM10,173,Moderate
+2026-12-01,Rajasthan,Bikaner,PM2.5,224,Poor
 2022-04-01,Chhattisgarh,Bilaspur,PM10,58,Satisfactory
 2022-04-02,Chhattisgarh,Bilaspur,PM10,58,Satisfactory
 2022-04-03,Chhattisgarh,Bilaspur,PM10,70,Satisfactory
@@ -71002,6 +71053,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Chhattisgarh,Bilaspur,PM2.5,82,Satisfactory
 2026-11-28,Chhattisgarh,Bilaspur,PM10,85,Satisfactory
 2026-11-29,Chhattisgarh,Bilaspur,PM2.5,103,Moderate
+2026-12-01,Chhattisgarh,Bilaspur,PM2.5,77,Satisfactory
 2022-11-27,Odisha,Bileipada,PM10,150,Moderate
 2022-11-28,Odisha,Bileipada,PM10,147,Moderate
 2022-11-29,Odisha,Bileipada,PM2.5,176,Moderate
@@ -72246,6 +72298,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-25,Odisha,Bileipada,PM2.5,209,Poor
 2026-11-28,Odisha,Bileipada,PM2.5,277,Poor
 2026-11-29,Odisha,Bileipada,PM2.5,241,Poor
+2026-12-01,Odisha,Bileipada,PM2.5,200,Moderate
 2024-03-01,Maharashtra,Boisar,PM10,79,Satisfactory
 2024-03-03,Maharashtra,Boisar,O3,76,Satisfactory
 2024-03-04,Maharashtra,Boisar,PM10,69,Satisfactory
@@ -73149,6 +73202,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Maharashtra,Boisar,PM10,84,Satisfactory
 2026-11-28,Maharashtra,Boisar,PM10,74,Satisfactory
 2026-11-29,Maharashtra,Boisar,PM10,97,Satisfactory
+2026-12-01,Maharashtra,Boisar,PM10,82,Satisfactory
 2022-04-01,Odisha,Brajrajnagar,O3,270,Poor
 2022-04-02,Odisha,Brajrajnagar,PM10,111,Moderate
 2022-04-05,Odisha,Brajrajnagar,PM2.5,120,Moderate
@@ -76112,6 +76166,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Uttar Pradesh,Bulandshahr,PM10,251,Poor
 2026-11-28,Uttar Pradesh,Bulandshahr,PM2.5,217,Poor
 2026-11-29,Uttar Pradesh,Bulandshahr,PM2.5,140,Moderate
+2026-12-01,Uttar Pradesh,Bulandshahr,PM2.5,196,Moderate
 2023-05-16,Rajasthan,Bundi,PM10,126,Moderate
 2023-05-17,Rajasthan,Bundi,PM10,104,Moderate
 2023-05-19,Rajasthan,Bundi,PM10,113,Moderate
@@ -77306,6 +77361,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Rajasthan,Bundi,PM10,133,Moderate
 2026-11-28,Rajasthan,Bundi,PM2.5,142,Moderate
 2026-11-29,Rajasthan,Bundi,PM2.5,156,Moderate
+2026-12-01,Rajasthan,Bundi,PM2.5,258,Poor
 2022-04-10,Bihar,Buxar,PM10,214,Poor
 2022-04-11,Bihar,Buxar,PM2.5,103,Moderate
 2022-04-12,Bihar,Buxar,PM2.5,108,Moderate
@@ -78225,6 +78281,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-26,Bihar,Buxar,PM2.5,158,Moderate
 2026-11-27,Bihar,Buxar,PM2.5,140,Moderate
 2026-11-29,Bihar,Buxar,PM2.5,183,Moderate
+2026-12-01,Bihar,Buxar,PM2.5,158,Moderate
 2023-11-02,Odisha,Byasanagar,PM2.5,100,Satisfactory
 2023-11-03,Odisha,Byasanagar,PM2.5,85,Satisfactory
 2023-11-04,Odisha,Byasanagar,O3,67,Satisfactory
@@ -79267,6 +79324,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Odisha,Byasanagar,PM2.5,123,Moderate
 2026-11-28,Odisha,Byasanagar,PM2.5,135,Moderate
 2026-11-29,Odisha,Byasanagar,PM2.5,109,Moderate
+2026-12-01,Odisha,Byasanagar,PM2.5,120,Moderate
 2022-12-24,Assam,Byrnihat,PM2.5,413,Severe
 2022-12-25,Assam,Byrnihat,PM2.5,382,Very Poor
 2022-12-26,Assam,Byrnihat,PM2.5,391,Very Poor
@@ -80285,6 +80343,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Assam,Byrnihat (Assam),PM2.5,134,Moderate
 2026-11-28,Assam,Byrnihat (Assam),PM2.5,118,Moderate
 2026-11-29,Assam,Byrnihat (Assam),PM2.5,117,Moderate
+2026-12-01,Assam,Byrnihat (Assam),PM2.5,130,Moderate
 2026-06-30,Meghalaya,Byrnihat (Meghalaya),PM2.5,132,Moderate
 2026-07-01,Meghalaya,Byrnihat (Meghalaya),PM2.5,132,Moderate
 2026-07-02,,Byrnihat (Meghalaya),PM2.5,121,Moderate
@@ -80390,6 +80449,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Meghalaya,Byrnihat (Meghalaya),PM10,112,Moderate
 2026-11-28,Meghalaya,Byrnihat (Meghalaya),PM10,105,Moderate
 2026-11-29,Meghalaya,Byrnihat (Meghalaya),PM10,109,Moderate
+2026-12-01,Meghalaya,Byrnihat (Meghalaya),PM10,105,Moderate
 2022-04-04,Karnataka,Chamarajanagar,PM10,48,Good
 2022-04-05,Karnataka,Chamarajanagar,CO,59,Satisfactory
 2022-04-06,Karnataka,Chamarajanagar,PM10,47,Good
@@ -81991,6 +82051,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Karnataka,Chamarajanagar,PM10,44,Good
 2026-11-28,Karnataka,Chamarajanagar,PM10,46,Good
 2026-11-29,Karnataka,Chamarajanagar,PM10,45,Good
+2026-12-01,Karnataka,Chamarajanagar,PM10,44,Good
 2022-04-01,Chandigarh,Chandigarh,"PM10,O3",153,Moderate
 2022-04-02,Chandigarh,Chandigarh,"O3,PM2.5,PM10",166,Moderate
 2022-04-03,Chandigarh,Chandigarh,"PM10,O3",165,Moderate
@@ -83658,6 +83719,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Chandigarh,Chandigarh,PM10,112,Moderate
 2026-11-28,Chandigarh,Chandigarh,PM10,113,Moderate
 2026-11-29,Chandigarh,Chandigarh,PM10,88,Satisfactory
+2026-12-01,Chandigarh,Chandigarh,PM10,91,Satisfactory
 2022-04-01,Maharashtra,Chandrapur,PM2.5,201,Poor
 2022-04-02,Maharashtra,Chandrapur,PM2.5,142,Moderate
 2022-04-03,Maharashtra,Chandrapur,PM2.5,112,Moderate
@@ -85322,6 +85384,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Maharashtra,Chandrapur,PM2.5,157,Moderate
 2026-11-28,Maharashtra,Chandrapur,PM2.5,149,Moderate
 2026-11-29,Maharashtra,Chandrapur,PM2.5,151,Moderate
+2026-12-01,Maharashtra,Chandrapur,PM2.5,132,Moderate
 2022-04-01,Haryana,Charkhi Dadri,PM2.5,211,Poor
 2022-04-02,Haryana,Charkhi Dadri,PM2.5,227,Poor
 2022-04-03,Haryana,Charkhi Dadri,PM2.5,242,Poor
@@ -86775,6 +86838,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Haryana,Charkhi Dadri,PM10,146,Moderate
 2026-11-28,Haryana,Charkhi Dadri,PM10,175,Moderate
 2026-11-29,Haryana,Charkhi Dadri,PM2.5,242,Poor
+2026-12-01,Haryana,Charkhi Dadri,PM2.5,195,Moderate
 2022-08-13,Tamil Nadu,Chengalpattu,SO2,60,Satisfactory
 2022-08-17,Tamil Nadu,Chengalpattu,SO2,60,Satisfactory
 2022-08-24,Tamil Nadu,Chengalpattu,SO2,57,Satisfactory
@@ -89000,6 +89064,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Tamil Nadu,Chennai,PM10,54,Satisfactory
 2026-11-28,Tamil Nadu,Chennai,PM10,72,Satisfactory
 2026-11-29,Tamil Nadu,Chennai,PM10,100,Satisfactory
+2026-12-01,Tamil Nadu,Chennai,PM10,105,Moderate
 2023-03-13,Chhattisgarh,Chhal,PM10,94,Satisfactory
 2023-03-14,Chhattisgarh,Chhal,PM2.5,114,Moderate
 2023-03-15,Chhattisgarh,Chhal,PM2.5,190,Moderate
@@ -92910,6 +92975,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Karnataka,Chikkaballapur,PM10,27,Good
 2026-11-28,Karnataka,Chikkaballapur,PM10,37,Good
 2026-11-29,Karnataka,Chikkaballapur,PM2.5,91,Satisfactory
+2026-12-01,Karnataka,Chikkaballapur,PM2.5,89,Satisfactory
 2022-04-01,Karnataka,Chikkamagaluru,PM10,53,Satisfactory
 2022-04-04,Karnataka,Chikkamagaluru,PM10,41,Good
 2022-04-06,Karnataka,Chikkamagaluru,PM10,86,Satisfactory
@@ -94253,6 +94319,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Karnataka,Chikkamagaluru,CO,51,Satisfactory
 2026-11-28,Karnataka,Chikkamagaluru,CO,49,Good
 2026-11-29,Karnataka,Chikkamagaluru,CO,57,Satisfactory
+2026-12-01,Karnataka,Chikkamagaluru,PM10,43,Good
 2022-11-22,Andhra Pradesh,Chittoor,PM2.5,66,Satisfactory
 2022-11-23,Andhra Pradesh,Chittoor,PM2.5,40,Good
 2022-11-24,Andhra Pradesh,Chittoor,O3,65,Satisfactory
@@ -95419,6 +95486,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Andhra Pradesh,Chittoor,PM10,64,Satisfactory
 2026-11-28,Andhra Pradesh,Chittoor,PM2.5,83,Satisfactory
 2026-11-29,Andhra Pradesh,Chittoor,PM2.5,110,Moderate
+2026-12-01,Andhra Pradesh,Chittoor,PM2.5,73,Satisfactory
 2023-03-14,Rajasthan,Chittorgarh,O3,198,Moderate
 2023-03-15,Rajasthan,Chittorgarh,PM2.5,166,Moderate
 2023-03-16,Rajasthan,Chittorgarh,PM10,122,Moderate
@@ -96652,6 +96720,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-26,Rajasthan,Chittorgarh,PM10,140,Moderate
 2026-11-27,Rajasthan,Chittorgarh,PM2.5,175,Moderate
 2026-11-29,Rajasthan,Chittorgarh,PM2.5,183,Moderate
+2026-12-01,Rajasthan,Chittorgarh,PM2.5,237,Poor
 2023-03-13,Rajasthan,Churu,PM10,120,Moderate
 2023-03-14,Rajasthan,Churu,PM10,125,Moderate
 2023-03-15,Rajasthan,Churu,PM10,116,Moderate
@@ -97912,6 +97981,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Rajasthan,Churu,PM10,222,Poor
 2026-11-28,Rajasthan,Churu,PM10,169,Moderate
 2026-11-29,Rajasthan,Churu,PM10,190,Moderate
+2026-12-01,Rajasthan,Churu,PM2.5,266,Poor
 2022-04-01,Tamil Nadu,Coimbatore,PM2.5,53,Satisfactory
 2022-04-02,Tamil Nadu,Coimbatore,PM2.5,57,Satisfactory
 2022-04-03,Tamil Nadu,Coimbatore,PM2.5,52,Satisfactory
@@ -102491,6 +102561,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Madhya Pradesh,Damoh,PM2.5,143,Moderate
 2026-11-28,Madhya Pradesh,Damoh,PM2.5,157,Moderate
 2026-11-29,Madhya Pradesh,Damoh,PM2.5,218,Poor
+2026-12-01,Madhya Pradesh,Damoh,PM2.5,256,Poor
 2022-04-01,Bihar,Darbhanga,PM10,163,Moderate
 2022-04-02,Bihar,Darbhanga,PM10,170,Moderate
 2022-04-03,Bihar,Darbhanga,PM10,144,Moderate
@@ -102788,6 +102859,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Bihar,Darbhanga,PM2.5,262,Poor
 2026-11-28,Bihar,Darbhanga,PM2.5,267,Poor
 2026-11-29,Bihar,Darbhanga,PM2.5,234,Poor
+2026-12-01,Bihar,Darbhanga,PM2.5,225,Poor
 2023-03-13,Rajasthan,Dausa,PM10,181,Moderate
 2023-03-14,Rajasthan,Dausa,PM10,133,Moderate
 2023-03-15,Rajasthan,Dausa,PM10,150,Moderate
@@ -104081,6 +104153,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Rajasthan,Dausa,PM10,109,Moderate
 2026-11-28,Rajasthan,Dausa,PM10,121,Moderate
 2026-11-29,Rajasthan,Dausa,O3,142,Moderate
+2026-12-01,Rajasthan,Dausa,PM2.5,189,Moderate
 2022-04-01,Karnataka,Davanagere,PM10,90,Satisfactory
 2022-04-02,Karnataka,Davanagere,PM10,85,Satisfactory
 2022-04-04,Karnataka,Davanagere,PM10,88,Satisfactory
@@ -105292,6 +105365,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,,Deeg,PM10,63,Satisfactory
 2026-11-28,,Deeg,PM2.5,106,Moderate
 2026-11-29,,Deeg,PM2.5,158,Moderate
+2026-12-01,,Deeg,PM2.5,150,Moderate
 2022-04-23,Uttarakhand,Dehradun,PM10,103,Moderate
 2022-04-24,Uttarakhand,Dehradun,PM10,119,Moderate
 2022-04-25,Uttarakhand,Dehradun,PM10,99,Satisfactory
@@ -106697,6 +106771,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Uttarakhand,Dehradun,PM2.5,105,Moderate
 2026-11-28,Uttarakhand,Dehradun,PM2.5,65,Satisfactory
 2026-11-29,Uttarakhand,Dehradun,PM10,56,Satisfactory
+2026-12-01,Uttarakhand,Dehradun,PM10,60,Satisfactory
 2022-04-01,Delhi,Delhi,"PM10,PM2.5,NO2",218,Poor
 2022-04-02,Delhi,Delhi,"PM10,PM2.5,NO2",226,Poor
 2022-04-03,Delhi,Delhi,"PM2.5,PM10",245,Poor
@@ -108368,6 +108443,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Delhi,Delhi,PM10,226,Poor
 2026-11-28,Delhi,Delhi,PM2.5 PM10,293,Poor
 2026-11-29,Delhi,Delhi,PM2.5,311,Very Poor
+2026-12-01,Delhi,Delhi,PM2.5,285,Poor
 2022-04-01,Madhya Pradesh,Dewas,PM10,111,Moderate
 2022-04-02,Madhya Pradesh,Dewas,PM10,125,Moderate
 2022-04-03,Madhya Pradesh,Dewas,PM2.5,129,Moderate
@@ -109940,6 +110016,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Madhya Pradesh,Dewas,NO2,160,Moderate
 2026-11-28,Madhya Pradesh,Dewas,NO2,155,Moderate
 2026-11-29,Madhya Pradesh,Dewas,NO2,160,Moderate
+2026-12-01,Madhya Pradesh,Dewas,NO2,159,Moderate
 2023-02-28,Jharkhand,Dhanbad,PM2.5,236,Poor
 2023-03-02,Jharkhand,Dhanbad,PM2.5,180,Moderate
 2023-03-03,Jharkhand,Dhanbad,PM2.5,157,Moderate
@@ -112035,6 +112112,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Haryana,Dharuhera,PM2.5,212,Poor
 2026-11-28,Haryana,Dharuhera,PM2.5,302,Very Poor
 2026-11-29,Haryana,Dharuhera,PM2.5,267,Poor
+2026-12-01,Haryana,Dharuhera,PM2.5,136,Moderate
 2022-11-22,Karnataka,Dharwad,PM10,116,Moderate
 2022-11-23,Karnataka,Dharwad,PM2.5,146,Moderate
 2022-11-24,Karnataka,Dharwad,PM10,100,Satisfactory
@@ -113156,6 +113234,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Karnataka,Dharwad,PM10,83,Satisfactory
 2026-11-28,Karnataka,Dharwad,PM10,84,Satisfactory
 2026-11-29,Karnataka,Dharwad,PM10,92,Satisfactory
+2026-12-01,Karnataka,Dharwad,PM10,89,Satisfactory
 2023-03-13,Rajasthan,Dholpur,PM2.5,130,Moderate
 2023-03-14,Rajasthan,Dholpur,PM2.5,166,Moderate
 2023-03-15,Rajasthan,Dholpur,PM10,85,Satisfactory
@@ -114328,6 +114407,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Rajasthan,Dholpur,PM10,83,Satisfactory
 2026-11-28,Rajasthan,Dholpur,PM2.5,110,Moderate
 2026-11-29,Rajasthan,Dholpur,PM2.5,205,Poor
+2026-12-01,Rajasthan,Dholpur,PM2.5,179,Moderate
 2023-06-20,Maharashtra,Dhule,PM10,139,Moderate
 2023-06-21,Maharashtra,Dhule,PM10,130,Moderate
 2023-06-22,Maharashtra,Dhule,PM10,119,Moderate
@@ -115463,6 +115543,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Maharashtra,Dhule,PM10,103,Moderate
 2026-11-28,Maharashtra,Dhule,PM10,135,Moderate
 2026-11-29,Maharashtra,Dhule,PM10,136,Moderate
+2026-12-01,Maharashtra,Dhule,PM2.5,191,Moderate
 2022-09-13,Tamil Nadu,Dindigul,SO2,46,Good
 2022-09-14,Tamil Nadu,Dindigul,SO2,45,Good
 2022-09-15,Tamil Nadu,Dindigul,SO2,45,Good
@@ -116211,6 +116292,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Maharashtra,Dombivli,PM2.5,102,Moderate
 2026-11-28,Maharashtra,Dombivli,PM2.5,99,Satisfactory
 2026-11-29,Maharashtra,Dombivli,PM10,100,Satisfactory
+2026-12-01,Maharashtra,Dombivli,PM2.5,121,Moderate
 2024-03-01,Rajasthan,Dungarpur,PM10,105,Moderate
 2024-03-02,Rajasthan,Dungarpur,PM10,113,Moderate
 2024-03-03,Rajasthan,Dungarpur,O3,64,Satisfactory
@@ -117148,6 +117230,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Rajasthan,Dungarpur,O3,102,Moderate
 2026-11-28,Rajasthan,Dungarpur,O3,105,Moderate
 2026-11-29,Rajasthan,Dungarpur,O3,108,Moderate
+2026-12-01,Rajasthan,Dungarpur,O3,115,Moderate
 2022-04-01,West Bengal,Durgapur,PM2.5,174,Moderate
 2022-04-02,West Bengal,Durgapur,PM2.5,174,Moderate
 2022-04-03,West Bengal,Durgapur,PM2.5,133,Moderate
@@ -118741,6 +118824,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,West Bengal,Durgapur,PM10,96,Satisfactory
 2026-11-28,West Bengal,Durgapur,PM10 CO,78,Satisfactory
 2026-11-29,West Bengal,Durgapur,PM10 NO2,65,Satisfactory
+2026-12-01,West Bengal,Durgapur,PM10 NO2,57,Satisfactory
 2022-04-02,Kerala,Eloor,PM10,72,Satisfactory
 2022-04-03,Kerala,Eloor,PM10,70,Satisfactory
 2022-04-04,Kerala,Eloor,PM10,67,Satisfactory
@@ -120006,6 +120090,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Andhra Pradesh,Eluru,PM10,54,Satisfactory
 2026-11-28,Andhra Pradesh,Eluru,PM10,69,Satisfactory
 2026-11-29,Andhra Pradesh,Eluru,PM10,63,Satisfactory
+2026-12-01,Andhra Pradesh,Eluru,PM10,56,Satisfactory
 2022-04-01,Kerala,Ernakulam,PM2.5,54,Satisfactory
 2022-04-02,Kerala,Ernakulam,PM2.5,45,Good
 2022-04-03,Kerala,Ernakulam,PM2.5,47,Good
@@ -121717,6 +121802,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Haryana,Faridabad,PM2.5,245,Poor
 2026-11-28,Haryana,Faridabad,PM2.5,240,Poor
 2026-11-29,Haryana,Faridabad,PM2.5,193,Moderate
+2026-12-01,Haryana,Faridabad,CO,138,Moderate
 2022-04-01,Haryana,Fatehabad,PM10,162,Moderate
 2022-04-03,Haryana,Fatehabad,PM10,136,Moderate
 2022-04-05,Haryana,Fatehabad,PM10,141,Moderate
@@ -122859,6 +122945,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Haryana,Fatehabad,PM2.5,155,Moderate
 2026-11-28,Haryana,Fatehabad,PM10,190,Moderate
 2026-11-29,Haryana,Fatehabad,PM10,212,Poor
+2026-12-01,Haryana,Fatehabad,PM10,235,Poor
 2026-07-24,Uttar Pradesh,Fatehpur Sikri,PM10,44,Good
 2026-07-25,Uttar Pradesh,Fatehpur Sikri,O3,30,Good
 2026-07-26,Uttar Pradesh,Fatehpur Sikri,O3,29,Good
@@ -122970,6 +123057,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Uttar Pradesh,Fatehpur Sikri,PM10,103,Moderate
 2026-11-28,Uttar Pradesh,Fatehpur Sikri,PM10,87,Satisfactory
 2026-11-29,Uttar Pradesh,Fatehpur Sikri,PM2.5,143,Moderate
+2026-12-01,Uttar Pradesh,Fatehpur Sikri,PM2.5,137,Moderate
 2022-04-01,Uttar Pradesh,Firozabad,O3,184,Moderate
 2022-04-02,Uttar Pradesh,Firozabad,O3,206,Poor
 2022-04-03,Uttar Pradesh,Firozabad,O3,156,Moderate
@@ -125676,6 +125764,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Karnataka,Gadag,CO,69,Satisfactory
 2026-11-28,Karnataka,Gadag,CO,66,Satisfactory
 2026-11-29,Karnataka,Gadag,PM10,61,Satisfactory
+2026-12-01,Karnataka,Gadag,PM10,54,Satisfactory
 2026-07-29,,Gajraula,PM10,59,Satisfactory
 2026-07-30,,Gajraula,PM10,69,Satisfactory
 2026-07-31,,Gajraula,PM10,42,Good
@@ -125791,6 +125880,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,,Gajraula,PM2.5,268,Poor
 2026-11-28,,Gajraula,PM2.5,180,Moderate
 2026-11-29,,Gajraula,PM2.5,153,Moderate
+2026-12-01,,Gajraula,PM2.5,151,Moderate
 2022-04-01,Gujarat,Gandhi Nagar,"PM2.5,PM10",220,Poor
 2022-04-02,Gujarat,Gandhi Nagar,"PM2.5,PM10",246,Poor
 2022-04-03,Gujarat,Gandhi Nagar,"PM2.5,PM10",201,Poor
@@ -127055,6 +127145,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Gujarat,Gandhinagar,PM10,124,Moderate
 2026-11-28,Gujarat,Gandhinagar,PM10,124,Moderate
 2026-11-29,Gujarat,Gandhinagar,PM10,97,Satisfactory
+2026-12-01,Gujarat,Gandhinagar,PM10,105,Moderate
 2022-04-07,Sikkim,Gangtok,O3,77,Satisfactory
 2022-04-15,Sikkim,Gangtok,O3,76,Satisfactory
 2022-04-20,Sikkim,Gangtok,O3,59,Satisfactory
@@ -128291,6 +128382,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Sikkim,Gangtok,PM2.5,35,Good
 2026-11-28,Sikkim,Gangtok,PM10,25,Good
 2026-11-29,Sikkim,Gangtok,PM10,17,Good
+2026-12-01,Sikkim,Gangtok,PM10,17,Good
 2022-04-01,Bihar,Gaya,"PM2.5,PM10",171,Moderate
 2022-04-02,Bihar,Gaya,"PM2.5,PM10",185,Moderate
 2022-04-03,Bihar,Gaya,"PM2.5,PM10",204,Poor
@@ -129974,6 +130066,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Bihar,Gaya,PM10,163,Moderate
 2026-11-28,Bihar,Gaya,PM10,169,Moderate
 2026-11-29,Bihar,Gaya,PM10,182,Moderate
+2026-12-01,Bihar,Gaya,PM10,158,Moderate
 2022-04-01,Uttar Pradesh,Ghaziabad,PM10,220,Poor
 2022-04-02,Uttar Pradesh,Ghaziabad,PM10,216,Poor
 2022-04-03,Uttar Pradesh,Ghaziabad,PM10,253,Poor
@@ -131660,6 +131753,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Uttar Pradesh,Ghaziabad,PM2.5 PM10,259,Poor
 2026-11-28,Uttar Pradesh,Ghaziabad,PM2.5,236,Poor
 2026-11-29,Uttar Pradesh,Ghaziabad,PM2.5,225,Poor
+2026-12-01,Uttar Pradesh,Ghaziabad,PM2.5 PM10,242,Poor
 2026-10-31,,Gopalganj,PM10,23,Good
 2026-11-01,,Gopalganj,PM10,54,Satisfactory
 2026-11-02,,Gopalganj,PM10,108,Moderate
@@ -131689,6 +131783,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,,Gopalganj,PM2.5,136,Moderate
 2026-11-28,,Gopalganj,PM2.5,153,Moderate
 2026-11-29,,Gopalganj,PM2.5,132,Moderate
+2026-12-01,,Gopalganj,PM2.5,147,Moderate
 2022-04-01,Uttar Pradesh,Gorakhpur,PM2.5,79,Satisfactory
 2022-04-02,Uttar Pradesh,Gorakhpur,PM2.5,80,Satisfactory
 2022-04-03,Uttar Pradesh,Gorakhpur,PM2.5,61,Satisfactory
@@ -133257,6 +133352,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Uttar Pradesh,Gorakhpur,PM2.5,127,Moderate
 2026-11-28,Uttar Pradesh,Gorakhpur,PM2.5,107,Moderate
 2026-11-29,Uttar Pradesh,Gorakhpur,PM2.5,96,Satisfactory
+2026-12-01,Uttar Pradesh,Gorakhpur,PM2.5,105,Moderate
 2022-04-01,Uttar Pradesh,Greater Noida,PM10,243,Poor
 2022-04-02,Uttar Pradesh,Greater Noida,PM10,265,Poor
 2022-04-03,Uttar Pradesh,Greater Noida,"PM2.5,PM10",249,Poor
@@ -134950,6 +135046,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Uttar Pradesh,Greater Noida,PM2.5,243,Poor
 2026-11-28,Uttar Pradesh,Greater Noida,PM2.5,267,Poor
 2026-11-29,Uttar Pradesh,Greater Noida,PM2.5,208,Poor
+2026-12-01,Uttar Pradesh,Greater Noida,PM2.5,221,Poor
 2022-04-06,Tamil Nadu,Gummidipoondi,PM10,24,Good
 2022-04-07,Tamil Nadu,Gummidipoondi,PM10,29,Good
 2022-04-08,Tamil Nadu,Gummidipoondi,PM10,35,Good
@@ -136377,6 +136474,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Tamil Nadu,Gummidipoondi,PM2.5,64,Satisfactory
 2026-11-28,Tamil Nadu,Gummidipoondi,PM2.5,138,Moderate
 2026-11-29,Tamil Nadu,Gummidipoondi,PM2.5,136,Moderate
+2026-12-01,Tamil Nadu,Gummidipoondi,PM2.5,197,Moderate
 2026-06-30,Andhra Pradesh,Guntur,PM10,73,Satisfactory
 2026-07-01,,Guntur,PM10,62,Satisfactory
 2026-07-02,,Guntur,PM2.5,71,Satisfactory
@@ -138179,6 +138277,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Haryana,Gurugram,PM2.5,203,Poor
 2026-11-28,Haryana,Gurugram,PM2.5,262,Poor
 2026-11-29,Haryana,Gurugram,PM2.5,280,Poor
+2026-12-01,Haryana,Gurugram,PM2.5,277,Poor
 2022-04-01,Assam,Guwahati,PM2.5,100,Satisfactory
 2022-04-02,Assam,Guwahati,"PM2.5,O3",55,Satisfactory
 2022-04-03,Assam,Guwahati,"PM2.5,O3",52,Satisfactory
@@ -139827,6 +139926,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Assam,Guwahati,CO,99,Satisfactory
 2026-11-28,Assam,Guwahati,SO2,109,Moderate
 2026-11-29,Assam,Guwahati,SO2,110,Moderate
+2026-12-01,Assam,Guwahati,SO2,126,Moderate
 2022-04-01,Madhya Pradesh,Gwalior,O3,171,Moderate
 2022-04-02,Madhya Pradesh,Gwalior,PM2.5,142,Moderate
 2022-04-03,Madhya Pradesh,Gwalior,PM10,103,Moderate
@@ -141463,6 +141563,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Madhya Pradesh,Gwalior,PM2.5 PM10,192,Moderate
 2026-11-28,Madhya Pradesh,Gwalior,PM2.5 PM10,221,Poor
 2026-11-29,Madhya Pradesh,Gwalior,PM2.5 PM10,289,Poor
+2026-12-01,Madhya Pradesh,Gwalior,PM2.5,290,Poor
 2022-04-01,Bihar,Hajipur,PM2.5,214,Poor
 2022-04-02,Bihar,Hajipur,PM2.5,158,Moderate
 2022-04-03,Bihar,Hajipur,PM2.5,110,Moderate
@@ -143078,6 +143179,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Bihar,Hajipur,PM2.5,161,Moderate
 2026-11-28,Bihar,Hajipur,PM2.5,223,Poor
 2026-11-29,Bihar,Hajipur,PM2.5,189,Moderate
+2026-12-01,Bihar,Hajipur,PM2.5,134,Moderate
 2022-04-01,West Bengal,Haldia,PM2.5,39,Good
 2022-04-02,West Bengal,Haldia,PM2.5,31,Good
 2022-04-03,West Bengal,Haldia,PM2.5,22,Good
@@ -144698,6 +144800,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,West Bengal,Haldia,PM2.5,162,Moderate
 2026-11-28,West Bengal,Haldia,PM10,111,Moderate
 2026-11-29,West Bengal,Haldia,PM10,93,Satisfactory
+2026-12-01,West Bengal,Haldia,PM10,106,Moderate
 2023-03-13,Rajasthan,Hanumangarh,PM10,165,Moderate
 2023-03-16,Rajasthan,Hanumangarh,PM10,219,Poor
 2023-03-17,Rajasthan,Hanumangarh,PM10,193,Moderate
@@ -145956,6 +146059,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Rajasthan,Hanumangarh,PM10,166,Moderate
 2026-11-28,Rajasthan,Hanumangarh,PM10,236,Poor
 2026-11-29,Rajasthan,Hanumangarh,PM2.5,127,Moderate
+2026-12-01,Rajasthan,Hanumangarh,PM2.5,196,Moderate
 2022-04-01,Uttar Pradesh,Hapur,PM2.5,148,Moderate
 2022-04-02,Uttar Pradesh,Hapur,O3,277,Poor
 2022-04-03,Uttar Pradesh,Hapur,PM2.5,190,Moderate
@@ -147534,6 +147638,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Uttar Pradesh,Hapur,PM2.5,180,Moderate
 2026-11-28,Uttar Pradesh,Hapur,PM10,133,Moderate
 2026-11-29,Uttar Pradesh,Hapur,PM10,118,Moderate
+2026-12-01,Uttar Pradesh,Hapur,PM10,118,Moderate
 2022-04-01,Karnataka,Hassan,PM10,111,Moderate
 2022-04-02,Karnataka,Hassan,PM10,100,Satisfactory
 2022-04-03,Karnataka,Hassan,PM10,78,Satisfactory
@@ -149411,6 +149516,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Maharashtra,Hingoli,O3,134,Moderate
 2026-11-28,Maharashtra,Hingoli,O3,170,Moderate
 2026-11-29,Maharashtra,Hingoli,O3,168,Moderate
+2026-12-01,Maharashtra,Hingoli,O3,154,Moderate
 2022-04-01,Haryana,Hisar,PM10,171,Moderate
 2022-04-02,Haryana,Hisar,PM10,180,Moderate
 2022-04-03,Haryana,Hisar,PM2.5,218,Poor
@@ -150488,6 +150594,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-26,Haryana,Hisar,PM10,232,Poor
 2026-11-28,Haryana,Hisar,PM10,218,Poor
 2026-11-29,Haryana,Hisar,PM10,209,Poor
+2026-12-01,Haryana,Hisar,PM10,216,Poor
 2022-08-10,Tamil Nadu,Hosur,CO,48,Good
 2022-08-11,Tamil Nadu,Hosur,PM10,39,Good
 2022-08-13,Tamil Nadu,Hosur,PM10,44,Good
@@ -152709,6 +152816,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,West Bengal,Howrah,PM2.5,182,Moderate
 2026-11-28,West Bengal,Howrah,PM2.5 PM10,107,Moderate
 2026-11-29,West Bengal,Howrah,PM10,91,Satisfactory
+2026-12-01,West Bengal,Howrah,PM2.5 PM10,99,Satisfactory
 2022-04-01,Karnataka,Hubballi,PM10,99,Satisfactory
 2022-04-02,Karnataka,Hubballi,PM10,82,Satisfactory
 2022-04-03,Karnataka,Hubballi,PM10,114,Moderate
@@ -154305,6 +154413,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Karnataka,Hubballi,PM10,64,Satisfactory
 2026-11-28,Karnataka,Hubballi,PM10,62,Satisfactory
 2026-11-29,Karnataka,Hubballi,PM10,67,Satisfactory
+2026-12-01,Karnataka,Hubballi,PM10,60,Satisfactory
 2022-04-01,Telangana,Hyderabad,"PM2.5,PM10",137,Moderate
 2022-04-02,Telangana,Hyderabad,"PM2.5,PM10",105,Moderate
 2022-04-03,Telangana,Hyderabad,"O3,PM2.5,PM10",120,Moderate
@@ -155999,6 +156108,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Telangana,Hyderabad,PM10,57,Satisfactory
 2026-11-28,Telangana,Hyderabad,PM10,76,Satisfactory
 2026-11-29,Telangana,Hyderabad,PM10,75,Satisfactory
+2026-12-01,Telangana,Hyderabad,PM10,80,Satisfactory
 2022-04-19,Manipur,Imphal,SO2,71,Satisfactory
 2022-04-20,Manipur,Imphal,"PM10,SO2",64,Satisfactory
 2022-04-21,Manipur,Imphal,"PM10,SO2",65,Satisfactory
@@ -158549,6 +158659,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Madhya Pradesh,Indore,PM10,92,Satisfactory
 2026-11-28,Madhya Pradesh,Indore,PM10,83,Satisfactory
 2026-11-29,Madhya Pradesh,Indore,UNKNOWN,96,Satisfactory
+2026-12-01,Madhya Pradesh,Indore,UNKNOWN,108,Moderate
 2022-04-01,Madhya Pradesh,Jabalpur,PM10,232,Poor
 2022-04-02,Madhya Pradesh,Jabalpur,PM10,253,Poor
 2022-04-03,Madhya Pradesh,Jabalpur,PM10,207,Poor
@@ -160198,6 +160309,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Madhya Pradesh,Jabalpur,PM10,117,Moderate
 2026-11-28,Madhya Pradesh,Jabalpur,UNKNOWN,112,Moderate
 2026-11-29,Madhya Pradesh,Jabalpur,PM2.5 PM10,94,Satisfactory
+2026-12-01,Madhya Pradesh,Jabalpur,PM2.5,123,Moderate
 2022-04-01,Rajasthan,Jaipur,"PM2.5,PM10",158,Moderate
 2022-04-02,Rajasthan,Jaipur,"PM2.5,PM10",165,Moderate
 2022-04-03,Rajasthan,Jaipur,"PM2.5,O3",231,Poor
@@ -161860,6 +161972,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Rajasthan,Jaipur,PM2.5 PM10,175,Moderate
 2026-11-28,Rajasthan,Jaipur,PM10,151,Moderate
 2026-11-29,Rajasthan,Jaipur,PM2.5 PM10,198,Moderate
+2026-12-01,Rajasthan,Jaipur,PM2.5 PM10,217,Poor
 2023-05-16,Rajasthan,Jaisalmer,PM10,232,Poor
 2023-05-17,Rajasthan,Jaisalmer,PM10,127,Moderate
 2023-05-18,Rajasthan,Jaisalmer,PM10,115,Moderate
@@ -163121,6 +163234,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Rajasthan,Jaisalmer,PM10,171,Moderate
 2026-11-28,Rajasthan,Jaisalmer,PM10,173,Moderate
 2026-11-29,Rajasthan,Jaisalmer,PM10,119,Moderate
+2026-12-01,Rajasthan,Jaisalmer,PM10,154,Moderate
 2022-04-01,Punjab,Jalandhar,PM10,117,Moderate
 2022-04-02,Punjab,Jalandhar,PM10,125,Moderate
 2022-04-03,Punjab,Jalandhar,PM10,76,Satisfactory
@@ -164790,6 +164904,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Punjab,Jalandhar,PM2.5,163,Moderate
 2026-11-28,Punjab,Jalandhar,PM2.5,180,Moderate
 2026-11-29,Punjab,Jalandhar,PM2.5,142,Moderate
+2026-12-01,Punjab,Jalandhar,PM2.5,155,Moderate
 2023-06-13,Maharashtra,Jalgaon,PM10,110,Moderate
 2023-06-14,Maharashtra,Jalgaon,PM10,106,Moderate
 2023-06-15,Maharashtra,Jalgaon,PM10,118,Moderate
@@ -165994,6 +166109,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Maharashtra,Jalgaon,PM10,90,Satisfactory
 2026-11-28,Maharashtra,Jalgaon,PM10,95,Satisfactory
 2026-11-29,Maharashtra,Jalgaon,PM10,90,Satisfactory
+2026-12-01,Maharashtra,Jalgaon,PM10,98,Satisfactory
 2023-06-13,Maharashtra,Jalna,PM10,87,Satisfactory
 2023-06-14,Maharashtra,Jalna,PM2.5,100,Satisfactory
 2023-06-15,Maharashtra,Jalna,PM10,100,Satisfactory
@@ -167000,6 +167116,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Maharashtra,Jalna,PM10,156,Moderate
 2026-11-28,Maharashtra,Jalna,PM10,130,Moderate
 2026-11-29,Maharashtra,Jalna,PM2.5,124,Moderate
+2026-12-01,Maharashtra,Jalna,PM2.5,137,Moderate
 2023-11-14,Rajasthan,Jalore,PM10,165,Moderate
 2023-11-15,Rajasthan,Jalore,O3,174,Moderate
 2023-11-16,Rajasthan,Jalore,PM2.5,161,Moderate
@@ -168074,6 +168191,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Rajasthan,Jalore,PM10,172,Moderate
 2026-11-28,Rajasthan,Jalore,PM10,153,Moderate
 2026-11-29,Rajasthan,Jalore,PM10,113,Moderate
+2026-12-01,Rajasthan,Jalore,PM10,136,Moderate
 2026-10-28,,Jamui,PM2.5,170,Moderate
 2026-10-29,,Jamui,PM2.5,64,Satisfactory
 2026-10-30,,Jamui,O3,46,Good
@@ -168106,6 +168224,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,,Jamui,O3,154,Moderate
 2026-11-28,,Jamui,PM2.5,153,Moderate
 2026-11-29,,Jamui,PM2.5,133,Moderate
+2026-12-01,,Jamui,O3,129,Moderate
 2023-03-13,Rajasthan,Jhalawar,PM10,118,Moderate
 2023-03-14,Rajasthan,Jhalawar,O3,167,Moderate
 2023-03-15,Rajasthan,Jhalawar,O3,165,Moderate
@@ -169421,6 +169540,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Rajasthan,Jhalawar,PM2.5,224,Poor
 2026-11-28,Rajasthan,Jhalawar,PM2.5,164,Moderate
 2026-11-29,Rajasthan,Jhalawar,PM2.5,174,Moderate
+2026-12-01,Rajasthan,Jhalawar,PM2.5,251,Poor
 2022-04-01,Uttar Pradesh,Jhansi,PM10,178,Moderate
 2022-04-02,Uttar Pradesh,Jhansi,PM10,178,Moderate
 2022-04-03,Uttar Pradesh,Jhansi,PM10,159,Moderate
@@ -170989,6 +171109,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Uttar Pradesh,Jhansi,PM10,78,Satisfactory
 2026-11-28,Uttar Pradesh,Jhansi,PM10,74,Satisfactory
 2026-11-29,Uttar Pradesh,Jhansi,PM10,92,Satisfactory
+2026-12-01,Uttar Pradesh,Jhansi,PM10,92,Satisfactory
 2023-03-13,Rajasthan,Jhunjhunu,O3,164,Moderate
 2023-03-14,Rajasthan,Jhunjhunu,O3,162,Moderate
 2023-03-15,Rajasthan,Jhunjhunu,O3,205,Poor
@@ -172312,6 +172433,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Rajasthan,Jhunjhunu,PM10,157,Moderate
 2026-11-28,Rajasthan,Jhunjhunu,O3,162,Moderate
 2026-11-29,Rajasthan,Jhunjhunu,PM2.5,269,Poor
+2026-12-01,Rajasthan,Jhunjhunu,PM2.5,280,Poor
 2022-04-01,Haryana,Jind,PM10,141,Moderate
 2022-04-02,Haryana,Jind,PM2.5,147,Moderate
 2022-04-03,Haryana,Jind,PM2.5,186,Moderate
@@ -173578,6 +173700,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Haryana,Jind,PM2.5,152,Moderate
 2026-11-28,Haryana,Jind,PM2.5,137,Moderate
 2026-11-29,Haryana,Jind,PM2.5,92,Satisfactory
+2026-12-01,Haryana,Jind,PM2.5,144,Moderate
 2022-04-01,Rajasthan,Jodhpur,PM2.5,167,Moderate
 2022-04-02,Rajasthan,Jodhpur,PM10,240,Poor
 2022-04-03,Rajasthan,Jodhpur,PM2.5,175,Moderate
@@ -175247,6 +175370,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Rajasthan,Jodhpur,PM10,136,Moderate
 2026-11-28,Rajasthan,Jodhpur,PM10,138,Moderate
 2026-11-29,Rajasthan,Jodhpur,PM10,131,Moderate
+2026-12-01,Rajasthan,Jodhpur,PM2.5 PM10,159,Moderate
 2022-10-11,Jharkhand,Jorapokhar,PM10,91,Satisfactory
 2022-10-12,Jharkhand,Jorapokhar,PM10,99,Satisfactory
 2022-10-13,Jharkhand,Jorapokhar,PM10,132,Moderate
@@ -175676,6 +175800,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Jharkhand,Jorapokhar,PM2.5,127,Moderate
 2026-11-28,Jharkhand,Jorapokhar,PM10,114,Moderate
 2026-11-29,Jharkhand,Jorapokhar,PM10,113,Moderate
+2026-12-01,Jharkhand,Jorapokhar,PM10,107,Moderate
 2023-01-25,Andhra Pradesh,Kadapa,PM2.5,99,Satisfactory
 2023-01-26,Andhra Pradesh,Kadapa,PM2.5,144,Moderate
 2023-01-27,Andhra Pradesh,Kadapa,PM2.5,178,Moderate
@@ -176776,6 +176901,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Andhra Pradesh,Kadapa,PM2.5,63,Satisfactory
 2026-11-28,Andhra Pradesh,Kadapa,PM2.5,63,Satisfactory
 2026-11-29,Andhra Pradesh,Kadapa,PM2.5,63,Satisfactory
+2026-12-01,Andhra Pradesh,Kadapa,CO,110,Moderate
 2022-04-01,Haryana,Kaithal,PM10,140,Moderate
 2022-04-02,Haryana,Kaithal,PM2.5,173,Moderate
 2022-04-03,Haryana,Kaithal,NO2,202,Poor
@@ -178163,6 +178289,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,,Kakinada,PM2.5,84,Satisfactory
 2026-11-28,,Kakinada,PM2.5,88,Satisfactory
 2026-11-29,,Kakinada,PM2.5,77,Satisfactory
+2026-12-01,,Kakinada,PM2.5,74,Satisfactory
 2022-04-01,Karnataka,Kalaburagi,PM10,129,Moderate
 2022-04-02,Karnataka,Kalaburagi,PM10,120,Moderate
 2022-04-03,Karnataka,Kalaburagi,PM10,110,Moderate
@@ -179668,6 +179795,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Karnataka,Kalaburagi,CO,36,Good
 2026-11-28,Karnataka,Kalaburagi,CO,35,Good
 2026-11-29,Karnataka,Kalaburagi,CO,37,Good
+2026-12-01,Karnataka,Kalaburagi,PM10,39,Good
 2022-04-01,Maharashtra,Kalyan,PM10,201,Poor
 2022-04-02,Maharashtra,Kalyan,PM10,240,Poor
 2022-04-03,Maharashtra,Kalyan,PM10,185,Moderate
@@ -181203,6 +181331,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Maharashtra,Kalyan,PM2.5,140,Moderate
 2026-11-28,Maharashtra,Kalyan,PM2.5,117,Moderate
 2026-11-29,Maharashtra,Kalyan,PM2.5,92,Satisfactory
+2026-12-01,Maharashtra,Kalyan,PM2.5,200,Moderate
 2022-10-27,Tamil Nadu,Kanchipuram,SO2,55,Satisfactory
 2022-10-28,Tamil Nadu,Kanchipuram,SO2,55,Satisfactory
 2022-10-29,Tamil Nadu,Kanchipuram,SO2,55,Satisfactory
@@ -183029,6 +183158,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-25,Kerala,Kannur,PM10,63,Satisfactory
 2026-11-27,Kerala,Kannur,PM10,70,Satisfactory
 2026-11-28,Kerala,Kannur,PM10,70,Satisfactory
+2026-12-01,Kerala,Kannur,PM10,72,Satisfactory
 2022-04-01,Uttar Pradesh,Kanpur,"PM2.5,PM10",160,Moderate
 2022-04-02,Uttar Pradesh,Kanpur,"PM2.5,PM10",121,Moderate
 2022-04-03,Uttar Pradesh,Kanpur,PM10,139,Moderate
@@ -184724,6 +184854,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Uttar Pradesh,Kanpur,PM10,138,Moderate
 2026-11-28,Uttar Pradesh,Kanpur,PM2.5 PM10,154,Moderate
 2026-11-29,Uttar Pradesh,Kanpur,PM2.5 PM10,182,Moderate
+2026-12-01,Uttar Pradesh,Kanpur,PM2.5 PM10,181,Moderate
 2023-03-13,Rajasthan,Karauli,O3,56,Satisfactory
 2023-03-14,Rajasthan,Karauli,O3,57,Satisfactory
 2023-03-15,Rajasthan,Karauli,O3,49,Good
@@ -185930,6 +186061,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Rajasthan,Karauli,PM10,107,Moderate
 2026-11-28,Rajasthan,Karauli,PM10,102,Moderate
 2026-11-29,Rajasthan,Karauli,PM10,138,Moderate
+2026-12-01,Rajasthan,Karauli,PM2.5,167,Moderate
 2022-04-01,Haryana,Karnal,PM10,136,Moderate
 2022-04-02,Haryana,Karnal,PM10,115,Moderate
 2022-04-03,Haryana,Karnal,PM2.5,136,Moderate
@@ -187272,6 +187404,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Haryana,Karnal,PM2.5,186,Moderate
 2026-11-28,Haryana,Karnal,PM2.5,169,Moderate
 2026-11-29,Haryana,Karnal,PM2.5,132,Moderate
+2026-12-01,Haryana,Karnal,PM2.5,128,Moderate
 2024-10-09,Tamil Nadu,Karur,CO,53,Satisfactory
 2024-10-10,Tamil Nadu,Karur,CO,56,Satisfactory
 2024-10-11,Tamil Nadu,Karur,CO,56,Satisfactory
@@ -188068,6 +188201,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Karnataka,Karwar,PM10,35,Good
 2026-11-28,Karnataka,Karwar,PM10,39,Good
 2026-11-29,Karnataka,Karwar,PM10,53,Satisfactory
+2026-12-01,Karnataka,Karwar,PM10,92,Satisfactory
 2023-02-14,Uttarakhand,Kashipur,PM10,129,Moderate
 2023-02-15,Uttarakhand,Kashipur,PM2.5,240,Poor
 2023-02-16,Uttarakhand,Kashipur,PM2.5,166,Moderate
@@ -189057,6 +189191,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-24,Uttarakhand,Kashipur,PM2.5,92,Satisfactory
 2026-11-27,Uttarakhand,Kashipur,PM2.5,122,Moderate
 2026-11-29,Uttarakhand,Kashipur,PM2.5,98,Satisfactory
+2026-12-01,Uttarakhand,Kashipur,PM2.5,94,Satisfactory
 2022-04-10,Bihar,Katihar,PM10,144,Moderate
 2022-04-11,Bihar,Katihar,PM10,120,Moderate
 2022-04-12,Bihar,Katihar,PM10,130,Moderate
@@ -190481,6 +190616,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Bihar,Katihar,PM10,142,Moderate
 2026-11-28,Bihar,Katihar,PM2.5,87,Satisfactory
 2026-11-29,Bihar,Katihar,PM2.5,67,Satisfactory
+2026-12-01,Bihar,Katihar,PM2.5,79,Satisfactory
 2022-04-01,Madhya Pradesh,Katni,PM10,240,Poor
 2022-04-02,Madhya Pradesh,Katni,PM10,244,Poor
 2022-04-03,Madhya Pradesh,Katni,PM10,236,Poor
@@ -192087,6 +192223,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Madhya Pradesh,Katni,PM2.5,134,Moderate
 2026-11-28,Madhya Pradesh,Katni,PM2.5,208,Poor
 2026-11-29,Madhya Pradesh,Katni,PM2.5,213,Poor
+2026-12-01,Madhya Pradesh,Katni,PM2.5,185,Moderate
 2022-11-27,Odisha,Keonjhar,O3,152,Moderate
 2022-11-28,Odisha,Keonjhar,O3,154,Moderate
 2022-11-29,Odisha,Keonjhar,PM2.5,256,Poor
@@ -193443,6 +193580,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Rajasthan,Khairthal,PM10,267,Poor
 2026-11-28,Rajasthan,Khairthal,PM2.5,275,Poor
 2026-11-29,Rajasthan,Khairthal,PM2.5,324,Very Poor
+2026-12-01,Rajasthan,Khairthal,PM2.5,340,Very Poor
 2022-04-01,Punjab,Khanna,PM10,125,Moderate
 2022-04-02,Punjab,Khanna,PM10,120,Moderate
 2022-04-03,Punjab,Khanna,PM10,96,Satisfactory
@@ -195085,6 +195223,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Punjab,Khanna,PM2.5,251,Poor
 2026-11-28,Punjab,Khanna,PM2.5,216,Poor
 2026-11-29,Punjab,Khanna,PM2.5,110,Moderate
+2026-12-01,Punjab,Khanna,PM2.5,168,Moderate
 2026-06-30,Uttar Pradesh,Khora,PM2.5,128,Moderate
 2026-07-01,,Khora,PM2.5,203,Poor
 2026-07-02,,Khora,PM2.5,130,Moderate
@@ -195221,6 +195360,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Uttar Pradesh,Khora,PM2.5,200,Moderate
 2026-11-28,Uttar Pradesh,Khora,PM2.5,298,Poor
 2026-11-29,Uttar Pradesh,Khora,PM2.5,266,Poor
+2026-12-01,Uttar Pradesh,Khora,PM2.5,269,Poor
 2022-06-03,Uttar Pradesh,Khurja,PM2.5,213,Poor
 2022-06-04,Uttar Pradesh,Khurja,PM10,136,Moderate
 2022-06-05,Uttar Pradesh,Khurja,PM10,150,Moderate
@@ -196699,6 +196839,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Uttar Pradesh,Khurja,PM2.5,227,Poor
 2026-11-28,Uttar Pradesh,Khurja,PM2.5,234,Poor
 2026-11-29,Uttar Pradesh,Khurja,PM2.5,149,Moderate
+2026-12-01,Uttar Pradesh,Khurja,PM2.5,171,Moderate
 2022-04-01,Bihar,Kishanganj,PM2.5,122,Moderate
 2022-04-02,Bihar,Kishanganj,PM10,75,Satisfactory
 2022-04-03,Bihar,Kishanganj,O3,46,Good
@@ -198103,6 +198244,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Bihar,Kishanganj,PM2.5,66,Satisfactory
 2026-11-28,Bihar,Kishanganj,PM2.5,65,Satisfactory
 2026-11-29,Bihar,Kishanganj,PM2.5,44,Good
+2026-12-01,Bihar,Kishanganj,PM2.5,78,Satisfactory
 2026-10-28,,Kiul,PM2.5,263,Poor
 2026-10-29,,Kiul,PM2.5,135,Moderate
 2026-10-31,,Kiul,PM10,53,Satisfactory
@@ -198133,6 +198275,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,,Kiul,PM10,115,Moderate
 2026-11-28,,Kiul,PM2.5,142,Moderate
 2026-11-29,,Kiul,PM10,124,Moderate
+2026-12-01,,Kiul,PM2.5,125,Moderate
 2022-04-01,Kerala,Kochi,PM2.5,126,Moderate
 2022-04-02,Kerala,Kochi,PM2.5,60,Satisfactory
 2022-04-03,Kerala,Kochi,PM2.5,82,Satisfactory
@@ -200203,6 +200346,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-24,Nagaland,Kohima,SO2,64,Satisfactory
 2026-11-25,Nagaland,Kohima,SO2,63,Satisfactory
 2026-11-29,Nagaland,Kohima,SO2,64,Satisfactory
+2026-12-01,Nagaland,Kohima,SO2,65,Satisfactory
 2022-04-01,Karnataka,Kolar,PM10,98,Satisfactory
 2022-04-05,Karnataka,Kolar,PM2.5,87,Satisfactory
 2022-04-06,Karnataka,Kolar,PM10,79,Satisfactory
@@ -200793,6 +200937,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Karnataka,Kolar,PM10,55,Satisfactory
 2026-11-28,Karnataka,Kolar,CO,65,Satisfactory
 2026-11-29,Karnataka,Kolar,CO,70,Satisfactory
+2026-12-01,Karnataka,Kolar,CO,87,Satisfactory
 2023-04-25,Maharashtra,Kolhapur,O3,92,Satisfactory
 2023-04-26,Maharashtra,Kolhapur,"PM10,O3",62,Satisfactory
 2023-04-27,Maharashtra,Kolhapur,O3,70,Satisfactory
@@ -202064,6 +202209,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Maharashtra,Kolhapur,PM10,77,Satisfactory
 2026-11-28,Maharashtra,Kolhapur,PM2.5 PM10,64,Satisfactory
 2026-11-29,Maharashtra,Kolhapur,PM10,77,Satisfactory
+2026-12-01,Maharashtra,Kolhapur,PM10,107,Moderate
 2022-04-01,West Bengal,Kolkata,"PM10,NO2",70,Satisfactory
 2022-04-02,West Bengal,Kolkata,"PM10,NO2",65,Satisfactory
 2022-04-03,West Bengal,Kolkata,"PM10,NO2",57,Satisfactory
@@ -203746,6 +203892,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,West Bengal,Kolkata,PM2.5,138,Moderate
 2026-11-28,West Bengal,Kolkata,PM2.5 PM10,91,Satisfactory
 2026-11-29,West Bengal,Kolkata,PM2.5 PM10,72,Satisfactory
+2026-12-01,West Bengal,Kolkata,PM10,77,Satisfactory
 2022-04-01,Kerala,Kollam,PM10,81,Satisfactory
 2022-04-02,Kerala,Kollam,PM10,81,Satisfactory
 2022-04-03,Kerala,Kollam,PM10,84,Satisfactory
@@ -207384,6 +207531,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Chhattisgarh,Korba,PM10,65,Satisfactory
 2026-11-28,Chhattisgarh,Korba,PM10,65,Satisfactory
 2026-11-29,Chhattisgarh,Korba,PM10,60,Satisfactory
+2026-12-01,Chhattisgarh,Korba,PM10,47,Good
 2022-04-02,Rajasthan,Kota,PM2.5,129,Moderate
 2022-04-03,Rajasthan,Kota,PM2.5,141,Moderate
 2022-04-04,Rajasthan,Kota,PM2.5,136,Moderate
@@ -209036,6 +209184,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Rajasthan,Kota,PM2.5 PM10,184,Moderate
 2026-11-28,Rajasthan,Kota,PM2.5 PM10,152,Moderate
 2026-11-29,Rajasthan,Kota,UNKNOWN,168,Moderate
+2026-12-01,Rajasthan,Kota,PM2.5,238,Poor
 2026-11-03,,Kotputli,O3,52,Satisfactory
 2026-11-04,,Kotputli,PM2.5,101,Moderate
 2026-11-05,,Kotputli,PM2.5,99,Satisfactory
@@ -209053,6 +209202,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,,Kotputli,O3,84,Satisfactory
 2026-11-28,,Kotputli,O3,126,Moderate
 2026-11-29,,Kotputli,O3,125,Moderate
+2026-12-01,,Kotputli,PM10,116,Moderate
 2022-04-01,Kerala,Kozhikode,PM10,57,Satisfactory
 2022-04-02,Kerala,Kozhikode,PM10,54,Satisfactory
 2022-04-03,Kerala,Kozhikode,PM10,58,Satisfactory
@@ -210624,6 +210774,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,,Kurnool,PM2.5,61,Satisfactory
 2026-11-28,,Kurnool,PM2.5,68,Satisfactory
 2026-11-29,,Kurnool,PM2.5,81,Satisfactory
+2026-12-01,,Kurnool,PM2.5,79,Satisfactory
 2022-04-02,Haryana,Kurukshetra,O3,171,Moderate
 2022-04-03,Haryana,Kurukshetra,O3,218,Poor
 2022-04-04,Haryana,Kurukshetra,PM2.5,238,Poor
@@ -211965,6 +212116,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Haryana,Kurukshetra,PM2.5,238,Poor
 2026-11-28,Haryana,Kurukshetra,PM2.5,228,Poor
 2026-11-29,Haryana,Kurukshetra,PM2.5,167,Moderate
+2026-12-01,Haryana,Kurukshetra,PM2.5,154,Moderate
 2023-05-23,Maharashtra,Latur,O3,76,Satisfactory
 2023-05-29,Maharashtra,Latur,PM10,85,Satisfactory
 2023-05-31,Maharashtra,Latur,O3,85,Satisfactory
@@ -213180,6 +213332,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Maharashtra,Latur,PM2.5,65,Satisfactory
 2026-11-28,Maharashtra,Latur,PM2.5,99,Satisfactory
 2026-11-29,Maharashtra,Latur,PM2.5,142,Moderate
+2026-12-01,Maharashtra,Latur,PM2.5,139,Moderate
 2026-08-11,,Leh,CO,183,Moderate
 2026-08-12,,Leh,CO,183,Moderate
 2026-08-13,,Leh,CO,184,Moderate
@@ -213259,6 +213412,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-26,,Leh,PM10,59,Satisfactory
 2026-11-27,,Leh,PM10,58,Satisfactory
 2026-11-29,,Leh,PM10,57,Satisfactory
+2026-12-01,,Leh,PM10,74,Satisfactory
 2022-04-01,Uttar Pradesh,Lucknow,"PM2.5,PM10",220,Poor
 2022-04-02,Uttar Pradesh,Lucknow,"PM2.5,PM10",186,Moderate
 2022-04-03,Uttar Pradesh,Lucknow,"PM2.5,PM10",215,Poor
@@ -214946,6 +215100,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Uttar Pradesh,Lucknow,PM2.5 PM10,139,Moderate
 2026-11-28,Uttar Pradesh,Lucknow,PM2.5,183,Moderate
 2026-11-29,Uttar Pradesh,Lucknow,PM2.5,199,Moderate
+2026-12-01,Uttar Pradesh,Lucknow,PM2.5,226,Poor
 2022-04-01,Punjab,Ludhiana,PM10,126,Moderate
 2022-04-02,Punjab,Ludhiana,PM10,165,Moderate
 2022-04-03,Punjab,Ludhiana,PM10,152,Moderate
@@ -216590,6 +216745,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Punjab,Ludhiana,PM2.5,156,Moderate
 2026-11-28,Punjab,Ludhiana,PM2.5,277,Poor
 2026-11-29,Punjab,Ludhiana,PM2.5,240,Poor
+2026-12-01,Punjab,Ludhiana,PM2.5,177,Moderate
 2026-06-30,Andhra Pradesh,Machilipatnam,PM2.5,100,Satisfactory
 2026-07-01,,Machilipatnam,PM2.5,86,Satisfactory
 2026-07-02,,Machilipatnam,PM2.5,92,Satisfactory
@@ -216711,6 +216867,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Andhra Pradesh,Machilipatnam,PM10,62,Satisfactory
 2026-11-28,Andhra Pradesh,Machilipatnam,PM10,63,Satisfactory
 2026-11-29,Andhra Pradesh,Machilipatnam,PM10,65,Satisfactory
+2026-12-01,Andhra Pradesh,Machilipatnam,PM10,65,Satisfactory
 2026-10-23,,Madhubani,PM2.5,151,Moderate
 2026-10-24,,Madhubani,PM10,57,Satisfactory
 2026-10-25,,Madhubani,PM10,57,Satisfactory
@@ -218351,6 +218508,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Karnataka,Madikeri,CO,29,Good
 2026-11-28,Karnataka,Madikeri,PM10,22,Good
 2026-11-29,Karnataka,Madikeri,PM2.5,55,Satisfactory
+2026-12-01,Karnataka,Madikeri,PM10,66,Satisfactory
 2024-10-09,Tamil Nadu,Madurai,PM10,23,Good
 2024-10-10,Tamil Nadu,Madurai,PM10,28,Good
 2024-10-11,Tamil Nadu,Madurai,PM10,27,Good
@@ -219952,6 +220110,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Maharashtra,Mahad,PM10,112,Moderate
 2026-11-28,Maharashtra,Mahad,PM10,107,Moderate
 2026-11-29,Maharashtra,Mahad,PM10,116,Moderate
+2026-12-01,Maharashtra,Mahad,PM10,117,Moderate
 2022-05-11,Madhya Pradesh,Maihar,CO,87,Satisfactory
 2022-05-12,Madhya Pradesh,Maihar,CO,89,Satisfactory
 2022-05-13,Madhya Pradesh,Maihar,CO,88,Satisfactory
@@ -221090,6 +221249,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Madhya Pradesh,Maihar,PM10,60,Satisfactory
 2026-11-28,Madhya Pradesh,Maihar,PM10,60,Satisfactory
 2026-11-29,Madhya Pradesh,Maihar,PM10,60,Satisfactory
+2026-12-01,Madhya Pradesh,Maihar,PM10,60,Satisfactory
 2024-03-01,Maharashtra,Malegaon,PM10,135,Moderate
 2024-03-02,Maharashtra,Malegaon,PM10,109,Moderate
 2024-03-03,Maharashtra,Malegaon,PM10,89,Satisfactory
@@ -221995,6 +222155,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Maharashtra,Malegaon,PM2.5,150,Moderate
 2026-11-28,Maharashtra,Malegaon,PM10,164,Moderate
 2026-11-29,Maharashtra,Malegaon,PM10,171,Moderate
+2026-12-01,Maharashtra,Malegaon,PM10,166,Moderate
 2022-04-01,Punjab,Mandi Gobindgarh,PM2.5,130,Moderate
 2022-04-02,Punjab,Mandi Gobindgarh,PM2.5,96,Satisfactory
 2022-04-03,Punjab,Mandi Gobindgarh,PM2.5,45,Good
@@ -223512,6 +223673,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Punjab,Mandi Gobindgarh,PM2.5,245,Poor
 2026-11-28,Punjab,Mandi Gobindgarh,PM2.5,219,Poor
 2026-11-29,Punjab,Mandi Gobindgarh,PM2.5,232,Poor
+2026-12-01,Punjab,Mandi Gobindgarh,PM2.5,224,Poor
 2022-04-01,Madhya Pradesh,Mandideep,PM10,94,Satisfactory
 2022-04-02,Madhya Pradesh,Mandideep,PM10,136,Moderate
 2022-04-03,Madhya Pradesh,Mandideep,PM10,134,Moderate
@@ -225093,6 +225255,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Madhya Pradesh,Mandideep,PM10,192,Moderate
 2026-11-28,Madhya Pradesh,Mandideep,PM10,195,Moderate
 2026-11-29,Madhya Pradesh,Mandideep,PM2.5,152,Moderate
+2026-12-01,Madhya Pradesh,Mandideep,PM2.5,250,Poor
 2022-04-01,Haryana,Mandikhera,PM10,91,Satisfactory
 2022-04-02,Haryana,Mandikhera,PM10,89,Satisfactory
 2022-04-03,Haryana,Mandikhera,PM10,91,Satisfactory
@@ -226363,6 +226526,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Haryana,Mandikhera,PM2.5,115,Moderate
 2026-11-28,Haryana,Mandikhera,PM2.5,289,Poor
 2026-11-29,Haryana,Mandikhera,PM2.5,255,Poor
+2026-12-01,Haryana,Mandikhera,PM2.5,211,Poor
 2022-04-01,Haryana,Manesar,PM2.5,249,Poor
 2022-04-02,Haryana,Manesar,PM2.5,255,Poor
 2022-04-03,Haryana,Manesar,PM2.5,207,Poor
@@ -227634,6 +227798,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Haryana,Manesar,PM2.5,166,Moderate
 2026-11-28,Haryana,Manesar,PM2.5,224,Poor
 2026-11-29,Haryana,Manesar,PM2.5,210,Poor
+2026-12-01,Haryana,Manesar,PM2.5,185,Moderate
 2022-04-01,Karnataka,Mangalore,CO,56,Satisfactory
 2022-04-02,Karnataka,Mangalore,CO,53,Satisfactory
 2022-04-03,Karnataka,Mangalore,CO,54,Satisfactory
@@ -228994,6 +229159,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Karnataka,Mangalore,PM10,73,Satisfactory
 2026-11-28,Karnataka,Mangalore,PM10,91,Satisfactory
 2026-11-29,Karnataka,Mangalore,PM10,83,Satisfactory
+2026-12-01,Karnataka,Mangalore,PM10,83,Satisfactory
 2022-04-05,Bihar,Manguraha,PM10,212,Poor
 2022-04-06,Bihar,Manguraha,O3,91,Satisfactory
 2022-04-08,Bihar,Manguraha,CO,125,Moderate
@@ -230074,6 +230240,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Bihar,Manguraha,PM2.5,63,Satisfactory
 2026-11-28,Bihar,Manguraha,PM2.5,71,Satisfactory
 2026-11-29,Bihar,Manguraha,PM2.5,54,Satisfactory
+2026-12-01,Bihar,Manguraha,PM2.5,47,Good
 2026-06-30,Uttar Pradesh,Mathura,PM10,133,Moderate
 2026-07-01,Uttar Pradesh,Mathura,PM10,133,Moderate
 2026-07-02,,Mathura,PM2.5,90,Satisfactory
@@ -230194,6 +230361,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Uttar Pradesh,Mathura,PM10,65,Satisfactory
 2026-11-28,Uttar Pradesh,Mathura,PM10,100,Satisfactory
 2026-11-29,Uttar Pradesh,Mathura,PM2.5,127,Moderate
+2026-12-01,Uttar Pradesh,Mathura,PM2.5,104,Moderate
 2022-04-01,Uttar Pradesh,Meerut,"O3,PM2.5,PM10",247,Poor
 2022-04-02,Uttar Pradesh,Meerut,"O3,PM2.5,PM10",280,Poor
 2022-04-03,Uttar Pradesh,Meerut,"PM10,O3",295,Poor
@@ -231879,6 +232047,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Uttar Pradesh,Meerut,PM2.5 PM10,317,Very Poor
 2026-11-28,Uttar Pradesh,Meerut,PM2.5 PM10,263,Poor
 2026-11-29,Uttar Pradesh,Meerut,PM2.5,193,Moderate
+2026-12-01,Uttar Pradesh,Meerut,PM2.5,204,Poor
 2026-06-30,Gujarat,Mehsana,CO,67,Satisfactory
 2026-07-01,,Mehsana,CO,67,Satisfactory
 2026-07-02,,Mehsana,CO,66,Satisfactory
@@ -232026,6 +232195,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Gujarat,Mehsana,PM10,77,Satisfactory
 2026-11-28,Gujarat,Mehsana,PM10,79,Satisfactory
 2026-11-29,Gujarat,Mehsana,PM10,73,Satisfactory
+2026-12-01,Gujarat,Mehsana,PM10,81,Satisfactory
 2023-03-14,Chhattisgarh,Milupara,PM2.5,58,Satisfactory
 2023-03-16,Chhattisgarh,Milupara,PM10,80,Satisfactory
 2023-03-17,Chhattisgarh,Milupara,PM2.5,52,Satisfactory
@@ -233306,6 +233476,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-25,Maharashtra,Mira-Bhayandar,PM10,110,Moderate
 2026-11-26,Maharashtra,Mira-Bhayandar,PM10,106,Moderate
 2026-11-29,Maharashtra,Mira-Bhayandar,PM10,118,Moderate
+2026-12-01,Maharashtra,Mira-Bhayandar,PM10,130,Moderate
 2026-06-30,Uttar Pradesh,Modinagar,PM2.5,190,Moderate
 2026-07-01,,Modinagar,PM2.5,90,Satisfactory
 2026-07-02,,Modinagar,CO,116,Moderate
@@ -233409,6 +233580,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-21,Uttar Pradesh,Modinagar,PM2.5,116,Moderate
 2026-11-28,Uttar Pradesh,Modinagar,PM2.5,255,Poor
 2026-11-29,Uttar Pradesh,Modinagar,PM2.5,131,Moderate
+2026-12-01,Uttar Pradesh,Modinagar,PM2.5,149,Moderate
 2022-04-01,Uttar Pradesh,Moradabad,"PM2.5,PM10",161,Moderate
 2022-04-02,Uttar Pradesh,Moradabad,"O3,PM2.5,PM10",132,Moderate
 2022-04-03,Uttar Pradesh,Moradabad,"PM2.5,PM10",157,Moderate
@@ -235100,6 +235272,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Uttar Pradesh,Moradabad,PM2.5,156,Moderate
 2026-11-28,Uttar Pradesh,Moradabad,PM2.5,135,Moderate
 2026-11-29,Uttar Pradesh,Moradabad,PM2.5 PM10,108,Moderate
+2026-12-01,Uttar Pradesh,Moradabad,PM10,119,Moderate
 2022-04-01,Bihar,Motihari,PM2.5,199,Moderate
 2022-04-02,Bihar,Motihari,PM10,158,Moderate
 2022-04-03,Bihar,Motihari,PM10,120,Moderate
@@ -236455,6 +236628,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Bihar,Motihari,PM2.5,178,Moderate
 2026-11-28,Bihar,Motihari,PM2.5,179,Moderate
 2026-11-29,Bihar,Motihari,PM2.5,140,Moderate
+2026-12-01,Bihar,Motihari,PM2.5,120,Moderate
 2022-04-01,Maharashtra,Mumbai,"PM2.5,PM10",196,Moderate
 2022-04-02,Maharashtra,Mumbai,"PM2.5,PM10",214,Poor
 2022-04-03,Maharashtra,Mumbai,"PM2.5,PM10",172,Moderate
@@ -238135,6 +238309,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Maharashtra,Mumbai,PM2.5,120,Moderate
 2026-11-28,Maharashtra,Mumbai,PM2.5,128,Moderate
 2026-11-29,Maharashtra,Mumbai,PM2.5 PM10,110,Moderate
+2026-12-01,Maharashtra,Mumbai,PM2.5,150,Moderate
 2022-04-01,Bihar,Munger,PM10,234,Poor
 2022-04-02,Bihar,Munger,PM2.5,249,Poor
 2022-04-03,Bihar,Munger,PM2.5,228,Poor
@@ -239541,6 +239716,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Bihar,Munger,PM10,131,Moderate
 2026-11-28,Bihar,Munger,PM10,125,Moderate
 2026-11-29,Bihar,Munger,PM10,113,Moderate
+2026-12-01,Bihar,Munger,PM10,106,Moderate
 2022-04-01,Uttar Pradesh,Muzaffarnagar,O3,217,Poor
 2022-04-02,Uttar Pradesh,Muzaffarnagar,O3,260,Poor
 2022-04-03,Uttar Pradesh,Muzaffarnagar,PM10,288,Poor
@@ -241121,6 +241297,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Uttar Pradesh,Muzaffarnagar,PM2.5,226,Poor
 2026-11-28,Uttar Pradesh,Muzaffarnagar,PM2.5,229,Poor
 2026-11-29,Uttar Pradesh,Muzaffarnagar,PM2.5,218,Poor
+2026-12-01,Uttar Pradesh,Muzaffarnagar,PM2.5,239,Poor
 2022-04-01,Bihar,Muzaffarpur,PM2.5,188,Moderate
 2022-04-02,Bihar,Muzaffarpur,"PM2.5,PM10",158,Moderate
 2022-04-03,Bihar,Muzaffarpur,"PM2.5,PM10",108,Moderate
@@ -242739,6 +242916,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Bihar,Muzaffarpur,PM2.5,131,Moderate
 2026-11-28,Bihar,Muzaffarpur,PM2.5 PM10,102,Moderate
 2026-11-29,Bihar,Muzaffarpur,PM2.5,94,Satisfactory
+2026-12-01,Bihar,Muzaffarpur,PM2.5 PM10,92,Satisfactory
 2022-04-01,Karnataka,Mysuru,PM10,62,Satisfactory
 2022-04-02,Karnataka,Mysuru,PM10,52,Satisfactory
 2022-04-03,Karnataka,Mysuru,PM10,57,Satisfactory
@@ -244354,6 +244532,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Karnataka,Mysuru,PM10,65,Satisfactory
 2026-11-28,Karnataka,Mysuru,PM10,63,Satisfactory
 2026-11-29,Karnataka,Mysuru,PM10,84,Satisfactory
+2026-12-01,Karnataka,Mysuru,PM10,114,Moderate
 2023-02-08,Assam,Nagaon,PM2.5,268,Poor
 2023-02-09,Assam,Nagaon,PM2.5,129,Moderate
 2023-02-11,Assam,Nagaon,PM2.5,204,Poor
@@ -245587,6 +245766,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Assam,Nagaon,PM2.5,73,Satisfactory
 2026-11-28,Assam,Nagaon,PM2.5,67,Satisfactory
 2026-11-29,Assam,Nagaon,PM2.5,75,Satisfactory
+2026-12-01,Assam,Nagaon,PM2.5,74,Satisfactory
 2024-10-18,Tamil Nadu,Nagapattinam,PM2.5,54,Satisfactory
 2024-10-19,Tamil Nadu,Nagapattinam,PM2.5,53,Satisfactory
 2024-10-20,Tamil Nadu,Nagapattinam,PM10,48,Good
@@ -247085,6 +247265,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Rajasthan,Nagaur,PM10,227,Poor
 2026-11-28,Rajasthan,Nagaur,PM10,189,Moderate
 2026-11-29,Rajasthan,Nagaur,PM10,194,Moderate
+2026-12-01,Rajasthan,Nagaur,PM2.5,190,Moderate
 2022-04-01,Maharashtra,Nagpur,PM10,84,Satisfactory
 2022-04-02,Maharashtra,Nagpur,PM10,95,Satisfactory
 2022-04-04,Maharashtra,Nagpur,PM10,98,Satisfactory
@@ -248761,6 +248942,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Maharashtra,Nagpur,PM2.5,255,Poor
 2026-11-28,Maharashtra,Nagpur,PM2.5,236,Poor
 2026-11-29,Maharashtra,Nagpur,PM2.5,237,Poor
+2026-12-01,Maharashtra,Nagpur,PM2.5,260,Poor
 2022-04-07,Arunachal Pradesh,Naharlagun,SO2,61,Satisfactory
 2022-04-09,Arunachal Pradesh,Naharlagun,SO2,64,Satisfactory
 2022-04-30,Arunachal Pradesh,Naharlagun,SO2,63,Satisfactory
@@ -250947,6 +251129,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Assam,Nalbari,PM2.5,57,Satisfactory
 2026-11-28,Assam,Nalbari,PM2.5,47,Good
 2026-11-29,Assam,Nalbari,PM2.5,58,Satisfactory
+2026-12-01,Assam,Nalbari,PM2.5,53,Satisfactory
 2025-04-02,Tamil Nadu,Namakkal,PM10,78,Satisfactory
 2025-04-03,Tamil Nadu,Namakkal,PM10,39,Good
 2025-04-04,Tamil Nadu,Namakkal,PM10,31,Good
@@ -252158,6 +252341,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-26,Maharashtra,Nanded,PM10,121,Moderate
 2026-11-28,Maharashtra,Nanded,PM10,118,Moderate
 2026-11-29,Maharashtra,Nanded,PM10,127,Moderate
+2026-12-01,Maharashtra,Nanded,PM10,141,Moderate
 2022-04-01,Gujarat,Nandesari,PM2.5,104,Moderate
 2022-04-02,Gujarat,Nandesari,PM2.5,39,Good
 2022-04-03,Gujarat,Nandesari,PM2.5,89,Satisfactory
@@ -252900,6 +253084,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Gujarat,Nandesari,PM10,69,Satisfactory
 2026-11-28,Gujarat,Nandesari,PM10,58,Satisfactory
 2026-11-29,Gujarat,Nandesari,NO2,54,Satisfactory
+2026-12-01,Gujarat,Nandesari,PM10,58,Satisfactory
 2022-04-01,Haryana,Narnaul,PM2.5,132,Moderate
 2022-04-02,Haryana,Narnaul,PM2.5,180,Moderate
 2022-04-03,Haryana,Narnaul,PM2.5,120,Moderate
@@ -254187,6 +254372,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Haryana,Narnaul,PM2.5,197,Moderate
 2026-11-28,Haryana,Narnaul,PM2.5,173,Moderate
 2026-11-29,Haryana,Narnaul,PM2.5,258,Poor
+2026-12-01,Haryana,Narnaul,PM2.5,268,Poor
 2022-04-01,Maharashtra,Nashik,PM10,87,Satisfactory
 2022-04-02,Maharashtra,Nashik,PM10,83,Satisfactory
 2022-04-03,Maharashtra,Nashik,PM10,82,Satisfactory
@@ -255764,6 +255950,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Maharashtra,Nashik,PM10,116,Moderate
 2026-11-28,Maharashtra,Nashik,PM10,116,Moderate
 2026-11-29,Maharashtra,Nashik,PM10,114,Moderate
+2026-12-01,Maharashtra,Nashik,UNKNOWN,125,Moderate
 2022-04-01,Maharashtra,Navi Mumbai,"PM10,SO2",128,Moderate
 2022-04-02,Maharashtra,Navi Mumbai,PM10,232,Poor
 2022-04-03,Maharashtra,Navi Mumbai,PM10,186,Moderate
@@ -257449,6 +257636,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Maharashtra,Navi Mumbai,PM10,114,Moderate
 2026-11-28,Maharashtra,Navi Mumbai,PM2.5 PM10,104,Moderate
 2026-11-29,Maharashtra,Navi Mumbai,PM10,116,Moderate
+2026-12-01,Maharashtra,Navi Mumbai,PM2.5 PM10,134,Moderate
 2022-11-27,Odisha,Nayagarh,PM10,113,Moderate
 2022-11-28,Odisha,Nayagarh,PM10,123,Moderate
 2022-11-29,Odisha,Nayagarh,PM2.5,132,Moderate
@@ -258633,8 +258821,10 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Odisha,Nayagarh,PM10,144,Moderate
 2026-11-28,Odisha,Nayagarh,PM10,149,Moderate
 2026-11-29,Odisha,Nayagarh,PM10,100,Satisfactory
+2026-12-01,Odisha,Nayagarh,PM10,80,Satisfactory
 2026-11-28,,Neemrana,PM10,129,Moderate
 2026-11-29,,Neemrana,PM2.5,217,Poor
+2026-12-01,,Neemrana,PM2.5,167,Moderate
 2026-07-01,,Nellore,PM10,73,Satisfactory
 2026-07-02,,Nellore,PM10,66,Satisfactory
 2026-07-03,Andhra Pradesh,Nellore,PM10,74,Satisfactory
@@ -258770,6 +258960,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Andhra Pradesh,Nellore,O3,64,Satisfactory
 2026-11-28,Andhra Pradesh,Nellore,PM2.5,53,Satisfactory
 2026-11-29,Andhra Pradesh,Nellore,PM2.5,54,Satisfactory
+2026-12-01,Andhra Pradesh,Nellore,PM2.5,53,Satisfactory
 2022-04-01,Uttar Pradesh,Noida,PM10,219,Poor
 2022-04-02,Uttar Pradesh,Noida,PM10,243,Poor
 2022-04-03,Uttar Pradesh,Noida,PM10,247,Poor
@@ -260041,6 +260232,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Uttar Pradesh,Noida,PM2.5,245,Poor
 2026-11-28,Uttar Pradesh,Noida,PM2.5 PM10,295,Poor
 2026-11-29,Uttar Pradesh,Noida,PM2.5,223,Poor
+2026-12-01,Uttar Pradesh,Noida,PM2.5,229,Poor
 2026-10-27,,Ongole,PM2.5,56,Satisfactory
 2026-10-28,,Ongole,PM2.5,47,Good
 2026-10-29,,Ongole,PM10,42,Good
@@ -260074,6 +260266,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,,Ongole,PM2.5,61,Satisfactory
 2026-11-28,,Ongole,PM2.5,84,Satisfactory
 2026-11-29,,Ongole,PM2.5,96,Satisfactory
+2026-12-01,,Ongole,PM2.5,93,Satisfactory
 2022-08-27,Tamil Nadu,Ooty,CO,56,Satisfactory
 2022-08-28,Tamil Nadu,Ooty,CO,56,Satisfactory
 2022-08-29,Tamil Nadu,Ooty,CO,56,Satisfactory
@@ -262524,6 +262717,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Rajasthan,Pali,PM2.5,100,Satisfactory
 2026-11-28,Rajasthan,Pali,PM2.5,113,Moderate
 2026-11-29,Rajasthan,Pali,PM2.5,125,Moderate
+2026-12-01,Rajasthan,Pali,PM2.5,205,Poor
 2023-03-17,Tamil Nadu,Palkalaiperur,SO2,52,Satisfactory
 2023-03-18,Tamil Nadu,Palkalaiperur,SO2,52,Satisfactory
 2023-03-19,Tamil Nadu,Palkalaiperur,SO2,53,Satisfactory
@@ -264517,6 +264711,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Haryana,Palwal,PM10,87,Satisfactory
 2026-11-28,Haryana,Palwal,CO,124,Moderate
 2026-11-29,Haryana,Palwal,PM10,88,Satisfactory
+2026-12-01,Haryana,Palwal,PM10,104,Moderate
 2026-06-30,Jammu and Kashmir,Pampore,PM10,73,Satisfactory
 2026-07-01,,Pampore,PM10,83,Satisfactory
 2026-07-02,,Pampore,PM10,39,Good
@@ -265147,6 +265342,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Haryana,Panchgaon,PM2.5,260,Poor
 2026-11-28,Haryana,Panchgaon,PM2.5,300,Poor
 2026-11-29,Haryana,Panchgaon,PM2.5,282,Poor
+2026-12-01,Haryana,Panchgaon,PM2.5,283,Poor
 2022-04-01,Haryana,Panchkula,PM2.5,231,Poor
 2022-04-02,Haryana,Panchkula,PM2.5,161,Moderate
 2022-04-03,Haryana,Panchkula,PM2.5,136,Moderate
@@ -267644,6 +267840,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,,Paradeep,PM2.5,242,Poor
 2026-11-28,,Paradeep,PM2.5,202,Poor
 2026-11-29,,Paradeep,PM10,94,Satisfactory
+2026-12-01,,Paradeep,PM2.5,98,Satisfactory
 2023-06-20,Maharashtra,Parbhani,PM10,112,Moderate
 2023-06-21,Maharashtra,Parbhani,PM10,96,Satisfactory
 2023-06-22,Maharashtra,Parbhani,O3,96,Satisfactory
@@ -268677,6 +268874,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Maharashtra,Parbhani,PM10,108,Moderate
 2026-11-28,Maharashtra,Parbhani,O3,114,Moderate
 2026-11-29,Maharashtra,Parbhani,PM10,118,Moderate
+2026-12-01,Maharashtra,Parbhani,PM10,123,Moderate
 2024-03-01,Jharkhand,Pathardih,CO,125,Moderate
 2024-03-02,Jharkhand,Pathardih,CO,130,Moderate
 2024-03-03,Jharkhand,Pathardih,CO,120,Moderate
@@ -270364,6 +270562,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Punjab,Patiala,PM10,151,Moderate
 2026-11-28,Punjab,Patiala,PM10,157,Moderate
 2026-11-29,Punjab,Patiala,PM10,137,Moderate
+2026-12-01,Punjab,Patiala,PM10,134,Moderate
 2022-04-01,Bihar,Patna,PM2.5,265,Poor
 2022-04-02,Bihar,Patna,"PM2.5,PM10",236,Poor
 2022-04-03,Bihar,Patna,"PM2.5,PM10",193,Moderate
@@ -272056,10 +272255,12 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Bihar,Patna,PM2.5 PM10,160,Moderate
 2026-11-28,Bihar,Patna,PM2.5 PM10,145,Moderate
 2026-11-29,Bihar,Patna,PM2.5 PM10,160,Moderate
+2026-12-01,Bihar,Patna,PM10,128,Moderate
 2026-09-18,Tamil Nadu,Perundurai,PM10,43,Good
 2026-10-14,Tamil Nadu,Perundurai,PM10,102,Moderate
 2026-10-15,Tamil Nadu,Perundurai,PM10,91,Satisfactory
 2026-11-29,Tamil Nadu,Perundurai,PM10,58,Satisfactory
+2026-12-01,Tamil Nadu,Perundurai,PM10,58,Satisfactory
 2023-05-16,Maharashtra,Pimpri Chinchwad,PM10,68,Satisfactory
 2023-05-17,Maharashtra,Pimpri Chinchwad,PM10,71,Satisfactory
 2023-05-18,Maharashtra,Pimpri Chinchwad,"PM2.5,PM10",94,Satisfactory
@@ -272798,6 +272999,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Maharashtra,Pimpri-Chinchwad,PM10,143,Moderate
 2026-11-28,Maharashtra,Pimpri-Chinchwad,PM10,130,Moderate
 2026-11-29,Maharashtra,Pimpri-Chinchwad,PM10,154,Moderate
+2026-12-01,Maharashtra,Pimpri-Chinchwad,PM2.5,175,Moderate
 2022-04-01,Madhya Pradesh,Pithampur,PM10,96,Satisfactory
 2022-04-02,Madhya Pradesh,Pithampur,PM10,111,Moderate
 2022-04-03,Madhya Pradesh,Pithampur,PM10,97,Satisfactory
@@ -274454,6 +274656,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Madhya Pradesh,Pithampur,PM2.5,215,Poor
 2026-11-28,Madhya Pradesh,Pithampur,PM2.5,185,Moderate
 2026-11-29,Madhya Pradesh,Pithampur,PM2.5,164,Moderate
+2026-12-01,Madhya Pradesh,Pithampur,PM2.5,231,Poor
 2023-03-13,Rajasthan,Pratapgarh,PM10,85,Satisfactory
 2023-03-14,Rajasthan,Pratapgarh,O3,97,Satisfactory
 2023-03-16,Rajasthan,Pratapgarh,PM10,95,Satisfactory
@@ -275756,6 +275959,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Rajasthan,Pratapgarh,O3,123,Moderate
 2026-11-28,Rajasthan,Pratapgarh,PM2.5,103,Moderate
 2026-11-29,Rajasthan,Pratapgarh,O3,117,Moderate
+2026-12-01,Rajasthan,Pratapgarh,PM2.5,185,Moderate
 2022-04-01,Uttar Pradesh,Prayagraj,PM10,156,Moderate
 2022-04-02,Uttar Pradesh,Prayagraj,PM10,141,Moderate
 2022-04-03,Uttar Pradesh,Prayagraj,PM10,128,Moderate
@@ -277441,6 +277645,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Uttar Pradesh,Prayagraj,PM10,103,Moderate
 2026-11-28,Uttar Pradesh,Prayagraj,PM10,131,Moderate
 2026-11-29,Uttar Pradesh,Prayagraj,PM2.5 PM10,139,Moderate
+2026-12-01,Uttar Pradesh,Prayagraj,PM10,132,Moderate
 2022-04-01,Puducherry,Puducherry,PM10,28,Good
 2022-04-02,Puducherry,Puducherry,CO,43,Good
 2022-04-03,Puducherry,Puducherry,CO,43,Good
@@ -279027,6 +279232,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Puducherry,Puducherry,CO,25,Good
 2026-11-28,Puducherry,Puducherry,O3,56,Satisfactory
 2026-11-29,Puducherry,Puducherry,O3,90,Satisfactory
+2026-12-01,Puducherry,Puducherry,PM2.5,78,Satisfactory
 2024-10-09,Tamil Nadu,Pudukottai,PM10,30,Good
 2024-10-10,Tamil Nadu,Pudukottai,PM10,41,Good
 2024-10-11,Tamil Nadu,Pudukottai,PM10,34,Good
@@ -280952,6 +281158,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Maharashtra,Pune,PM10,131,Moderate
 2026-11-28,Maharashtra,Pune,PM10,126,Moderate
 2026-11-29,Maharashtra,Pune,PM2.5 PM10,140,Moderate
+2026-12-01,Maharashtra,Pune,PM2.5,159,Moderate
 2022-04-02,Bihar,Purnia,NO2,86,Satisfactory
 2022-04-03,Bihar,Purnia,NO2,94,Satisfactory
 2022-04-04,Bihar,Purnia,NO2,86,Satisfactory
@@ -282458,6 +282665,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Uttar Pradesh,Raebareli,PM2.5 PM10,139,Moderate
 2026-11-28,Uttar Pradesh,Raebareli,PM2.5 PM10,181,Moderate
 2026-11-29,Uttar Pradesh,Raebareli,PM2.5,294,Poor
+2026-12-01,Uttar Pradesh,Raebareli,PM2.5 PM10,184,Moderate
 2022-04-02,Karnataka,Raichur,PM10,115,Moderate
 2022-04-03,Karnataka,Raichur,PM10,113,Moderate
 2022-04-04,Karnataka,Raichur,PM10,115,Moderate
@@ -284593,6 +284801,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Chhattisgarh,Raipur,PM10,95,Satisfactory
 2026-11-28,Chhattisgarh,Raipur,PM10,96,Satisfactory
 2026-11-29,Chhattisgarh,Raipur,PM10,79,Satisfactory
+2026-12-01,Chhattisgarh,Raipur,PM10,90,Satisfactory
 2022-11-27,Odisha,Rairangpur,PM2.5,128,Moderate
 2022-11-28,Odisha,Rairangpur,PM2.5,160,Moderate
 2022-11-29,Odisha,Rairangpur,PM2.5,198,Moderate
@@ -285827,6 +286036,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Odisha,Rairangpur,PM2.5,96,Satisfactory
 2026-11-28,Odisha,Rairangpur,PM10,101,Moderate
 2026-11-29,Odisha,Rairangpur,PM10,90,Satisfactory
+2026-12-01,Odisha,Rairangpur,PM10,80,Satisfactory
 2022-04-01,Andhra Pradesh,Rajamahendravaram,PM10,35,Good
 2022-04-02,Andhra Pradesh,Rajamahendravaram,PM10,32,Good
 2022-04-03,Andhra Pradesh,Rajamahendravaram,PM10,30,Good
@@ -287456,6 +287666,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Andhra Pradesh,Rajamahendravaram,PM10,71,Satisfactory
 2026-11-28,Andhra Pradesh,Rajamahendravaram,PM10,107,Moderate
 2026-11-29,Andhra Pradesh,Rajamahendravaram,PM10,103,Moderate
+2026-12-01,Andhra Pradesh,Rajamahendravaram,O3,101,Moderate
 2022-04-01,Bihar,Rajgir,PM2.5,240,Poor
 2022-04-02,Bihar,Rajgir,PM2.5,221,Poor
 2022-04-03,Bihar,Rajgir,PM2.5,158,Moderate
@@ -288677,6 +288888,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-26,Bihar,Rajgir,PM2.5,101,Moderate
 2026-11-28,Bihar,Rajgir,PM2.5,95,Satisfactory
 2026-11-29,Bihar,Rajgir,PM2.5,133,Moderate
+2026-12-01,Bihar,Rajgir,PM2.5,79,Satisfactory
 2026-06-30,Gujarat,Rajkot,CO,82,Satisfactory
 2026-07-01,,Rajkot,CO,84,Satisfactory
 2026-07-03,Gujarat,Rajkot,PM10,102,Moderate
@@ -288822,6 +289034,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Gujarat,Rajkot,PM2.5,151,Moderate
 2026-11-28,Gujarat,Rajkot,PM10,135,Moderate
 2026-11-29,Gujarat,Rajkot,PM2.5,160,Moderate
+2026-12-01,Gujarat,Rajkot,PM2.5,135,Moderate
 2023-03-14,Rajasthan,Rajsamand,PM10,70,Satisfactory
 2023-03-15,Rajasthan,Rajsamand,PM2.5,98,Satisfactory
 2023-03-17,Rajasthan,Rajsamand,PM10,58,Satisfactory
@@ -290093,6 +290306,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Rajasthan,Rajsamand,PM2.5,87,Satisfactory
 2026-11-28,Rajasthan,Rajsamand,PM2.5,113,Moderate
 2026-11-29,Rajasthan,Rajsamand,PM2.5,86,Satisfactory
+2026-12-01,Rajasthan,Rajsamand,PM2.5,125,Moderate
 2022-04-01,Karnataka,Ramanagara,PM10,114,Moderate
 2022-04-02,Karnataka,Ramanagara,PM10,100,Satisfactory
 2022-04-03,Karnataka,Ramanagara,PM10,98,Satisfactory
@@ -291522,6 +291736,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Karnataka,Ramanagara,PM10,44,Good
 2026-11-28,Karnataka,Ramanagara,PM10,41,Good
 2026-11-29,Karnataka,Ramanagara,PM10,117,Moderate
+2026-12-01,Karnataka,Ramanagara,PM10,131,Moderate
 2022-08-09,Tamil Nadu,Ramanathapuram,CO,123,Moderate
 2022-08-10,Tamil Nadu,Ramanathapuram,CO,120,Moderate
 2022-08-11,Tamil Nadu,Ramanathapuram,CO,103,Moderate
@@ -292592,6 +292807,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,,Ramgarh,PM2.5,104,Moderate
 2026-11-28,,Ramgarh,PM2.5,113,Moderate
 2026-11-29,,Ramgarh,PM2.5,149,Moderate
+2026-12-01,,Ramgarh,PM2.5,120,Moderate
 2024-10-18,Tamil Nadu,Ranipet,PM10,35,Good
 2024-10-19,Tamil Nadu,Ranipet,PM2.5,32,Good
 2024-10-20,Tamil Nadu,Ranipet,PM10,33,Good
@@ -298383,6 +298599,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Odisha,Rourkela,PM2.5 PM10,88,Satisfactory
 2026-11-28,Odisha,Rourkela,PM2.5 PM10,88,Satisfactory
 2026-11-29,Odisha,Rourkela,PM2.5 PM10,86,Satisfactory
+2026-12-01,Odisha,Rourkela,PM10,79,Satisfactory
 2022-04-01,Punjab,Rupnagar,PM10,103,Moderate
 2022-04-02,Punjab,Rupnagar,PM10,151,Moderate
 2022-04-03,Punjab,Rupnagar,PM10,153,Moderate
@@ -299796,6 +300013,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-26,Punjab,Rupnagar,PM10,51,Satisfactory
 2026-11-28,Punjab,Rupnagar,PM10,60,Satisfactory
 2026-11-29,Punjab,Rupnagar,PM10,54,Satisfactory
+2026-12-01,Punjab,Rupnagar,PM10,47,Good
 2022-04-03,Madhya Pradesh,Sagar,PM2.5,54,Satisfactory
 2022-04-04,Madhya Pradesh,Sagar,PM10,123,Moderate
 2022-04-05,Madhya Pradesh,Sagar,PM10,132,Moderate
@@ -301421,6 +301639,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Madhya Pradesh,Sagar,PM2.5 PM10,104,Moderate
 2026-11-28,Madhya Pradesh,Sagar,PM2.5,131,Moderate
 2026-11-29,Madhya Pradesh,Sagar,PM2.5,187,Moderate
+2026-12-01,Madhya Pradesh,Sagar,PM2.5,221,Poor
 2022-04-01,Bihar,Saharsa,PM10,211,Poor
 2022-04-02,Bihar,Saharsa,PM10,178,Moderate
 2022-04-03,Bihar,Saharsa,PM10,128,Moderate
@@ -302777,6 +302996,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Bihar,Saharsa,PM10,177,Moderate
 2026-11-28,Bihar,Saharsa,PM10,160,Moderate
 2026-11-29,Bihar,Saharsa,PM10,118,Moderate
+2026-12-01,Bihar,Saharsa,PM10,119,Moderate
 2022-09-03,Tamil Nadu,Salem,SO2,97,Satisfactory
 2022-09-04,Tamil Nadu,Salem,SO2,96,Satisfactory
 2022-09-08,Tamil Nadu,Salem,SO2,58,Satisfactory
@@ -304698,6 +304918,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-26,Bihar,Samastipur,PM10,67,Satisfactory
 2026-11-27,Bihar,Samastipur,PM10,63,Satisfactory
 2026-11-29,Bihar,Samastipur,PM10,71,Satisfactory
+2026-12-01,Bihar,Samastipur,PM10,54,Satisfactory
 2023-06-13,Maharashtra,Sangli,PM10,53,Satisfactory
 2023-06-14,Maharashtra,Sangli,PM10,48,Good
 2023-06-15,Maharashtra,Sangli,PM10,45,Good
@@ -305819,6 +306040,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Maharashtra,Sangli,PM10,81,Satisfactory
 2026-11-28,Maharashtra,Sangli,PM10,71,Satisfactory
 2026-11-29,Maharashtra,Sangli,PM10,70,Satisfactory
+2026-12-01,Maharashtra,Sangli,PM10,81,Satisfactory
 2022-04-01,Bihar,Sasaram,O3,300,Poor
 2022-04-02,Bihar,Sasaram,PM2.5,247,Poor
 2022-04-03,Bihar,Sasaram,PM2.5,234,Poor
@@ -307121,6 +307343,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Bihar,Sasaram,PM10,63,Satisfactory
 2026-11-28,Bihar,Sasaram,PM10,67,Satisfactory
 2026-11-29,Bihar,Sasaram,PM10,55,Satisfactory
+2026-12-01,Bihar,Sasaram,PM10,54,Satisfactory
 2026-06-30,Maharashtra,Satara,O3,40,Good
 2026-07-01,,Satara,O3,42,Good
 2026-07-03,Maharashtra,Satara,O3,29,Good
@@ -307249,6 +307472,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Maharashtra,Satara,O3,88,Satisfactory
 2026-11-28,Maharashtra,Satara,O3,66,Satisfactory
 2026-11-29,Maharashtra,Satara,O3,92,Satisfactory
+2026-12-01,Maharashtra,Satara,O3,95,Satisfactory
 2022-04-01,Madhya Pradesh,Satna,PM10,62,Satisfactory
 2022-04-02,Madhya Pradesh,Satna,PM10,56,Satisfactory
 2022-04-03,Madhya Pradesh,Satna,PM10,56,Satisfactory
@@ -308766,6 +308990,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Madhya Pradesh,Satna,PM10,70,Satisfactory
 2026-11-28,Madhya Pradesh,Satna,PM10,70,Satisfactory
 2026-11-29,Madhya Pradesh,Satna,PM10,70,Satisfactory
+2026-12-01,Madhya Pradesh,Satna,PM10,70,Satisfactory
 2023-03-13,Rajasthan,Sawai Madhopur,PM10,172,Moderate
 2023-03-14,Rajasthan,Sawai Madhopur,PM10,153,Moderate
 2023-03-15,Rajasthan,Sawai Madhopur,O3,152,Moderate
@@ -310032,6 +310257,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Rajasthan,Sawai Madhopur,PM2.5,139,Moderate
 2026-11-28,Rajasthan,Sawai Madhopur,PM2.5,195,Moderate
 2026-11-29,Rajasthan,Sawai Madhopur,PM2.5,183,Moderate
+2026-12-01,Rajasthan,Sawai Madhopur,PM10,150,Moderate
 2026-07-22,,Shamli,CO,79,Satisfactory
 2026-07-23,,Shamli,CO,57,Satisfactory
 2026-07-24,,Shamli,CO,83,Satisfactory
@@ -310142,6 +310368,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,,Shamli,PM2.5,179,Moderate
 2026-11-28,,Shamli,PM2.5,153,Moderate
 2026-11-29,,Shamli,PM2.5,112,Moderate
+2026-12-01,,Shamli,PM2.5,128,Moderate
 2022-04-01,Meghalaya,Shillong,O3,30,Good
 2022-04-02,Meghalaya,Shillong,O3,31,Good
 2022-04-06,Meghalaya,Shillong,PM10,59,Satisfactory
@@ -311416,6 +311643,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Meghalaya,Shillong,O3,51,Satisfactory
 2026-11-28,Meghalaya,Shillong,O3,57,Satisfactory
 2026-11-29,Meghalaya,Shillong,O3,39,Good
+2026-12-01,Meghalaya,Shillong,O3,40,Good
 2022-04-01,Karnataka,Shivamogga,PM10,55,Satisfactory
 2022-04-02,Karnataka,Shivamogga,PM10,55,Satisfactory
 2022-04-03,Karnataka,Shivamogga,PM10,71,Satisfactory
@@ -313020,6 +313248,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Karnataka,Shivamogga,O3,59,Satisfactory
 2026-11-28,Karnataka,Shivamogga,O3,47,Good
 2026-11-29,Karnataka,Shivamogga,PM10,48,Good
+2026-12-01,Karnataka,Shivamogga,O3,91,Satisfactory
 2023-03-13,Rajasthan,Sikar,PM10,196,Moderate
 2023-03-14,Rajasthan,Sikar,PM10,184,Moderate
 2023-03-15,Rajasthan,Sikar,PM10,163,Moderate
@@ -314334,6 +314563,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Rajasthan,Sikar,PM10,187,Moderate
 2026-11-28,Rajasthan,Sikar,PM10,231,Poor
 2026-11-29,Rajasthan,Sikar,PM2.5,207,Poor
+2026-12-01,Rajasthan,Sikar,PM2.5,312,Very Poor
 2023-03-13,Assam,Silchar,PM10,76,Satisfactory
 2023-03-14,Assam,Silchar,PM10,78,Satisfactory
 2023-03-15,Assam,Silchar,PM10,80,Satisfactory
@@ -315647,6 +315877,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Assam,Silchar,PM10,46,Good
 2026-11-28,Assam,Silchar,PM10,51,Satisfactory
 2026-11-29,Assam,Silchar,PM10,54,Satisfactory
+2026-12-01,Assam,Silchar,PM10,54,Satisfactory
 2022-04-02,West Bengal,Siliguri,PM10,57,Satisfactory
 2022-04-03,West Bengal,Siliguri,PM10,48,Good
 2022-04-04,West Bengal,Siliguri,PM10,66,Satisfactory
@@ -317243,6 +317474,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,West Bengal,Siliguri,PM10,93,Satisfactory
 2026-11-28,West Bengal,Siliguri,PM10,67,Satisfactory
 2026-11-29,West Bengal,Siliguri,NO2,65,Satisfactory
+2026-12-01,West Bengal,Siliguri,NO2,66,Satisfactory
 2022-04-01,Madhya Pradesh,Singrauli,PM10,361,Very Poor
 2022-04-02,Madhya Pradesh,Singrauli,PM10,352,Very Poor
 2022-04-03,Madhya Pradesh,Singrauli,PM10,320,Very Poor
@@ -318717,6 +318949,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-26,Madhya Pradesh,Singrauli,PM10,181,Moderate
 2026-11-28,Madhya Pradesh,Singrauli,PM10,270,Poor
 2026-11-29,Madhya Pradesh,Singrauli,PM2.5,271,Poor
+2026-12-01,Madhya Pradesh,Singrauli,PM10,229,Poor
 2023-03-13,Rajasthan,Sirohi,O3,91,Satisfactory
 2023-03-15,Rajasthan,Sirohi,O3,97,Satisfactory
 2023-03-16,Rajasthan,Sirohi,PM10,74,Satisfactory
@@ -319943,6 +320176,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Rajasthan,Sirohi,PM10,104,Moderate
 2026-11-28,Rajasthan,Sirohi,PM10,96,Satisfactory
 2026-11-29,Rajasthan,Sirohi,PM10,94,Satisfactory
+2026-12-01,Rajasthan,Sirohi,PM10,108,Moderate
 2022-04-01,Haryana,Sirsa,O3,152,Moderate
 2022-04-02,Haryana,Sirsa,O3,122,Moderate
 2022-04-03,Haryana,Sirsa,PM10,122,Moderate
@@ -321184,6 +321418,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Haryana,Sirsa,PM2.5,196,Moderate
 2026-11-28,Haryana,Sirsa,PM10,119,Moderate
 2026-11-29,Haryana,Sirsa,PM2.5,193,Moderate
+2026-12-01,Haryana,Sirsa,PM10,114,Moderate
 2026-10-23,,Sitamarhi,PM2.5,172,Moderate
 2026-10-24,,Sitamarhi,CO,62,Satisfactory
 2026-10-25,,Sitamarhi,CO,83,Satisfactory
@@ -321221,6 +321456,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,,Sitamarhi,PM10,149,Moderate
 2026-11-28,,Sitamarhi,PM10,144,Moderate
 2026-11-29,,Sitamarhi,PM10,104,Moderate
+2026-12-01,,Sitamarhi,PM10,137,Moderate
 2022-09-30,Assam,Sivasagar,CO,55,Satisfactory
 2022-10-01,Assam,Sivasagar,CO,38,Good
 2022-10-02,Assam,Sivasagar,PM10,23,Good
@@ -322677,6 +322913,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Assam,Sivasagar,O3,64,Satisfactory
 2026-11-28,Assam,Sivasagar,O3,57,Satisfactory
 2026-11-29,Assam,Sivasagar,O3,60,Satisfactory
+2026-12-01,Assam,Sivasagar,O3,65,Satisfactory
 2022-04-01,Bihar,Siwan,PM2.5,228,Poor
 2022-04-02,Bihar,Siwan,PM10,200,Moderate
 2022-04-03,Bihar,Siwan,PM10,158,Moderate
@@ -323805,6 +324042,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Bihar,Siwan,PM2.5,124,Moderate
 2026-11-28,Bihar,Siwan,PM2.5,113,Moderate
 2026-11-29,Bihar,Siwan,PM10,98,Satisfactory
+2026-12-01,Bihar,Siwan,PM10,70,Satisfactory
 2022-04-02,Maharashtra,Solapur,PM10,119,Moderate
 2022-04-05,Maharashtra,Solapur,CO,82,Satisfactory
 2022-04-06,Maharashtra,Solapur,PM10,93,Satisfactory
@@ -325404,6 +325642,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Maharashtra,Solapur,PM10,65,Satisfactory
 2026-11-28,Maharashtra,Solapur,PM10,78,Satisfactory
 2026-11-29,Maharashtra,Solapur,PM10,99,Satisfactory
+2026-12-01,Maharashtra,Solapur,PM2.5 PM10,106,Moderate
 2022-05-07,Haryana,Sonipat,PM10,399,Very Poor
 2022-05-08,Haryana,Sonipat,PM10,219,Poor
 2022-05-10,Haryana,Sonipat,PM10,162,Moderate
@@ -326451,6 +326690,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Haryana,Sonipat,PM2.5,179,Moderate
 2026-11-28,Haryana,Sonipat,PM2.5,234,Poor
 2026-11-29,Haryana,Sonipat,PM2.5,214,Poor
+2026-12-01,Haryana,Sonipat,PM2.5,190,Moderate
 2023-03-13,Rajasthan,Sri Ganganagar,PM10,194,Moderate
 2023-03-14,Rajasthan,Sri Ganganagar,PM2.5,223,Poor
 2023-03-15,Rajasthan,Sri Ganganagar,PM2.5,246,Poor
@@ -327707,6 +327947,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Rajasthan,Sri Ganganagar,PM10,198,Moderate
 2026-11-28,Rajasthan,Sri Ganganagar,PM10,178,Moderate
 2026-11-29,Rajasthan,Sri Ganganagar,PM10,159,Moderate
+2026-12-01,Rajasthan,Sri Ganganagar,PM10,137,Moderate
 2025-02-20,Andaman and Nicobar Islands,Sri Vijaya Puram,O3,66,Satisfactory
 2025-02-21,Andaman and Nicobar Islands,Sri Vijaya Puram,PM10,67,Satisfactory
 2025-02-22,Andaman and Nicobar Islands,Sri Vijaya Puram,O3,131,Moderate
@@ -327880,6 +328121,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,,Srikakulam,PM2.5,73,Satisfactory
 2026-11-28,,Srikakulam,PM2.5,88,Satisfactory
 2026-11-29,,Srikakulam,PM10,72,Satisfactory
+2026-12-01,,Srikakulam,PM10,61,Satisfactory
 2022-04-01,Jammu and Kashmir,Srinagar,PM10,44,Good
 2022-04-02,Jammu and Kashmir,Srinagar,PM10,42,Good
 2022-04-03,Jammu and Kashmir,Srinagar,NH3,39,Good
@@ -328653,6 +328895,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Jammu and Kashmir,Srinagar,PM10,145,Moderate
 2026-11-28,Jammu and Kashmir,Srinagar,PM2.5 PM10,144,Moderate
 2026-11-29,Jammu and Kashmir,Srinagar,PM2.5,176,Moderate
+2026-12-01,Jammu and Kashmir,Srinagar,PM2.5 PM10,200,Moderate
 2022-11-27,Odisha,Suakati,PM2.5,123,Moderate
 2022-11-28,Odisha,Suakati,O3,186,Moderate
 2022-11-29,Odisha,Suakati,PM2.5,231,Poor
@@ -329800,6 +330043,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Odisha,Suakati,PM2.5,174,Moderate
 2026-11-28,Odisha,Suakati,PM2.5,171,Moderate
 2026-11-29,Odisha,Suakati,PM2.5,121,Moderate
+2026-12-01,Odisha,Suakati,PM2.5,113,Moderate
 2022-11-04,Gujarat,Surat,PM2.5,251,Poor
 2022-11-05,Gujarat,Surat,PM2.5,247,Poor
 2022-11-06,Gujarat,Surat,PM2.5,247,Poor
@@ -331020,6 +331264,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Gujarat,Surat,O3,141,Moderate
 2026-11-28,Gujarat,Surat,O3,129,Moderate
 2026-11-29,Gujarat,Surat,O3,135,Moderate
+2026-12-01,Gujarat,Surat,PM10 CO,98,Satisfactory
 2022-04-01,Odisha,Talcher,PM10,37,Good
 2022-04-02,Odisha,Talcher,CO,86,Satisfactory
 2022-04-04,Odisha,Talcher,CO,81,Satisfactory
@@ -332454,6 +332699,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Odisha,Talcher,PM2.5,201,Poor
 2026-11-28,Odisha,Talcher,PM10,188,Moderate
 2026-11-29,Odisha,Talcher,PM10,179,Moderate
+2026-12-01,Odisha,Talcher,PM10,185,Moderate
 2022-11-27,Odisha,Tensa,NO2,116,Moderate
 2022-11-28,Odisha,Tensa,PM2.5,140,Moderate
 2022-11-29,Odisha,Tensa,PM2.5,220,Poor
@@ -333616,6 +333862,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Odisha,Tensa,PM10,138,Moderate
 2026-11-28,Odisha,Tensa,PM10,117,Moderate
 2026-11-29,Odisha,Tensa,PM10,101,Moderate
+2026-12-01,Odisha,Tensa,PM10,85,Satisfactory
 2022-04-01,Maharashtra,Thane,O3,235,Poor
 2022-04-02,Maharashtra,Thane,O3,258,Poor
 2022-04-03,Maharashtra,Thane,PM10,203,Poor
@@ -335158,6 +335405,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Maharashtra,Thane,PM10,82,Satisfactory
 2026-11-28,Maharashtra,Thane,PM10,105,Moderate
 2026-11-29,Maharashtra,Thane,PM10,117,Moderate
+2026-12-01,Maharashtra,Thane,PM10,119,Moderate
 2024-10-09,Tamil Nadu,Thanjavur,PM10,28,Good
 2024-10-10,Tamil Nadu,Thanjavur,PM10,24,Good
 2024-10-11,Tamil Nadu,Thanjavur,PM10,41,Good
@@ -337208,6 +337456,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Kerala,Thiruvananthapuram,PM2.5 PM10,40,Good
 2026-11-28,Kerala,Thiruvananthapuram,PM10 SO2,30,Good
 2026-11-29,Kerala,Thiruvananthapuram,PM10,54,Satisfactory
+2026-12-01,Kerala,Thiruvananthapuram,PM10,69,Satisfactory
 2022-04-01,Tamil Nadu,Thoothukudi,PM10,52,Satisfactory
 2022-04-02,Tamil Nadu,Thoothukudi,PM10,73,Satisfactory
 2022-04-03,Tamil Nadu,Thoothukudi,PM10,100,Satisfactory
@@ -338821,6 +339070,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Tamil Nadu,Thoothukudi,O3,30,Good
 2026-11-28,Tamil Nadu,Thoothukudi,CO,32,Good
 2026-11-29,Tamil Nadu,Thoothukudi,PM10,63,Satisfactory
+2026-12-01,Tamil Nadu,Thoothukudi,PM10,73,Satisfactory
 2022-04-01,Kerala,Thrissur,PM2.5,91,Satisfactory
 2022-04-02,Kerala,Thrissur,PM2.5,94,Satisfactory
 2022-04-06,Kerala,Thrissur,PM2.5,98,Satisfactory
@@ -340186,6 +340436,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Kerala,Thrissur,PM10,53,Satisfactory
 2026-11-28,Kerala,Thrissur,PM10,52,Satisfactory
 2026-11-29,Kerala,Thrissur,PM10,54,Satisfactory
+2026-12-01,Kerala,Thrissur,PM10,55,Satisfactory
 2023-12-21,Tamil Nadu,Tiruchirappalli,PM10,107,Moderate
 2023-12-24,Tamil Nadu,Tiruchirappalli,PM10,92,Satisfactory
 2023-12-25,Tamil Nadu,Tiruchirappalli,PM10,74,Satisfactory
@@ -341217,6 +341468,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Andhra Pradesh,Tirumala,NO2,53,Satisfactory
 2026-11-28,Andhra Pradesh,Tirumala,PM2.5,63,Satisfactory
 2026-11-29,Andhra Pradesh,Tirumala,PM2.5,97,Satisfactory
+2026-12-01,Andhra Pradesh,Tirumala,PM2.5,75,Satisfactory
 2024-08-12,Tamil Nadu,Tirunelveli,CO,30,Good
 2024-08-15,Tamil Nadu,Tirunelveli,CO,39,Good
 2024-08-16,Tamil Nadu,Tirunelveli,CO,40,Good
@@ -343084,6 +343336,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-26,Andhra Pradesh,Tirupati,PM2.5,63,Satisfactory
 2026-11-27,Andhra Pradesh,Tirupati,PM2.5,59,Satisfactory
 2026-11-29,Andhra Pradesh,Tirupati,PM2.5,98,Satisfactory
+2026-12-01,Andhra Pradesh,Tirupati,PM2.5,101,Moderate
 2022-08-27,Tamil Nadu,Tiruppur,PM10,92,Satisfactory
 2022-08-28,Tamil Nadu,Tiruppur,PM10,71,Satisfactory
 2022-08-29,Tamil Nadu,Tiruppur,PM10,63,Satisfactory
@@ -344984,6 +345237,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Rajasthan,Tonk,PM10,202,Poor
 2026-11-28,Rajasthan,Tonk,PM2.5,234,Poor
 2026-11-29,Rajasthan,Tonk,PM2.5,291,Poor
+2026-12-01,Rajasthan,Tonk,PM2.5,355,Very Poor
 2023-04-02,Karnataka,Tumakuru,PM10,151,Moderate
 2023-04-04,Karnataka,Tumakuru,CO,154,Moderate
 2023-04-05,Karnataka,Tumakuru,CO,127,Moderate
@@ -346615,6 +346869,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Chhattisgarh,Tumidih,PM10,91,Satisfactory
 2026-11-28,Chhattisgarh,Tumidih,PM10,88,Satisfactory
 2026-11-29,Chhattisgarh,Tumidih,PM10,109,Moderate
+2026-12-01,Chhattisgarh,Tumidih,PM10,72,Satisfactory
 2022-04-01,Rajasthan,Udaipur,PM2.5,157,Moderate
 2022-04-02,Rajasthan,Udaipur,PM10,134,Moderate
 2022-04-03,Rajasthan,Udaipur,PM10,143,Moderate
@@ -348274,6 +348529,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-26,Rajasthan,Udaipur,PM2.5,250,Poor
 2026-11-27,Rajasthan,Udaipur,PM2.5,261,Poor
 2026-11-29,Rajasthan,Udaipur,PM2.5,208,Poor
+2026-12-01,Rajasthan,Udaipur,PM2.5,265,Poor
 2022-04-01,Karnataka,Udupi,CO,42,Good
 2022-04-03,Karnataka,Udupi,O3,222,Poor
 2022-04-04,Karnataka,Udupi,O3,66,Satisfactory
@@ -350153,6 +350409,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Madhya Pradesh,Ujjain,O3,145,Moderate
 2026-11-28,Madhya Pradesh,Ujjain,O3,160,Moderate
 2026-11-29,Madhya Pradesh,Ujjain,PM2.5,146,Moderate
+2026-12-01,Madhya Pradesh,Ujjain,PM2.5,231,Poor
 2023-07-23,Maharashtra,Ulhasnagar,PM10,45,Good
 2023-07-24,Maharashtra,Ulhasnagar,PM10,36,Good
 2023-07-25,Maharashtra,Ulhasnagar,PM10,44,Good
@@ -351328,6 +351585,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Maharashtra,Ulhasnagar,PM2.5 PM10,116,Moderate
 2026-11-28,Maharashtra,Ulhasnagar,PM10,111,Moderate
 2026-11-29,Maharashtra,Ulhasnagar,PM10,119,Moderate
+2026-12-01,Maharashtra,Ulhasnagar,PM2.5 PM10,132,Moderate
 2026-06-30,Gujarat,Vadodara,CO,94,Satisfactory
 2026-07-01,,Vadodara,CO,96,Satisfactory
 2026-07-02,,Vadodara,CO,95,Satisfactory
@@ -351475,6 +351733,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Gujarat,Vadodara,PM2.5,100,Satisfactory
 2026-11-28,Gujarat,Vadodara,CO,96,Satisfactory
 2026-11-29,Gujarat,Vadodara,CO,95,Satisfactory
+2026-12-01,Gujarat,Vadodara,CO,95,Satisfactory
 2022-05-10,Gujarat,Vapi,PM10,77,Satisfactory
 2022-05-11,Gujarat,Vapi,PM2.5,81,Satisfactory
 2022-05-12,Gujarat,Vapi,PM10,78,Satisfactory
@@ -352759,6 +353018,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Gujarat,Vapi,PM2.5,105,Moderate
 2026-11-28,Gujarat,Vapi,PM10,80,Satisfactory
 2026-11-29,Gujarat,Vapi,PM10,74,Satisfactory
+2026-12-01,Gujarat,Vapi,PM10,64,Satisfactory
 2022-04-01,Uttar Pradesh,Varanasi,PM10,128,Moderate
 2022-04-02,Uttar Pradesh,Varanasi,"PM10,O3",111,Moderate
 2022-04-03,Uttar Pradesh,Varanasi,"PM2.5,PM10",113,Moderate
@@ -354451,6 +354711,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Uttar Pradesh,Varanasi,PM10,168,Moderate
 2026-11-28,Uttar Pradesh,Varanasi,PM10,228,Poor
 2026-11-29,Uttar Pradesh,Varanasi,PM2.5 PM10,216,Poor
+2026-12-01,Uttar Pradesh,Varanasi,PM10,227,Poor
 2026-11-06,,Vasai,O3,75,Satisfactory
 2026-11-07,,Vasai,O3,90,Satisfactory
 2026-11-08,,Vasai,O3,77,Satisfactory
@@ -354474,6 +354735,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,,Vasai,PM10,126,Moderate
 2026-11-28,,Vasai,PM10,112,Moderate
 2026-11-29,,Vasai,PM10,107,Moderate
+2026-12-01,,Vasai,PM10,122,Moderate
 2022-04-01,Gujarat,Vatva,PM2.5,160,Moderate
 2022-04-02,Gujarat,Vatva,PM10,118,Moderate
 2022-04-03,Gujarat,Vatva,PM10,109,Moderate
@@ -356069,6 +356331,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Gujarat,Vatva,PM2.5,138,Moderate
 2026-11-28,Gujarat,Vatva,PM10,127,Moderate
 2026-11-29,Gujarat,Vatva,PM2.5,111,Moderate
+2026-12-01,Gujarat,Vatva,PM10,120,Moderate
 2022-08-28,Tamil Nadu,Vellore,SO2,35,Good
 2022-08-29,Tamil Nadu,Vellore,SO2,33,Good
 2022-08-31,Tamil Nadu,Vellore,PM10,50,Good
@@ -359255,6 +359518,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Andhra Pradesh,Vijayawada,PM10,65,Satisfactory
 2026-11-28,Andhra Pradesh,Vijayawada,PM2.5 PM10,83,Satisfactory
 2026-11-29,Andhra Pradesh,Vijayawada,PM2.5 PM10,74,Satisfactory
+2026-12-01,Andhra Pradesh,Vijayawada,PM2.5 PM10,64,Satisfactory
 2024-03-01,Maharashtra,Virar,PM10,129,Moderate
 2024-03-02,Maharashtra,Virar,PM10,90,Satisfactory
 2024-03-03,Maharashtra,Virar,O3,82,Satisfactory
@@ -360185,6 +360449,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Maharashtra,Virar,PM10,105,Moderate
 2026-11-28,Maharashtra,Virar,PM10,71,Satisfactory
 2026-11-29,Maharashtra,Virar,PM10,92,Satisfactory
+2026-12-01,Maharashtra,Virar,PM2.5,113,Moderate
 2024-03-02,Tamil Nadu,Virudhunagar,PM10,86,Satisfactory
 2024-03-03,Tamil Nadu,Virudhunagar,PM10,75,Satisfactory
 2024-03-04,Tamil Nadu,Virudhunagar,PM10,85,Satisfactory
@@ -362207,6 +362472,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Andhra Pradesh,Visakhapatnam,PM10,79,Satisfactory
 2026-11-28,Andhra Pradesh,Visakhapatnam,PM2.5,128,Moderate
 2026-11-29,Andhra Pradesh,Visakhapatnam,PM10,91,Satisfactory
+2026-12-01,Andhra Pradesh,Visakhapatnam,PM10,68,Satisfactory
 2022-04-01,Uttar Pradesh,Vrindavan,PM10,148,Moderate
 2022-04-02,Uttar Pradesh,Vrindavan,PM10,145,Moderate
 2022-04-04,Uttar Pradesh,Vrindavan,PM10,175,Moderate
@@ -363818,6 +364084,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Uttar Pradesh,Vrindavan,PM10,136,Moderate
 2026-11-28,Uttar Pradesh,Vrindavan,PM10,120,Moderate
 2026-11-29,Uttar Pradesh,Vrindavan,PM10,120,Moderate
+2026-12-01,Uttar Pradesh,Vrindavan,PM10,102,Moderate
 2022-04-01,Karnataka,Yadgir,PM10,104,Moderate
 2022-04-02,Karnataka,Yadgir,PM10,97,Satisfactory
 2022-04-04,Karnataka,Yadgir,PM10,88,Satisfactory
@@ -365292,6 +365559,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-27,Karnataka,Yadgir,O3,43,Good
 2026-11-28,Karnataka,Yadgir,PM10,74,Satisfactory
 2026-11-29,Karnataka,Yadgir,PM10,97,Satisfactory
+2026-12-01,Karnataka,Yadgir,PM10,91,Satisfactory
 2026-06-30,Haryana,Yamuna Nagar,NO2,61,Satisfactory
 2026-07-01,,Yamuna Nagar,PM2.5,101,Moderate
 2026-07-02,,Yamuna Nagar,PM2.5,101,Moderate
@@ -365425,6 +365693,7 @@ date,state,area,prominent_pollutants,aqi_value,air_quality_status
 2026-11-26,Haryana,Yamuna Nagar,PM2.5,245,Poor
 2026-11-28,Haryana,Yamuna Nagar,PM2.5,145,Moderate
 2026-11-29,Haryana,Yamuna Nagar,PM2.5,175,Moderate
+2026-12-01,Haryana,Yamuna Nagar,PM2.5,142,Moderate
 2022-04-01,Haryana,Yamunanagar,PM2.5,166,Moderate
 2022-04-02,Haryana,Yamunanagar,PM2.5,193,Moderate
 2022-04-03,Haryana,Yamunanagar,PM10,203,Poor
