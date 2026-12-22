@@ -1,12 +1,12 @@
 {
-  "trained_at": "2026-07-28T18:37:03.770960",
+  "trained_at": "2026-12-22T20:33:50.945312",
   "dataset_shape": [
-    332835,
+    369996,
     21
   ],
-  "train_rows": 292975,
-  "test_rows": 39860,
-  "cutoff_date": "2026-01-27",
+  "train_rows": 325392,
+  "test_rows": 44604,
+  "cutoff_date": "2026-06-22",
   "features": [
     "district_encoded",
     "lag_1",
@@ -25,9 +25,9 @@
     "crop_burning"
   ],
   "metrics": {
-    "mae": 17.64,
-    "rmse": 27.53,
-    "r2": 0.7044
+    "mae": 17.54,
+    "rmse": 28.12,
+    "r2": 0.759
   },
   "hyperparameters": {
     "n_estimators": 1000,
