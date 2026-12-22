@@ -2,72 +2,10 @@ import pandas as pd
 import os
 
 # ==========================
-# LOAD FILES
-# ==========================
-
-script_dir = os.path.dirname(os.path.abspath(__file__))
-
-new = pd.read_csv(
-    os.path.join(script_dir, "aqi_extracted_2025_2026.csv")
-)
-
-project_root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-old = pd.read_csv(os.path.join(project_root, "data", "aqi_final_merged_291cities.csv"))
-
-# ==========================
-# CLEAN CITY NAMES
-# ==========================
-
-new["area"] = (
-    new["area"]
-    .astype(str)
-    .str.replace("\n", " ", regex=False)
-    .str.replace(r"\s+", " ", regex=True)
-    .str.strip()
-    .str.title()  # Normalize to Title Case
-)
-
-old["area"] = (
-    old["area"]
-    .astype(str)
-    .str.replace("\n", " ", regex=False)
-    .str.replace(r"\s+", " ", regex=True)
-    .str.strip()
-    .str.title()  # Normalize to Title Case
-)
-
-
-# ==========================
-# CREATE CITY-STATE MAP
-# ==========================
-
-city_state = (
-    old[
-        ["area", "state"]
-    ]
-    .drop_duplicates()
-)
-
-# ==========================
-# MERGE STATE
-# ==========================
-
-new = new.merge(
-    city_state,
-    on="area",
-    how="left"
-)
-
-print(
-    "Missing States Before Manual Fix:",
-    new["state"].isna().sum()
-)
-
-# ==========================
 # MANUAL STATE MAP
 # ==========================
 
-manual_state_map = {
+MANUAL_STATE_MAP = {
     "Ambernath": "Maharashtra",
     "Aurangabad (Bihar)": "Bihar",
     "Aurangabad (Maharashtra)": "Maharashtra",
@@ -101,68 +39,90 @@ manual_state_map = {
     "Yamuna Nagar": "Haryana"
 }
 
-mask = new["state"].isna()
 
-new.loc[mask, "state"] = (
-    new.loc[mask, "area"]
-    .map(manual_state_map)
-)
-
-print(
-    "Missing States After Manual Fix:",
-    new["state"].isna().sum()
-)
-
-# ==========================
-# REMOVE STATION COLUMN
-# ==========================
-
-if "number_of_stations" in new.columns:
-    new.drop(
-        columns=["number_of_stations"],
-        inplace=True
+def normalize_area(series: pd.Series) -> pd.Series:
+    return (
+        series
+        .astype(str)
+        .str.replace("\n", " ", regex=False)
+        .str.replace(r"\s+", " ", regex=True)
+        .str.strip()
+        .str.title()
     )
 
-# ==========================
-# REORDER COLUMNS
-# ==========================
 
-new = new[
-    [
-        "date",
-        "state",
-        "area",
-        "prominent_pollutants",
-        "aqi_value",
-        "air_quality_status"
+def main() -> None:
+    script_dir = os.path.dirname(os.path.abspath(__file__))
+
+    new = pd.read_csv(
+        os.path.join(script_dir, "aqi_extracted_2025_2026.csv")
+    )
+
+    project_root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    old = pd.read_csv(os.path.join(project_root, "data", "aqi_final_merged_291cities.csv"))
+
+    new["area"] = normalize_area(new["area"])
+    old["area"] = normalize_area(old["area"])
+
+    city_state = (
+        old[["area", "state"]]
+        .drop_duplicates()
+    )
+
+    new = new.merge(
+        city_state,
+        on="area",
+        how="left"
+    )
+
+    print(
+        "Missing States Before Manual Fix:",
+        new["state"].isna().sum()
+    )
+
+    mask = new["state"].isna()
+    new.loc[mask, "state"] = (
+        new.loc[mask, "area"]
+        .map(MANUAL_STATE_MAP)
+    )
+
+    print(
+        "Missing States After Manual Fix:",
+        new["state"].isna().sum()
+    )
+
+    if "number_of_stations" in new.columns:
+        new.drop(
+            columns=["number_of_stations"],
+            inplace=True
+        )
+
+    new = new[
+        [
+            "date",
+            "state",
+            "area",
+            "prominent_pollutants",
+            "aqi_value",
+            "air_quality_status"
+        ]
     ]
-]
 
-# ==========================
-# SAVE FINAL FILE
-# ==========================
+    new.to_csv(
+        os.path.join(script_dir, "aqi_extracted_with_state.csv"),
+        index=False
+    )
 
-new.to_csv(
-    os.path.join(script_dir, "aqi_extracted_with_state.csv"),
-    index=False
-)
+    print("\nSaved Successfully")
+    print("\nShape:")
+    print(new.shape)
+    print("\nRemaining Missing States:")
+    print(new["state"].isna().sum())
+    print("\nCities Still Missing:")
+    print(new[new["state"].isna()]["area"].unique())
+    print("\nOutput File:")
+    print("aqi_extracted_with_state.csv")
 
-print("\nSaved Successfully")
 
-print("\nShape:")
-print(new.shape)
-
-print("\nRemaining Missing States:")
-print(
-    new["state"].isna().sum()
-)
-
-print("\nCities Still Missing:")
-print(
-    new[
-        new["state"].isna()
-    ]["area"].unique()
-)
-
-print("\nOutput File:")
-print("aqi_extracted_with_state.csv")
+if __name__ == "__main__":
+    main()

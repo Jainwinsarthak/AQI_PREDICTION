@@ -52,49 +52,56 @@ def clean_pollutants(text):
 
     return " ".join(pollutants)
 
-# Apply cleaning
-df["prominent_pollutants"] = (
-    df["prominent_pollutants"]
-    .astype(str)
-    .apply(clean_pollutants)
-)
+def main():
+    script_dir = os.path.dirname(os.path.abspath(__file__))
 
-# -------------------------
-# CREATE MAIN POLLUTANT
-# -------------------------
+    # Load file
+    df = pd.read_csv(os.path.join(script_dir, "aqi_extracted_with_state.csv"))
 
-df["main_pollutant"] = (
-    df["prominent_pollutants"]
-    .str.split()
-    .str[0]
-)
+    # Apply cleaning
+    df["prominent_pollutants"] = (
+        df["prominent_pollutants"]
+        .astype(str)
+        .apply(clean_pollutants)
+    )
 
-# -------------------------
-# SAVE
-# -------------------------
+    # -------------------------
+    # CREATE MAIN POLLUTANT
+    # -------------------------
 
-df.to_csv(
-    os.path.join(script_dir, "aqi_extracted_cleaned.csv"),
-    index=False
-)
+    df["main_pollutant"] = (
+        df["prominent_pollutants"]
+        .str.split()
+        .str[0]
+    )
 
-print("Saved Successfully")
+    # -------------------------
+    # SAVE
+    # -------------------------
 
-print("\nPollutant Distribution:")
-print(
-    df["main_pollutant"]
-    .value_counts()
-)
+    df.to_csv(
+        os.path.join(script_dir, "aqi_extracted_cleaned.csv"),
+        index=False
+    )
 
-print("\nSample:")
-print(
-    df[
-        [
-            "prominent_pollutants",
-            "main_pollutant"
-        ]
-    ].head(20)
-)
+    print("Saved Successfully")
+
+    print("\nPollutant Distribution:")
+    print(
+        df["main_pollutant"]
+        .value_counts()
+    )
+
+    print("\nSample:")
+    print(
+        df[
+            [
+                "prominent_pollutants",
+                "main_pollutant"
+            ]
+        ].head(20)
+    )
 
 
-
+if __name__ == "__main__":
+    main()
