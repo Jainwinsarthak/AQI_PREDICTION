@@ -1,280 +1,279 @@
 date,area,prominent_pollutants,aqi_value,air_quality_status
-2026-12-25,Agartala,PM 10,143,Moderate
-2026-12-25,Agra,"PM , PM 2.5 10",136,Moderate
-2026-12-25,Ahmedabad,"PM , PM 2.5 10",123,Moderate
-2026-12-25,Ahmednagar,PM 10,114,Moderate
-2026-12-25,Aizawl,PM 10,14,Good
-2026-12-25,Ajmer,PM 2.5,181,Moderate
-2026-12-25,Akola,PM 10,80,Satisfactory
-2026-12-25,Alibaug,PM 10,122,Moderate
-2026-12-25,Alwar,PM 2.5,217,Poor
-2026-12-25,Amaravati,PM 10,123,Moderate
-2026-12-25,Ambala,PM 2.5,152,Moderate
-2026-12-25,Ambernath,PM 10,174,Moderate
-2026-12-25,Amravati,PM 10,114,Moderate
-2026-12-25,Amritsar,PM 2.5,195,Moderate
-2026-12-25,Anantapur,PM 10,84,Satisfactory
-2026-12-25,Angul,PM 2.5,107,Moderate
-2026-12-25,Ankleshwar,PM 2.5,171,Moderate
-2026-12-25,Anpara,PM 2.5,287,Poor
-2026-12-25,Araria,PM 2.5,150,Moderate
-2026-12-25,Arrah,PM 2.5,277,Poor
-2026-12-25,Asansol,PM 2.5,228,Poor
-2026-12-25,Aurangabad (Bihar),PM 2.5,162,Moderate
-2026-12-25,"Aurangabad
-(Maharashtra)","PM , NO2 2.5",110,Moderate
-2026-12-25,Baddi,PM 10,148,Moderate
-2026-12-25,Badlapur,PM 10,106,Moderate
-2026-12-25,Bagalkot,PM 10,57,Satisfactory
-2026-12-25,Baghpat,PM 2.5,258,Poor
-2026-12-25,Bahadurgarh,PM 2.5,297,Poor
-2026-12-25,Balasore,PM 2.5,119,Moderate
-2026-12-25,Ballabgarh,PM 10,139,Moderate
-2026-12-25,Banka,PM 10,165,Moderate
-2026-12-25,Banswara,O 3,122,Moderate
-2026-12-25,Baran,PM 2.5,144,Moderate
-2026-12-25,Baraut,PM 2.5,190,Moderate
-2026-12-25,Barbil,PM 10,62,Satisfactory
-2026-12-25,Bareilly,PM 10,89,Satisfactory
-2026-12-25,Baripada,PM 10,112,Moderate
-2026-12-25,Barmer,PM 10,134,Moderate
-2026-12-25,Barrackpore,PM 2.5,194,Moderate
-2026-12-25,Bathinda,PM 10,93,Satisfactory
-2026-12-25,Beed,PM 10,88,Satisfactory
-2026-12-25,Begusarai,PM 2.5,235,Poor
-2026-12-25,Belapur,PM 10,144,Moderate
-2026-12-25,Bengaluru,"O , PM 3 2.5",109,Moderate
-2026-12-25,Bhagalpur,PM 2.5,236,Poor
-2026-12-25,Bharatpur,PM 2.5,158,Moderate
-2026-12-25,Bhavnagar,PM 10,73,Satisfactory
-2026-12-25,Bhilai,"PM , PM 2.5 10",70,Satisfactory
-2026-12-25,Bhilwara,PM 2.5,198,Moderate
-2026-12-25,Bhiwadi,PM 2.5,302,Very Poor
-2026-12-25,Bhiwandi,PM 10,66,Satisfactory
-2026-12-25,Bhiwani,PM 2.5,235,Poor
-2026-12-25,Bhopal,"PM , O , PM 2.5 3 10",138,Moderate
-2026-12-25,Bhubaneswar,PM 2.5,124,Moderate
-2026-12-25,Bihar sharif,PM 2.5,366,Very Poor
-2026-12-25,Bikaner,PM 2.5,329,Very Poor
-2026-12-25,Bilaspur,PM 2.5,103,Moderate
-2026-12-25,Bileipada,PM 10,135,Moderate
-2026-12-25,Boisar,PM 2.5,102,Moderate
-2026-12-25,Brajrajnagar,PM 10,52,Satisfactory
-2026-12-25,Bulandshahr,PM 2.5,171,Moderate
-2026-12-25,Bundi,PM 2.5,243,Poor
-2026-12-25,Buxar,PM 2.5,187,Moderate
-2026-12-25,Byasanagar,PM 10,65,Satisfactory
-2026-12-25,Byrnihat (Assam),PM 2.5,192,Moderate
-2026-12-25,Byrnihat (Meghalaya),PM 10,136,Moderate
-2026-12-25,Chamarajanagar,PM 10,45,Good
-2026-12-25,Chandigarh,"PM , PM 2.5 10",98,Satisfactory
-2026-12-25,Chandrapur,PM 2.5,158,Moderate
-2026-12-25,Charkhi dadri,PM 2.5,336,Very Poor
-2026-12-25,Chennai,PM 10,65,Satisfactory
-2026-12-25,Chhal,PM 10,71,Satisfactory
-2026-12-25,Chhapra,PM 2.5,108,Moderate
-2026-12-25,Chikkamagaluru,CO,60,Satisfactory
-2026-12-25,Chittoor,PM 10,63,Satisfactory
-2026-12-25,Chittorgarh,PM 10,177,Moderate
-2026-12-25,Churu,PM 2.5,318,Very Poor
-2026-12-25,Cuttack,O 3,116,Moderate
-2026-12-25,Damoh,PM 10,42,Good
-2026-12-25,Darbhanga,PM 2.5,256,Poor
-2026-12-25,Dausa,PM 2.5,195,Moderate
-2026-12-25,Deeg,PM 2.5,206,Poor
-2026-12-25,Dehradun,PM 2.5,57,Satisfactory
-2026-12-25,Delhi,PM 2.5,344,Very Poor
-2026-12-25,Dewas,PM 10,98,Satisfactory
-2026-12-25,Dharuhera,PM 2.5,276,Poor
-2026-12-25,Dharwad,PM 10,101,Moderate
-2026-12-25,Dholpur,PM 2.5,210,Poor
-2026-12-25,Dhule,PM 2.5,143,Moderate
-2026-12-25,Dombivli,PM 2.5,203,Poor
-2026-12-25,Dungarpur,PM 10,89,Satisfactory
-2026-12-25,Durgapur,"PM , PM 2.5 10",156,Moderate
-2026-12-25,Eloor,PM 2.5,59,Satisfactory
-2026-12-25,Eluru,PM 10,82,Satisfactory
-2026-12-25,Faridabad,PM 2.5,243,Poor
-2026-12-25,Fatehabad,PM 2.5,186,Moderate
-2026-12-25,Fatehpur sikri,PM 10,35,Good
-2026-12-25,Firozabad,PM 2.5,123,Moderate
-2026-12-25,Gajraula,PM 2.5,219,Poor
-2026-12-25,Gandhinagar,"PM , PM 2.5 10",155,Moderate
-2026-12-25,Gangtok,PM 2.5,40,Good
-2026-12-25,Gaya,PM 10,147,Moderate
-2026-12-25,Ghaziabad,PM 2.5,240,Poor
-2026-12-25,Gopalganj,PM 2.5,353,Very Poor
-2026-12-25,Gorakhpur,PM 2.5,87,Satisfactory
-2026-12-25,Greater noida,PM 2.5,195,Moderate
-2026-12-25,Gummidipoondi,PM 2.5,109,Moderate
-2026-12-25,Guntur,PM 10,96,Satisfactory
-2026-12-25,Gurugram,PM 2.5,255,Poor
-2026-12-25,Guwahati,PM 2.5,128,Moderate
-2026-12-25,Gwalior,PM 2.5,232,Poor
-2026-12-25,Hajipur,PM 2.5,308,Very Poor
-2026-12-25,Haldia,PM 2.5,245,Poor
-2026-12-25,Hanumangarh,PM 10,181,Moderate
-2026-12-25,Hapur,PM 2.5,278,Poor
-2026-12-25,Hingoli,O 3,122,Moderate
-2026-12-25,Hisar,PM 2.5,235,Poor
-2026-12-25,Howrah,PM 2.5,210,Poor
-2026-12-25,Hubballi,PM 10,69,Satisfactory
-2026-12-25,Hyderabad,PM 10,74,Satisfactory
-2026-12-25,Indore,"PM , PM 10 2.5",90,Satisfactory
-2026-12-25,Jabalpur,PM 10,88,Satisfactory
-2026-12-25,Jaipur,PM 2.5,191,Moderate
-2026-12-25,Jaisalmer,PM 10,169,Moderate
-2026-12-25,Jalandhar,PM 2.5,88,Satisfactory
-2026-12-25,Jalgaon,PM 2.5,100,Satisfactory
-2026-12-25,Jalna,PM 10,122,Moderate
-2026-12-25,Jalore,PM 2.5,293,Poor
-2026-12-25,Jhalawar,PM 2.5,119,Moderate
-2026-12-25,Jhansi,PM 2.5,153,Moderate
-2026-12-25,Jhunjhunu,PM 2.5,288,Poor
-2026-12-25,Jind,PM 10,166,Moderate
-2026-12-25,Jodhpur,PM 2.5,277,Poor
-2026-12-25,Kadapa,CO,69,Satisfactory
-2026-12-25,Kaithal,PM 2.5,176,Moderate
-2026-12-25,Kakinada,PM 10,76,Satisfactory
-2026-12-25,Kalaburagi,PM 10,37,Good
-2026-12-25,Kalyan,"PM , PM 2.5 10",153,Moderate
-2026-12-25,Kannur,PM 2.5,59,Satisfactory
-2026-12-25,Kanpur,"PM , PM 2.5 10",144,Moderate
-2026-12-25,Karauli,PM 10,210,Poor
-2026-12-25,Karnal,PM 2.5,153,Moderate
-2026-12-25,Karwar,PM 10,92,Satisfactory
-2026-12-25,Katni,PM 2.5,128,Moderate
-2026-12-25,Keonjhar,CO,113,Moderate
-2026-12-25,Khairthal,PM 2.5,385,Very Poor
-2026-12-25,Khanna,PM 2.5,126,Moderate
-2026-12-25,Khora,PM 2.5,281,Poor
-2026-12-25,Khurja,PM 2.5,127,Moderate
-2026-12-25,Kishanganj,PM 10,120,Moderate
-2026-12-25,Kiul,PM 2.5,207,Poor
-2026-12-25,Kohima,O 3,103,Moderate
-2026-12-25,Kolhapur,"PM , PM 10 2.5",71,Satisfactory
-2026-12-25,Kolkata,PM 2.5,171,Moderate
-2026-12-25,Koppal,PM 10,91,Satisfactory
-2026-12-25,Korba,PM 10,64,Satisfactory
-2026-12-25,Kota,PM 2.5,229,Poor
-2026-12-25,Kotputli,PM 10,125,Moderate
-2026-12-25,Kunjemura,PM 10,83,Satisfactory
-2026-12-25,Kurnool,O 3,56,Satisfactory
-2026-12-25,Kurukshetra,PM 2.5,188,Moderate
-2026-12-25,Latur,PM 2.5,136,Moderate
-2026-12-25,Leh,PM 10,54,Satisfactory
-2026-12-25,Lucknow,PM 2.5,197,Moderate
-2026-12-25,Ludhiana,PM 10,93,Satisfactory
-2026-12-25,Machilipatnam,PM 10,98,Satisfactory
-2026-12-25,Madhubani,PM 10,210,Poor
-2026-12-25,Madikeri,PM 2.5,73,Satisfactory
-2026-12-25,Mahad,PM 10,95,Satisfactory
-2026-12-25,Maihar,PM 10,61,Satisfactory
-2026-12-25,Malegaon,PM 10,208,Poor
-2026-12-25,Mandideep,PM 10,192,Moderate
-2026-12-25,Mandi gobindgarh,PM 10,91,Satisfactory
-2026-12-25,Mandikhera,CO,88,Satisfactory
-2026-12-25,Manesar,PM 2.5,242,Poor
-2026-12-25,Manguraha,PM 10,63,Satisfactory
-2026-12-25,Mathura,PM 2.5,230,Poor
-2026-12-25,Meerut,PM 2.5,201,Poor
-2026-12-25,Mehsana,PM 10,115,Moderate
-2026-12-25,Mira-bhayandar,PM 2.5,192,Moderate
-2026-12-25,Modinagar,PM 2.5,298,Poor
-2026-12-25,Moradabad,"PM , PM 2.5 10",124,Moderate
-2026-12-25,Motihari,PM 2.5,329,Very Poor
-2026-12-25,Mumbai,PM 2.5,137,Moderate
-2026-12-25,Munger,PM 10,120,Moderate
-2026-12-25,Muzaffarnagar,PM 2.5,197,Moderate
-2026-12-25,Muzaffarpur,PM 2.5,200,Moderate
-2026-12-25,Mysuru,O 3,186,Moderate
-2026-12-25,Nagaon,PM 2.5,75,Satisfactory
-2026-12-25,Nagaur,PM 2.5,338,Very Poor
-2026-12-25,Nagpur,PM 2.5,281,Poor
-2026-12-25,Nanded,PM 10,86,Satisfactory
-2026-12-25,Narnaul,PM 10,195,Moderate
-2026-12-25,Nashik,"PM , PM 2.5 10",122,Moderate
-2026-12-25,Navi mumbai,"PM , PM 10 2.5",138,Moderate
-2026-12-25,Nayagarh,PM 2.5,85,Satisfactory
-2026-12-25,Neemrana,PM 2.5,202,Poor
-2026-12-25,Nellore,PM 10,59,Satisfactory
-2026-12-25,Noida,"PM , PM 2.5 10",225,Poor
-2026-12-25,Ongole,O 3,46,Good
-2026-12-25,Pali,PM 2.5,259,Poor
-2026-12-25,Palwal,CO,70,Satisfactory
-2026-12-25,Pampore,PM 10,29,Good
-2026-12-25,Panchgaon,PM 2.5,280,Poor
-2026-12-25,Panchkula,PM 2.5,77,Satisfactory
-2026-12-25,Panipat,PM 2.5,211,Poor
-2026-12-25,Parbhani,PM 10,124,Moderate
-2026-12-25,Patiala,PM 10,128,Moderate
-2026-12-25,Patna,"PM , PM 10 2.5",262,Poor
-2026-12-25,Perundurai,PM 2.5,55,Satisfactory
-2026-12-25,Pimpri-chinchwad,PM 2.5,198,Moderate
-2026-12-25,Pithampur,PM 10,103,Moderate
-2026-12-25,Pratapgarh,PM 10,109,Moderate
-2026-12-25,Prayagraj,"PM , PM 2.5 10",149,Moderate
-2026-12-25,Puducherry,O 3,60,Satisfactory
-2026-12-25,Pune,"PM , PM 2.5 10",166,Moderate
-2026-12-25,Purnia,PM 2.5,197,Moderate
-2026-12-25,Raebareli,"PM , PM 2.5 10",122,Moderate
-2026-12-25,Raipur,"PM , PM 2.5 10",96,Satisfactory
-2026-12-25,Rairangpur,PM 10,100,Satisfactory
-2026-12-25,Rajamahendravaram,PM 10,101,Moderate
-2026-12-25,Rajgir,PM 2.5,164,Moderate
-2026-12-25,Rajsamand,PM 2.5,115,Moderate
-2026-12-25,Ramanagara,PM 10,106,Moderate
-2026-12-25,Ramgarh,PM 2.5,183,Moderate
-2026-12-25,Ratlam,PM 2.5,87,Satisfactory
-2026-12-25,Rishikesh,PM 10,72,Satisfactory
-2026-12-25,Rohtak,PM 2.5,205,Poor
-2026-12-25,Rourkela,PM 10,79,Satisfactory
-2026-12-25,Sagar,"PM , PM 10 2.5",69,Satisfactory
-2026-12-25,Saharsa,PM 10,266,Poor
-2026-12-25,Sangli,PM 10,69,Satisfactory
-2026-12-25,Sasaram,PM 10,107,Moderate
-2026-12-25,Satara,O 3,63,Satisfactory
-2026-12-25,Satna,PM 10,70,Satisfactory
-2026-12-25,Sawai madhopur,PM 2.5,216,Poor
-2026-12-25,Shamli,PM 2.5,150,Moderate
-2026-12-25,Sheohar,PM 2.5,353,Very Poor
-2026-12-25,Shillong,O 3,36,Good
-2026-12-25,Shivamogga,PM 10,68,Satisfactory
-2026-12-25,Sikar,PM 10,250,Poor
-2026-12-25,Silchar,PM 10,52,Satisfactory
-2026-12-25,Siliguri,PM 10,93,Satisfactory
-2026-12-25,Singrauli,PM 10,218,Poor
-2026-12-25,Sirohi,PM 2.5,274,Poor
-2026-12-25,Sirsa,PM 2.5,211,Poor
-2026-12-25,Sitamarhi,PM 10,185,Moderate
-2026-12-25,Sivasagar,PM 10,66,Satisfactory
-2026-12-25,Siwan,PM 2.5,162,Moderate
-2026-12-25,Solapur,PM 10,89,Satisfactory
-2026-12-25,Sonipat,PM 2.5,108,Moderate
-2026-12-25,Sri ganganagar,PM 10,218,Poor
-2026-12-25,Srikakulam,PM 2.5,90,Satisfactory
-2026-12-25,Srinagar,PM 10,36,Good
-2026-12-25,Suakati,O 3,92,Satisfactory
-2026-12-25,Supaul,PM 2.5,296,Poor
-2026-12-25,Surat,"PM , O 2.5 3",142,Moderate
-2026-12-25,Talcher,PM 2.5,291,Poor
-2026-12-25,Thane,"PM , PM 2.5 10",147,Moderate
-2026-12-25,Thiruvananthapuram,PM 10,79,Satisfactory
-2026-12-25,Thoothukudi,PM 10,53,Satisfactory
-2026-12-25,Tirumala,NO2,56,Satisfactory
-2026-12-25,Tirupati,PM 2.5,56,Satisfactory
-2026-12-25,Tonk,PM 2.5,185,Moderate
-2026-12-25,Tumidih,PM 10,160,Moderate
-2026-12-25,Udaipur,PM 2.5,209,Poor
-2026-12-25,Ujjain,O 3,121,Moderate
-2026-12-25,Ulhasnagar,PM 10,150,Moderate
-2026-12-25,Vadodara,PM 2.5,175,Moderate
-2026-12-25,Vapi,PM 10,82,Satisfactory
-2026-12-25,Varanasi,"PM , PM 10 2.5",204,Poor
-2026-12-25,Vasai-virar,"PM , PM 2.5 10",131,Moderate
-2026-12-25,Vatva,PM 10,180,Moderate
-2026-12-25,Vijayawada,"PM , PM 2.5 10",83,Satisfactory
-2026-12-25,Visakhapatnam,PM 2.5,181,Moderate
-2026-12-25,Vrindavan,"PM , PM 10 2.5",111,Moderate
-2026-12-25,Yadgir,PM 2.5,115,Moderate
-2026-12-25,Yamuna nagar,PM 2.5,170,Moderate
+2026-12-26,Agartala,PM 10,146,Moderate
+2026-12-26,Agra,"PM , PM 2.5 10",131,Moderate
+2026-12-26,Ahmedabad,PM 10,107,Moderate
+2026-12-26,Ahmednagar,PM 10,95,Satisfactory
+2026-12-26,Aizawl,SO2,9,Good
+2026-12-26,Ajmer,PM 2.5,165,Moderate
+2026-12-26,Akola,PM 10,92,Satisfactory
+2026-12-26,Alibaug,PM 10,114,Moderate
+2026-12-26,Alwar,PM 2.5,279,Poor
+2026-12-26,Amaravati,PM 10,113,Moderate
+2026-12-26,Ambala,PM 10,84,Satisfactory
+2026-12-26,Ambernath,PM 10,143,Moderate
+2026-12-26,Amravati,PM 10,102,Moderate
+2026-12-26,Amritsar,PM 2.5,189,Moderate
+2026-12-26,Anantapur,PM 10,82,Satisfactory
+2026-12-26,Angul,PM 2.5,158,Moderate
+2026-12-26,Ankleshwar,PM 2.5,124,Moderate
+2026-12-26,Anpara,PM 2.5,301,Very Poor
+2026-12-26,Araria,PM 2.5,94,Satisfactory
+2026-12-26,Asansol,PM 2.5,228,Poor
+2026-12-26,Aurangabad (Bihar),PM 2.5,210,Poor
+2026-12-26,"Aurangabad
+(Maharashtra)","PM , PM , NO2 2.5 10",114,Moderate
+2026-12-26,Baddi,PM 2.5,168,Moderate
+2026-12-26,Badlapur,PM 10,106,Moderate
+2026-12-26,Bagalkot,PM 10,57,Satisfactory
+2026-12-26,Baghpat,PM 2.5,210,Poor
+2026-12-26,Bahadurgarh,PM 2.5,242,Poor
+2026-12-26,Balasore,PM 2.5,152,Moderate
+2026-12-26,Ballabgarh,PM 10,136,Moderate
+2026-12-26,Banka,PM 10,170,Moderate
+2026-12-26,Banswara,PM 10,141,Moderate
+2026-12-26,Baran,PM 2.5,133,Moderate
+2026-12-26,Baraut,PM 2.5,118,Moderate
+2026-12-26,Barbil,PM 10,71,Satisfactory
+2026-12-26,Bareilly,PM 10,76,Satisfactory
+2026-12-26,Baripada,PM 2.5,153,Moderate
+2026-12-26,Barmer,PM 2.5,128,Moderate
+2026-12-26,Barrackpore,PM 2.5,182,Moderate
+2026-12-26,Bathinda,CO,59,Satisfactory
+2026-12-26,Beed,PM 10,82,Satisfactory
+2026-12-26,Begusarai,PM 10,122,Moderate
+2026-12-26,Belapur,PM 10,138,Moderate
+2026-12-26,Bengaluru,"O , CO, PM 3 2.5",98,Satisfactory
+2026-12-26,Bettiah,PM 2.5,127,Moderate
+2026-12-26,Bhagalpur,PM 2.5,180,Moderate
+2026-12-26,Bharatpur,PM 10,124,Moderate
+2026-12-26,Bhavnagar,PM 10,90,Satisfactory
+2026-12-26,Bhilai,PM 10,66,Satisfactory
+2026-12-26,Bhilwara,PM 2.5,222,Poor
+2026-12-26,Bhiwadi,PM 2.5,286,Poor
+2026-12-26,Bhiwandi,PM 10,82,Satisfactory
+2026-12-26,Bhiwani,PM 2.5,174,Moderate
+2026-12-26,Bhopal,"PM , PM 2.5 10",141,Moderate
+2026-12-26,Bhubaneswar,PM 2.5,184,Moderate
+2026-12-26,Bihar sharif,PM 2.5,310,Very Poor
+2026-12-26,Bikaner,PM 2.5,237,Poor
+2026-12-26,Bilaspur,PM 2.5,126,Moderate
+2026-12-26,Bileipada,PM 10,127,Moderate
+2026-12-26,Boisar,PM 10,74,Satisfactory
+2026-12-26,Brajrajnagar,PM 10,57,Satisfactory
+2026-12-26,Bulandshahr,PM 2.5,135,Moderate
+2026-12-26,Bundi,PM 2.5,169,Moderate
+2026-12-26,Buxar,PM 2.5,176,Moderate
+2026-12-26,Byasanagar,PM 10,81,Satisfactory
+2026-12-26,Byrnihat (Assam),PM 2.5,172,Moderate
+2026-12-26,Byrnihat (Meghalaya),PM 10,117,Moderate
+2026-12-26,Chamarajanagar,PM 10,45,Good
+2026-12-26,Chandigarh,PM 10,83,Satisfactory
+2026-12-26,Chandrapur,"PM , PM 2.5 10",145,Moderate
+2026-12-26,Charkhi dadri,PM 2.5,242,Poor
+2026-12-26,Chennai,PM 10,74,Satisfactory
+2026-12-26,Chhal,PM 10,88,Satisfactory
+2026-12-26,Chhapra,PM 2.5,148,Moderate
+2026-12-26,Chikkamagaluru,CO,40,Good
+2026-12-26,Chittoor,PM 10,61,Satisfactory
+2026-12-26,Chittorgarh,PM 10,174,Moderate
+2026-12-26,Churu,PM 2.5,246,Poor
+2026-12-26,Cuttack,PM 2.5,115,Moderate
+2026-12-26,Damoh,PM 10,52,Satisfactory
+2026-12-26,Darbhanga,PM 2.5,247,Poor
+2026-12-26,Dausa,PM 2.5,130,Moderate
+2026-12-26,Deeg,PM 2.5,170,Moderate
+2026-12-26,Dehradun,PM 2.5,49,Good
+2026-12-26,Delhi,PM 2.5,311,Very Poor
+2026-12-26,Dewas,PM 10,111,Moderate
+2026-12-26,Dharuhera,PM 2.5,226,Poor
+2026-12-26,Dharwad,PM 10,100,Satisfactory
+2026-12-26,Dholpur,PM 2.5,151,Moderate
+2026-12-26,Dhule,PM 2.5,195,Moderate
+2026-12-26,Dombivli,PM 2.5,167,Moderate
+2026-12-26,Dungarpur,PM 10,95,Satisfactory
+2026-12-26,Durgapur,"PM , PM , CO 2.5 10",112,Moderate
+2026-12-26,Eloor,PM 2.5,59,Satisfactory
+2026-12-26,Eluru,PM 10,77,Satisfactory
+2026-12-26,Faridabad,PM 2.5,199,Moderate
+2026-12-26,Fatehabad,PM 2.5,181,Moderate
+2026-12-26,Fatehpur sikri,NO2,28,Good
+2026-12-26,Firozabad,PM 2.5,127,Moderate
+2026-12-26,Gajraula,PM 2.5,169,Moderate
+2026-12-26,Gandhinagar,PM 10,124,Moderate
+2026-12-26,Gangtok,PM 10,31,Good
+2026-12-26,Gaya,PM 10,141,Moderate
+2026-12-26,Ghaziabad,PM 2.5,198,Moderate
+2026-12-26,Gopalganj,PM 2.5,386,Very Poor
+2026-12-26,Gorakhpur,PM 2.5,175,Moderate
+2026-12-26,Greater noida,PM 2.5,157,Moderate
+2026-12-26,Gummidipoondi,PM 2.5,172,Moderate
+2026-12-26,Guntur,PM 10,95,Satisfactory
+2026-12-26,Gurugram,PM 2.5,257,Poor
+2026-12-26,Guwahati,"PM , CO 2.5",125,Moderate
+2026-12-26,Gwalior,"PM , PM 2.5 10",176,Moderate
+2026-12-26,Hajipur,PM 2.5,310,Very Poor
+2026-12-26,Haldia,PM 2.5,204,Poor
+2026-12-26,Hanumangarh,PM 2.5,185,Moderate
+2026-12-26,Hapur,PM 2.5,270,Poor
+2026-12-26,Hingoli,O 3,113,Moderate
+2026-12-26,Hisar,PM 2.5,229,Poor
+2026-12-26,Howrah,PM 2.5,222,Poor
+2026-12-26,Hubballi,PM 10,68,Satisfactory
+2026-12-26,Hyderabad,PM 10,68,Satisfactory
+2026-12-26,Indore,"PM , PM 10 2.5",80,Satisfactory
+2026-12-26,Jabalpur,"O , PM , PM 3 2.5 10",112,Moderate
+2026-12-26,Jaipur,"PM , PM 2.5 10",142,Moderate
+2026-12-26,Jaisalmer,PM 10,186,Moderate
+2026-12-26,Jalandhar,PM 10,65,Satisfactory
+2026-12-26,Jalgaon,PM 10,97,Satisfactory
+2026-12-26,Jalore,PM 2.5,279,Poor
+2026-12-26,Jamui,PM 2.5,229,Poor
+2026-12-26,Jehanabad,PM 2.5,169,Moderate
+2026-12-26,Jhansi,PM 10,78,Satisfactory
+2026-12-26,Jhunjhunu,PM 2.5,243,Poor
+2026-12-26,Jind,PM 2.5,147,Moderate
+2026-12-26,Jodhpur,PM 2.5,201,Poor
+2026-12-26,Kaithal,PM 2.5,143,Moderate
+2026-12-26,Kakinada,PM 10,60,Satisfactory
+2026-12-26,Kalaburagi,PM 10,41,Good
+2026-12-26,Kalyan,"PM , PM 2.5 10",117,Moderate
+2026-12-26,Kannur,PM 2.5,64,Satisfactory
+2026-12-26,Kanpur,"PM , PM 2.5 10",137,Moderate
+2026-12-26,Karauli,PM 10,151,Moderate
+2026-12-26,Karnal,PM 10,117,Moderate
+2026-12-26,Karwar,PM 10,98,Satisfactory
+2026-12-26,Kashipur,PM 2.5,84,Satisfactory
+2026-12-26,Katihar,PM 2.5,109,Moderate
+2026-12-26,Katni,PM 2.5,146,Moderate
+2026-12-26,Keonjhar,CO,114,Moderate
+2026-12-26,Khairthal,PM 2.5,324,Very Poor
+2026-12-26,Khanna,PM 10,94,Satisfactory
+2026-12-26,Khora,PM 2.5,177,Moderate
+2026-12-26,Khurja,PM 2.5,142,Moderate
+2026-12-26,Kishanganj,PM 10,127,Moderate
+2026-12-26,Kiul,PM 10,200,Moderate
+2026-12-26,Kohima,SO2,69,Satisfactory
+2026-12-26,Kolhapur,"PM , PM 10 2.5",85,Satisfactory
+2026-12-26,Kolkata,PM 2.5,189,Moderate
+2026-12-26,Koppal,PM 10,90,Satisfactory
+2026-12-26,Korba,PM 10,73,Satisfactory
+2026-12-26,Kota,"PM , PM 2.5 10",176,Moderate
+2026-12-26,Kotputli,PM 10,105,Moderate
+2026-12-26,Kunjemura,PM 10,68,Satisfactory
+2026-12-26,Kurnool,PM 10,44,Good
+2026-12-26,Kurukshetra,PM 2.5,139,Moderate
+2026-12-26,Latur,PM 2.5,128,Moderate
+2026-12-26,Leh,PM 10,62,Satisfactory
+2026-12-26,Lucknow,"PM , PM 2.5 10",161,Moderate
+2026-12-26,Ludhiana,PM 10,87,Satisfactory
+2026-12-26,Machilipatnam,PM 10,98,Satisfactory
+2026-12-26,Madikeri,PM 2.5,77,Satisfactory
+2026-12-26,Mahad,PM 2.5,132,Moderate
+2026-12-26,Maihar,PM 10,61,Satisfactory
+2026-12-26,Malegaon,PM 10,149,Moderate
+2026-12-26,Mandideep,PM 10,143,Moderate
+2026-12-26,Mandi gobindgarh,PM 10,91,Satisfactory
+2026-12-26,Mandikhera,CO,89,Satisfactory
+2026-12-26,Manesar,PM 2.5,231,Poor
+2026-12-26,Manguraha,PM 10,84,Satisfactory
+2026-12-26,Mathura,PM 2.5,191,Moderate
+2026-12-26,Meerut,PM 2.5,143,Moderate
+2026-12-26,Mehsana,PM 10,98,Satisfactory
+2026-12-26,Milupara,PM 10,46,Good
+2026-12-26,Mira-bhayandar,"PM , PM 2.5 10",143,Moderate
+2026-12-26,Modinagar,PM 10,151,Moderate
+2026-12-26,Moradabad,"PM , SO2, PM 2.5 10",97,Satisfactory
+2026-12-26,Motihari,PM 2.5,348,Very Poor
+2026-12-26,Mumbai,"PM , PM 10 2.5",108,Moderate
+2026-12-26,Munger,PM 10,116,Moderate
+2026-12-26,Muzaffarnagar,PM 2.5,139,Moderate
+2026-12-26,Muzaffarpur,PM 2.5,192,Moderate
+2026-12-26,Mysuru,PM 10,101,Moderate
+2026-12-26,Nagaon,PM 2.5,80,Satisfactory
+2026-12-26,Nagaur,PM 2.5,282,Poor
+2026-12-26,Nagpur,PM 2.5,259,Poor
+2026-12-26,Nanded,PM 10,89,Satisfactory
+2026-12-26,Narnaul,PM 10,155,Moderate
+2026-12-26,Nashik,"PM , PM 2.5 10",122,Moderate
+2026-12-26,Navi mumbai,"PM , PM 2.5 10",130,Moderate
+2026-12-26,Nayagarh,PM 2.5,85,Satisfactory
+2026-12-26,Neemrana,PM 2.5,208,Poor
+2026-12-26,Nellore,PM 10,59,Satisfactory
+2026-12-26,Noida,PM 2.5,197,Moderate
+2026-12-26,Ongole,O 3,50,Good
+2026-12-26,Pali,PM 2.5,252,Poor
+2026-12-26,Palwal,PM 10,55,Satisfactory
+2026-12-26,Panchgaon,PM 2.5,252,Poor
+2026-12-26,Panipat,PM 10,121,Moderate
+2026-12-26,Parbhani,PM 10,114,Moderate
+2026-12-26,Patiala,O 3,200,Moderate
+2026-12-26,Patna,PM 2.5,224,Poor
+2026-12-26,Perundurai,PM 10,65,Satisfactory
+2026-12-26,Pimpri-chinchwad,PM 2.5,184,Moderate
+2026-12-26,Pithampur,PM 10,100,Satisfactory
+2026-12-26,Pratapgarh,PM 10,142,Moderate
+2026-12-26,Prayagraj,"PM , PM 2.5 10",152,Moderate
+2026-12-26,Puducherry,O 3,58,Satisfactory
+2026-12-26,Pune,"PM , PM 2.5 10",152,Moderate
+2026-12-26,Purnia,PM 2.5,147,Moderate
+2026-12-26,Raebareli,PM 2.5,113,Moderate
+2026-12-26,Raipur,PM 10,101,Moderate
+2026-12-26,Rairangpur,PM 10,116,Moderate
+2026-12-26,Rajamahendravaram,PM 10,104,Moderate
+2026-12-26,Rajgir,PM 2.5,175,Moderate
+2026-12-26,Rajsamand,PM 2.5,175,Moderate
+2026-12-26,Ramanagara,PM 10,95,Satisfactory
+2026-12-26,Ramgarh,PM 2.5,168,Moderate
+2026-12-26,Ratlam,PM 2.5,150,Moderate
+2026-12-26,Rishikesh,PM 2.5,96,Satisfactory
+2026-12-26,Rohtak,PM 2.5,174,Moderate
+2026-12-26,Rourkela,"PM , PM 2.5 10",88,Satisfactory
+2026-12-26,Sagar,PM 2.5,116,Moderate
+2026-12-26,Saharsa,PM 10,259,Poor
+2026-12-26,Samastipur,PM 2.5,251,Poor
+2026-12-26,Sangli,PM 10,67,Satisfactory
+2026-12-26,Sasaram,PM 10,136,Moderate
+2026-12-26,Satara,O 3,60,Satisfactory
+2026-12-26,Satna,PM 10,71,Satisfactory
+2026-12-26,Sawai madhopur,O 3,109,Moderate
+2026-12-26,Shamli,PM 2.5,96,Satisfactory
+2026-12-26,Sheohar,PM 2.5,306,Very Poor
+2026-12-26,Shivamogga,PM 10,58,Satisfactory
+2026-12-26,Sikar,PM 10,238,Poor
+2026-12-26,Silchar,PM 10,51,Satisfactory
+2026-12-26,Siliguri,PM 10,97,Satisfactory
+2026-12-26,Sirohi,PM 2.5,234,Poor
+2026-12-26,Sirsa,PM 10,145,Moderate
+2026-12-26,Sitamarhi,PM 10,188,Moderate
+2026-12-26,Sivasagar,PM 10,60,Satisfactory
+2026-12-26,Siwan,PM 2.5,148,Moderate
+2026-12-26,Solapur,PM 10,124,Moderate
+2026-12-26,Sonipat,PM 2.5,148,Moderate
+2026-12-26,Sri ganganagar,PM 10,206,Poor
+2026-12-26,Srikakulam,PM 2.5,88,Satisfactory
+2026-12-26,Srinagar,NO2,19,Good
+2026-12-26,Suakati,O 3,98,Satisfactory
+2026-12-26,Supaul,PM 2.5,267,Poor
+2026-12-26,Surat,"PM , O 2.5 3",137,Moderate
+2026-12-26,Talcher,PM 2.5,267,Poor
+2026-12-26,Thane,"PM , PM 10 2.5",132,Moderate
+2026-12-26,Thiruvananthapuram,PM 10,57,Satisfactory
+2026-12-26,Thoothukudi,PM 10,47,Good
+2026-12-26,Thrissur,PM 10,63,Satisfactory
+2026-12-26,Tirumala,NO2,63,Satisfactory
+2026-12-26,Tirupati,PM 2.5,55,Satisfactory
+2026-12-26,Tonk,PM 10,134,Moderate
+2026-12-26,Tumidih,PM 10,155,Moderate
+2026-12-26,Udaipur,PM 2.5,189,Moderate
+2026-12-26,Ujjain,PM 2.5,138,Moderate
+2026-12-26,Ulhasnagar,PM 10,130,Moderate
+2026-12-26,Vadodara,PM 2.5,160,Moderate
+2026-12-26,Vapi,PM 10,86,Satisfactory
+2026-12-26,Varanasi,"PM , PM 10 2.5",187,Moderate
+2026-12-26,Vasai-virar,"CO, PM , PM 2.5 10",95,Satisfactory
+2026-12-26,Vatva,PM 10,115,Moderate
+2026-12-26,Vijayawada,"PM , PM 10 2.5",78,Satisfactory
+2026-12-26,Visakhapatnam,PM 2.5,187,Moderate
+2026-12-26,Vrindavan,"PM , PM 10 2.5",96,Satisfactory
+2026-12-26,Yadgir,PM 10,71,Satisfactory
+2026-12-26,Yamuna nagar,PM 2.5,109,Moderate
