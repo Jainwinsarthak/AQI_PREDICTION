@@ -1,284 +1,281 @@
 date,state,area,prominent_pollutants,aqi_value,air_quality_status,main_pollutant
-2026-12-31,Tripura,Agartala,PM10,112,Moderate,PM10
-2026-12-31,Uttar Pradesh,Agra,PM10,88,Satisfactory,PM10
-2026-12-31,Gujarat,Ahmedabad,PM10,100,Satisfactory,PM10
-2026-12-31,Maharashtra,Ahmednagar,PM2.5,114,Moderate,PM2.5
-2026-12-31,Mizoram,Aizawl,PM10,33,Good,PM10
-2026-12-31,Rajasthan,Ajmer,PM10,91,Satisfactory,PM10
-2026-12-31,Maharashtra,Akola,PM10,112,Moderate,PM10
-2026-12-31,,Alibaug,PM2.5,160,Moderate,PM2.5
-2026-12-31,Rajasthan,Alwar,PM2.5,109,Moderate,PM2.5
-2026-12-31,Andhra Pradesh,Amaravati,PM10,63,Satisfactory,PM10
-2026-12-31,Haryana,Ambala,PM2.5,124,Moderate,PM2.5
-2026-12-31,Maharashtra,Ambernath,PM10,148,Moderate,PM10
-2026-12-31,Maharashtra,Amravati,PM10,138,Moderate,PM10
-2026-12-31,Punjab,Amritsar,PM10,87,Satisfactory,PM10
-2026-12-31,Andhra Pradesh,Anantapur,PM2.5,85,Satisfactory,PM2.5
-2026-12-31,Odisha,Angul,O3,127,Moderate,O3
-2026-12-31,Gujarat,Ankleshwar,PM2.5,202,Poor,PM2.5
-2026-12-31,,Anpara,PM2.5,259,Poor,PM2.5
-2026-12-31,Bihar,Araria,PM2.5,182,Moderate,PM2.5
-2026-12-31,Bihar,Arrah,PM2.5,114,Moderate,PM2.5
-2026-12-31,West Bengal,Asansol,PM2.5,123,Moderate,PM2.5
-2026-12-31,Bihar,Aurangabad (Bihar),PM2.5,101,Moderate,PM2.5
-2026-12-31,Maharashtra,Aurangabad (Maharashtra),PM2.5,105,Moderate,PM2.5
-2026-12-31,Himachal Pradesh,Baddi,PM2.5,260,Poor,PM2.5
-2026-12-31,Maharashtra,Badlapur,PM2.5,199,Moderate,PM2.5
-2026-12-31,Uttar Pradesh,Baghpat,PM10,113,Moderate,PM10
-2026-12-31,Haryana,Bahadurgarh,PM2.5,213,Poor,PM2.5
-2026-12-31,Odisha,Balasore,PM2.5,105,Moderate,PM2.5
-2026-12-31,Haryana,Ballabgarh,PM10,134,Moderate,PM10
-2026-12-31,,Banka,PM10,117,Moderate,PM10
-2026-12-31,Rajasthan,Banswara,PM10,98,Satisfactory,PM10
-2026-12-31,Rajasthan,Baran,PM2.5,151,Moderate,PM2.5
-2026-12-31,,Baraut,PM2.5,173,Moderate,PM2.5
-2026-12-31,Odisha,Barbil,PM10,83,Satisfactory,PM10
-2026-12-31,Uttar Pradesh,Bareilly,PM10,79,Satisfactory,PM10
-2026-12-31,Odisha,Baripada,PM2.5,131,Moderate,PM2.5
-2026-12-31,Rajasthan,Barmer,PM10,86,Satisfactory,PM10
-2026-12-31,West Bengal,Barrackpore,PM2.5,164,Moderate,PM2.5
-2026-12-31,Maharashtra,Beed,PM10,78,Satisfactory,PM10
-2026-12-31,Bihar,Begusarai,PM10,81,Satisfactory,PM10
-2026-12-31,Maharashtra,Belapur,PM10,104,Moderate,PM10
-2026-12-31,Karnataka,Bengaluru,PM10 CO,67,Satisfactory,PM10
-2026-12-31,Bihar,Bettiah,PM10,92,Satisfactory,PM10
-2026-12-31,Bihar,Bhagalpur,PM2.5,97,Satisfactory,PM2.5
-2026-12-31,Gujarat,Bhavnagar,PM2.5,104,Moderate,PM2.5
-2026-12-31,Chhattisgarh,Bhilai,PM10,71,Satisfactory,PM10
-2026-12-31,Rajasthan,Bhilwara,PM2.5,152,Moderate,PM2.5
-2026-12-31,Rajasthan,Bhiwadi,PM2.5,151,Moderate,PM2.5
-2026-12-31,Maharashtra,Bhiwandi,PM2.5,94,Satisfactory,PM2.5
-2026-12-31,Haryana,Bhiwani,PM2.5,131,Moderate,PM2.5
-2026-12-31,Madhya Pradesh,Bhopal,PM2.5,152,Moderate,PM2.5
-2026-12-31,Odisha,Bhubaneswar,PM10,120,Moderate,PM10
-2026-12-31,Bihar,Bihar Sharif,PM2.5,88,Satisfactory,PM2.5
-2026-12-31,Rajasthan,Bikaner,PM10,240,Poor,PM10
-2026-12-31,Chhattisgarh,Bilaspur,PM2.5,118,Moderate,PM2.5
-2026-12-31,Odisha,Bileipada,PM10,118,Moderate,PM10
-2026-12-31,Maharashtra,Boisar,PM10,77,Satisfactory,PM10
-2026-12-31,Odisha,Brajrajnagar,PM10,117,Moderate,PM10
-2026-12-31,Uttar Pradesh,Bulandshahr,PM10,137,Moderate,PM10
-2026-12-31,Rajasthan,Bundi,PM10,138,Moderate,PM10
-2026-12-31,Bihar,Buxar,PM2.5,88,Satisfactory,PM2.5
-2026-12-31,Odisha,Byasanagar,O3,132,Moderate,O3
-2026-12-31,Assam,Byrnihat (Assam),PM2.5,195,Moderate,PM2.5
-2026-12-31,Meghalaya,Byrnihat (Meghalaya),PM10,131,Moderate,PM10
-2026-12-31,Karnataka,Chamarajanagar,PM10,46,Good,PM10
-2026-12-31,Chandigarh,Chandigarh,PM2.5 PM10,97,Satisfactory,PM2.5
-2026-12-31,Maharashtra,Chandrapur,PM2.5,298,Poor,PM2.5
-2026-12-31,Haryana,Charkhi Dadri,PM2.5,178,Moderate,PM2.5
-2026-12-31,Tamil Nadu,Chennai,PM10,55,Satisfactory,PM10
-2026-12-31,Chhattisgarh,Chhal,PM2.5,107,Moderate,PM2.5
-2026-12-31,Bihar,Chhapra,PM2.5,67,Satisfactory,PM2.5
-2026-12-31,Karnataka,Chikkaballapur,PM10,40,Good,PM10
-2026-12-31,Andhra Pradesh,Chittoor,PM2.5,52,Satisfactory,PM2.5
-2026-12-31,Rajasthan,Chittorgarh,PM2.5,211,Poor,PM2.5
-2026-12-31,Rajasthan,Churu,PM2.5,167,Moderate,PM2.5
-2026-12-31,Tamil Nadu,Coimbatore,PM2.5,42,Good,PM2.5
-2026-12-31,Odisha,Cuttack,PM2.5,83,Satisfactory,PM2.5
-2026-12-31,Madhya Pradesh,Damoh,PM10,39,Good,PM10
-2026-12-31,Bihar,Darbhanga,PM2.5,67,Satisfactory,PM2.5
-2026-12-31,Rajasthan,Dausa,PM10,128,Moderate,PM10
-2026-12-31,,Deeg,PM2.5,151,Moderate,PM2.5
-2026-12-31,Uttarakhand,Dehradun,PM2.5,142,Moderate,PM2.5
-2026-12-31,Delhi,Delhi,PM2.5,246,Poor,PM2.5
-2026-12-31,Madhya Pradesh,Dewas,PM10,126,Moderate,PM10
-2026-12-31,Haryana,Dharuhera,PM2.5,147,Moderate,PM2.5
-2026-12-31,Karnataka,Dharwad,PM10,91,Satisfactory,PM10
-2026-12-31,Rajasthan,Dholpur,PM10,68,Satisfactory,PM10
-2026-12-31,Maharashtra,Dhule,PM2.5,213,Poor,PM2.5
-2026-12-31,Maharashtra,Dombivli,PM2.5,154,Moderate,PM2.5
-2026-12-31,Rajasthan,Dungarpur,O3,73,Satisfactory,O3
-2026-12-31,West Bengal,Durgapur,PM10,103,Moderate,PM10
-2026-12-31,Kerala,Eloor,PM2.5,59,Satisfactory,PM2.5
-2026-12-31,Andhra Pradesh,Eluru,PM10,56,Satisfactory,PM10
-2026-12-31,Haryana,Faridabad,PM2.5 PM10,125,Moderate,PM2.5
-2026-12-31,Haryana,Fatehabad,PM2.5,177,Moderate,PM2.5
-2026-12-31,Uttar Pradesh,Firozabad,PM2.5,111,Moderate,PM2.5
-2026-12-31,,Gajraula,PM2.5,165,Moderate,PM2.5
-2026-12-31,Gujarat,Gandhinagar,PM10,86,Satisfactory,PM10
-2026-12-31,Bihar,Gaya,PM10,100,Satisfactory,PM10
-2026-12-31,Uttar Pradesh,Ghaziabad,PM2.5,145,Moderate,PM2.5
-2026-12-31,,Gopalganj,PM2.5,91,Satisfactory,PM2.5
-2026-12-31,Uttar Pradesh,Gorakhpur,PM10,107,Moderate,PM10
-2026-12-31,Uttar Pradesh,Greater Noida,PM2.5,130,Moderate,PM2.5
-2026-12-31,Tamil Nadu,Gummidipoondi,PM2.5,101,Moderate,PM2.5
-2026-12-31,Andhra Pradesh,Guntur,PM10,74,Satisfactory,PM10
-2026-12-31,Haryana,Gurugram,PM2.5,195,Moderate,PM2.5
-2026-12-31,Assam,Guwahati,PM2.5 PM10,116,Moderate,PM2.5
-2026-12-31,Madhya Pradesh,Gwalior,PM10 CO,111,Moderate,PM10
-2026-12-31,Bihar,Hajipur,PM2.5,91,Satisfactory,PM2.5
-2026-12-31,West Bengal,Haldia,PM2.5,272,Poor,PM2.5
-2026-12-31,Rajasthan,Hanumangarh,PM10,139,Moderate,PM10
-2026-12-31,Uttar Pradesh,Hapur,PM2.5,101,Moderate,PM2.5
-2026-12-31,Karnataka,Haveri,PM10,53,Satisfactory,PM10
-2026-12-31,Maharashtra,Hingoli,O3,129,Moderate,O3
-2026-12-31,Haryana,Hisar,PM10,134,Moderate,PM10
-2026-12-31,West Bengal,Howrah,PM2.5,193,Moderate,PM2.5
-2026-12-31,Karnataka,Hubballi,PM10,68,Satisfactory,PM10
-2026-12-31,Telangana,Hyderabad,PM10,64,Satisfactory,PM10
-2026-12-31,Madhya Pradesh,Indore,PM10,83,Satisfactory,PM10
-2026-12-31,Madhya Pradesh,Jabalpur,PM2.5 PM10,118,Moderate,PM2.5
-2026-12-31,Rajasthan,Jaipur,PM2.5 PM10,129,Moderate,PM2.5
-2026-12-31,Punjab,Jalandhar,PM2.5,142,Moderate,PM2.5
-2026-12-31,Maharashtra,Jalgaon,PM2.5,103,Moderate,PM2.5
-2026-12-31,Rajasthan,Jalore,PM10,115,Moderate,PM10
-2026-12-31,,Jamui,PM2.5,164,Moderate,PM2.5
-2026-12-31,,Jehanabad,PM10,72,Satisfactory,PM10
-2026-12-31,Rajasthan,Jhalawar,PM10,145,Moderate,PM10
-2026-12-31,Uttar Pradesh,Jhansi,PM10,63,Satisfactory,PM10
-2026-12-31,Rajasthan,Jhunjhunu,PM10,137,Moderate,PM10
-2026-12-31,Haryana,Jind,PM2.5,95,Satisfactory,PM2.5
-2026-12-31,Rajasthan,Jodhpur,PM10,110,Moderate,PM10
-2026-12-31,Jharkhand,Jorapokhar,PM10,117,Moderate,PM10
-2026-12-31,Haryana,Kaithal,PM10,104,Moderate,PM10
-2026-12-31,,Kakinada,CO,47,Good,CO
-2026-12-31,Karnataka,Kalaburagi,PM10,29,Good,PM10
-2026-12-31,Maharashtra,Kalyan,PM2.5 PM10,128,Moderate,PM2.5
-2026-12-31,Kerala,Kannur,PM10,67,Satisfactory,PM10
-2026-12-31,Uttar Pradesh,Kanpur,PM2.5 PM10,95,Satisfactory,PM2.5
-2026-12-31,Rajasthan,Karauli,PM10,136,Moderate,PM10
-2026-12-31,Haryana,Karnal,PM10,102,Moderate,PM10
-2026-12-31,Karnataka,Karwar,PM10,51,Satisfactory,PM10
-2026-12-31,Uttarakhand,Kashipur,PM2.5,177,Moderate,PM2.5
-2026-12-31,Bihar,Katihar,PM10,113,Moderate,PM10
-2026-12-31,Madhya Pradesh,Katni,PM10,105,Moderate,PM10
-2026-12-31,Odisha,Keonjhar,PM10,121,Moderate,PM10
-2026-12-31,Rajasthan,Khairthal,PM10,80,Satisfactory,PM10
-2026-12-31,Punjab,Khanna,PM2.5,206,Poor,PM2.5
-2026-12-31,Uttar Pradesh,Khora,PM2.5,120,Moderate,PM2.5
-2026-12-31,Uttar Pradesh,Khurja,PM2.5,114,Moderate,PM2.5
-2026-12-31,Bihar,Kishanganj,PM2.5,93,Satisfactory,PM2.5
-2026-12-31,,Kiul,PM10,110,Moderate,PM10
-2026-12-31,Nagaland,Kohima,SO2,71,Satisfactory,SO2
-2026-12-31,Maharashtra,Kolhapur,PM10,64,Satisfactory,PM10
-2026-12-31,West Bengal,Kolkata,PM2.5,161,Moderate,PM2.5
-2026-12-31,Chhattisgarh,Korba,PM2.5,95,Satisfactory,PM2.5
-2026-12-31,Rajasthan,Kota,PM2.5 PM10,158,Moderate,PM2.5
-2026-12-31,,Kotputli,PM10,99,Satisfactory,PM10
-2026-12-31,Chhattisgarh,Kunjemura,PM10,103,Moderate,PM10
-2026-12-31,,Kurnool,PM2.5,68,Satisfactory,PM2.5
-2026-12-31,Haryana,Kurukshetra,PM2.5,132,Moderate,PM2.5
-2026-12-31,Maharashtra,Latur,PM2.5,77,Satisfactory,PM2.5
-2026-12-31,Uttar Pradesh,Lucknow,PM10,92,Satisfactory,PM10
-2026-12-31,Punjab,Ludhiana,PM2.5,170,Moderate,PM2.5
-2026-12-31,Andhra Pradesh,Machilipatnam,PM10,89,Satisfactory,PM10
-2026-12-31,,Madhubani,PM10,124,Moderate,PM10
-2026-12-31,Karnataka,Madikeri,PM2.5,23,Good,PM2.5
-2026-12-31,Maharashtra,Mahad,PM10,95,Satisfactory,PM10
-2026-12-31,Madhya Pradesh,Maihar,PM10,58,Satisfactory,PM10
-2026-12-31,Maharashtra,Malegaon,PM2.5,174,Moderate,PM2.5
-2026-12-31,Madhya Pradesh,Mandideep,PM2.5,157,Moderate,PM2.5
-2026-12-31,Punjab,Mandi Gobindgarh,PM10,97,Satisfactory,PM10
-2026-12-31,Haryana,Mandikhera,CO,89,Satisfactory,CO
-2026-12-31,Haryana,Manesar,PM10,84,Satisfactory,PM10
-2026-12-31,Bihar,Manguraha,PM10,59,Satisfactory,PM10
-2026-12-31,Uttar Pradesh,Mathura,PM10,91,Satisfactory,PM10
-2026-12-31,Uttar Pradesh,Meerut,PM2.5,113,Moderate,PM2.5
-2026-12-31,Gujarat,Mehsana,PM10,78,Satisfactory,PM10
-2026-12-31,Chhattisgarh,Milupara,PM2.5,98,Satisfactory,PM2.5
-2026-12-31,Maharashtra,Mira-Bhayandar,PM2.5 PM10,143,Moderate,PM2.5
-2026-12-31,Uttar Pradesh,Modinagar,PM10,127,Moderate,PM10
-2026-12-31,Uttar Pradesh,Moradabad,PM2.5 PM10,86,Satisfactory,PM2.5
-2026-12-31,Bihar,Motihari,PM2.5,107,Moderate,PM2.5
-2026-12-31,Maharashtra,Mumbai,PM2.5,163,Moderate,PM2.5
-2026-12-31,Bihar,Munger,PM10,69,Satisfactory,PM10
-2026-12-31,Uttar Pradesh,Muzaffarnagar,PM2.5,164,Moderate,PM2.5
-2026-12-31,Bihar,Muzaffarpur,PM2.5,104,Moderate,PM2.5
-2026-12-31,Karnataka,Mysuru,O3,150,Moderate,O3
-2026-12-31,Assam,Nagaon,PM2.5,79,Satisfactory,PM2.5
-2026-12-31,Rajasthan,Nagaur,PM2.5,183,Moderate,PM2.5
-2026-12-31,Maharashtra,Nagpur,PM2.5,251,Poor,PM2.5
-2026-12-31,Assam,Nalbari,PM2.5,68,Satisfactory,PM2.5
-2026-12-31,Maharashtra,Nanded,PM10,77,Satisfactory,PM10
-2026-12-31,Gujarat,Nandesari,PM10,68,Satisfactory,PM10
-2026-12-31,Haryana,Narnaul,PM10,118,Moderate,PM10
-2026-12-31,Maharashtra,Nashik,PM10,112,Moderate,PM10
-2026-12-31,Maharashtra,Navi Mumbai,PM10,134,Moderate,PM10
-2026-12-31,Odisha,Nayagarh,PM10,109,Moderate,PM10
-2026-12-31,,Neemrana,PM10,88,Satisfactory,PM10
-2026-12-31,Andhra Pradesh,Nellore,PM2.5,60,Satisfactory,PM2.5
-2026-12-31,Uttar Pradesh,Noida,PM2.5,130,Moderate,PM2.5
-2026-12-31,,Ongole,PM10,70,Satisfactory,PM10
-2026-12-31,Rajasthan,Pali,PM2.5,126,Moderate,PM2.5
-2026-12-31,Haryana,Palwal,PM10,64,Satisfactory,PM10
-2026-12-31,Jammu and Kashmir,Pampore,PM10,51,Satisfactory,PM10
-2026-12-31,Haryana,Panchgaon,PM2.5,145,Moderate,PM2.5
-2026-12-31,Haryana,Panchkula,PM2.5,173,Moderate,PM2.5
-2026-12-31,Haryana,Panipat,PM2.5,125,Moderate,PM2.5
-2026-12-31,,Paradeep,PM2.5,328,Very Poor,PM2.5
-2026-12-31,Maharashtra,Parbhani,PM10,111,Moderate,PM10
-2026-12-31,Punjab,Patiala,PM10,96,Satisfactory,PM10
-2026-12-31,Bihar,Patna,PM2.5 PM10 CO,104,Moderate,PM2.5
-2026-12-31,Tamil Nadu,Perundurai,CO,28,Good,CO
-2026-12-31,Maharashtra,Pimpri-Chinchwad,PM2.5,173,Moderate,PM2.5
-2026-12-31,Madhya Pradesh,Pithampur,PM2.5,149,Moderate,PM2.5
-2026-12-31,Rajasthan,Pratapgarh,PM10,86,Satisfactory,PM10
-2026-12-31,Uttar Pradesh,Prayagraj,PM10 SO2,91,Satisfactory,PM10
-2026-12-31,Puducherry,Puducherry,CO,29,Good,CO
-2026-12-31,Maharashtra,Pune,PM2.5 PM10,149,Moderate,PM2.5
-2026-12-31,Uttar Pradesh,Raebareli,O3 CO,92,Satisfactory,O3
-2026-12-31,Chhattisgarh,Raipur,PM10,114,Moderate,PM10
-2026-12-31,Odisha,Rairangpur,PM2.5,138,Moderate,PM2.5
-2026-12-31,Andhra Pradesh,Rajamahendravaram,CO,60,Satisfactory,CO
-2026-12-31,Bihar,Rajgir,PM2.5,109,Moderate,PM2.5
-2026-12-31,Gujarat,Rajkot,NO2,175,Moderate,NO2
-2026-12-31,Rajasthan,Rajsamand,O3,96,Satisfactory,O3
-2026-12-31,Karnataka,Ramanagara,CO,37,Good,CO
-2026-12-31,,Ramgarh,PM10,101,Moderate,PM10
-2026-12-31,Madhya Pradesh,Ratlam,PM2.5,85,Satisfactory,PM2.5
-2026-12-31,Uttarakhand,Rishikesh,PM2.5,110,Moderate,PM2.5
-2026-12-31,Haryana,Rohtak,PM2.5,132,Moderate,PM2.5
-2026-12-31,Odisha,Rourkela,PM2.5 PM10,106,Moderate,PM2.5
-2026-12-31,Punjab,Rupnagar,CO,44,Good,CO
-2026-12-31,Madhya Pradesh,Sagar,PM2.5,148,Moderate,PM2.5
-2026-12-31,Bihar,Saharsa,PM10,90,Satisfactory,PM10
-2026-12-31,Bihar,Samastipur,PM2.5,55,Satisfactory,PM2.5
-2026-12-31,Maharashtra,Sangli,PM10,53,Satisfactory,PM10
-2026-12-31,Bihar,Sasaram,PM10,50,Good,PM10
-2026-12-31,Madhya Pradesh,Satna,PM10,70,Satisfactory,PM10
-2026-12-31,Rajasthan,Sawai Madhopur,PM10,136,Moderate,PM10
-2026-12-31,,Shamli,PM2.5,70,Satisfactory,PM2.5
-2026-12-31,,Sheohar,PM2.5,103,Moderate,PM2.5
-2026-12-31,Karnataka,Shivamogga,PM10,65,Satisfactory,PM10
-2026-12-31,Rajasthan,Sikar,PM10,149,Moderate,PM10
-2026-12-31,Assam,Silchar,PM10,67,Satisfactory,PM10
-2026-12-31,West Bengal,Siliguri,PM2.5,166,Moderate,PM2.5
-2026-12-31,Madhya Pradesh,Singrauli,PM10,122,Moderate,PM10
-2026-12-31,Rajasthan,Sirohi,PM10,106,Moderate,PM10
-2026-12-31,Haryana,Sirsa,PM2.5,195,Moderate,PM2.5
-2026-12-31,,Sitamarhi,PM10,90,Satisfactory,PM10
-2026-12-31,Assam,Sivasagar,PM10,68,Satisfactory,PM10
-2026-12-31,Bihar,Siwan,CO,65,Satisfactory,CO
-2026-12-31,Maharashtra,Solapur,PM10 CO,71,Satisfactory,PM10
-2026-12-31,Haryana,Sonipat,PM2.5,75,Satisfactory,PM2.5
-2026-12-31,Rajasthan,Sri Ganganagar,PM10,209,Poor,PM10
-2026-12-31,,Srikakulam,PM2.5,103,Moderate,PM2.5
-2026-12-31,Jammu and Kashmir,Srinagar,PM10,43,Good,PM10
-2026-12-31,Odisha,Suakati,PM10,124,Moderate,PM10
-2026-12-31,,Supaul,PM2.5,147,Moderate,PM2.5
-2026-12-31,Gujarat,Surat,PM10,114,Moderate,PM10
-2026-12-31,Odisha,Talcher,PM2.5,264,Poor,PM2.5
-2026-12-31,Odisha,Tensa,PM10,101,Moderate,PM10
-2026-12-31,Maharashtra,Thane,PM10,154,Moderate,PM10
-2026-12-31,Kerala,Thiruvananthapuram,PM10,56,Satisfactory,PM10
-2026-12-31,Tamil Nadu,Thoothukudi,O3,30,Good,O3
-2026-12-31,Andhra Pradesh,Tirumala,NO2,61,Satisfactory,NO2
-2026-12-31,Andhra Pradesh,Tirupati,PM10,56,Satisfactory,PM10
-2026-12-31,Rajasthan,Tonk,PM10,170,Moderate,PM10
-2026-12-31,Karnataka,Tumakuru,PM10,61,Satisfactory,PM10
-2026-12-31,Chhattisgarh,Tumidih,PM2.5,189,Moderate,PM2.5
-2026-12-31,Rajasthan,Udaipur,PM10,111,Moderate,PM10
-2026-12-31,Karnataka,Udupi,CO,82,Satisfactory,CO
-2026-12-31,Madhya Pradesh,Ujjain,PM2.5,88,Satisfactory,PM2.5
-2026-12-31,Maharashtra,Ulhasnagar,PM2.5 PM10,169,Moderate,PM2.5
-2026-12-31,Gujarat,Vadodara,PM2.5,122,Moderate,PM2.5
-2026-12-31,Gujarat,Vapi,PM10,93,Satisfactory,PM10
-2026-12-31,Uttar Pradesh,Varanasi,PM10,91,Satisfactory,PM10
-2026-12-31,,Vasai-Virar,PM10 CO,118,Moderate,PM10
-2026-12-31,Gujarat,Vatva,PM10,89,Satisfactory,PM10
-2026-12-31,Andhra Pradesh,Vijayawada,PM10,72,Satisfactory,PM10
-2026-12-31,Andhra Pradesh,Visakhapatnam,PM10 SO2 CO,95,Satisfactory,PM10
-2026-12-31,Uttar Pradesh,Vrindavan,PM10,63,Satisfactory,PM10
-2026-12-31,Karnataka,Yadgir,PM10,61,Satisfactory,PM10
-2026-12-31,Haryana,Yamuna Nagar,PM10,103,Moderate,PM10
+2027-01-01,Tripura,Agartala,PM10,129,Moderate,PM10
+2027-01-01,Uttar Pradesh,Agra,PM10,110,Moderate,PM10
+2027-01-01,Gujarat,Ahmedabad,PM10,107,Moderate,PM10
+2027-01-01,Maharashtra,Ahmednagar,PM2.5,125,Moderate,PM2.5
+2027-01-01,Mizoram,Aizawl,PM10,77,Satisfactory,PM10
+2027-01-01,Rajasthan,Ajmer,PM10,106,Moderate,PM10
+2027-01-01,Maharashtra,Akola,PM10,124,Moderate,PM10
+2027-01-01,,Alibaug,PM2.5,132,Moderate,PM2.5
+2027-01-01,Rajasthan,Alwar,PM2.5,148,Moderate,PM2.5
+2027-01-01,Andhra Pradesh,Amaravati,PM10,128,Moderate,PM10
+2027-01-01,Haryana,Ambala,PM2.5,253,Poor,PM2.5
+2027-01-01,Maharashtra,Ambernath,PM10,141,Moderate,PM10
+2027-01-01,Maharashtra,Amravati,PM10,141,Moderate,PM10
+2027-01-01,Punjab,Amritsar,PM10,89,Satisfactory,PM10
+2027-01-01,Andhra Pradesh,Anantapur,PM10,80,Satisfactory,PM10
+2027-01-01,Odisha,Angul,PM2.5,172,Moderate,PM2.5
+2027-01-01,Gujarat,Ankleshwar,PM2.5,221,Poor,PM2.5
+2027-01-01,,Anpara,PM2.5,145,Moderate,PM2.5
+2027-01-01,Bihar,Araria,PM2.5,297,Poor,PM2.5
+2027-01-01,Bihar,Arrah,PM2.5,111,Moderate,PM2.5
+2027-01-01,West Bengal,Asansol,PM2.5,142,Moderate,PM2.5
+2027-01-01,Bihar,Aurangabad (Bihar),PM2.5,58,Satisfactory,PM2.5
+2027-01-01,Maharashtra,Aurangabad (Maharashtra),UNKNOWN,121,Moderate,UNKNOWN
+2027-01-01,Himachal Pradesh,Baddi,PM2.5,297,Poor,PM2.5
+2027-01-01,Maharashtra,Badlapur,PM2.5,165,Moderate,PM2.5
+2027-01-01,Uttar Pradesh,Baghpat,PM10,126,Moderate,PM10
+2027-01-01,Haryana,Bahadurgarh,PM2.5,276,Poor,PM2.5
+2027-01-01,Odisha,Balasore,PM2.5,124,Moderate,PM2.5
+2027-01-01,Haryana,Ballabgarh,PM2.5,235,Poor,PM2.5
+2027-01-01,,Banka,PM10,129,Moderate,PM10
+2027-01-01,Rajasthan,Banswara,O3,102,Moderate,O3
+2027-01-01,Rajasthan,Baran,PM2.5,129,Moderate,PM2.5
+2027-01-01,,Baraut,PM2.5,231,Poor,PM2.5
+2027-01-01,Odisha,Barbil,PM10,96,Satisfactory,PM10
+2027-01-01,Uttar Pradesh,Bareilly,PM10,95,Satisfactory,PM10
+2027-01-01,Odisha,Baripada,PM2.5,168,Moderate,PM2.5
+2027-01-01,Rajasthan,Barmer,O3,101,Moderate,O3
+2027-01-01,West Bengal,Barrackpore,PM2.5,119,Moderate,PM2.5
+2027-01-01,Punjab,Bathinda,PM2.5,100,Satisfactory,PM2.5
+2027-01-01,Maharashtra,Beed,PM10,89,Satisfactory,PM10
+2027-01-01,Bihar,Begusarai,PM2.5,160,Moderate,PM2.5
+2027-01-01,Maharashtra,Belapur,PM10,79,Satisfactory,PM10
+2027-01-01,Karnataka,Bengaluru,PM10 CO,80,Satisfactory,PM10
+2027-01-01,Bihar,Bettiah,PM10,95,Satisfactory,PM10
+2027-01-01,Bihar,Bhagalpur,PM10,113,Moderate,PM10
+2027-01-01,Rajasthan,Bharatpur,PM10,109,Moderate,PM10
+2027-01-01,Gujarat,Bhavnagar,PM2.5,112,Moderate,PM2.5
+2027-01-01,Chhattisgarh,Bhilai,PM10,79,Satisfactory,PM10
+2027-01-01,Rajasthan,Bhilwara,PM2.5,207,Poor,PM2.5
+2027-01-01,Rajasthan,Bhiwadi,PM2.5,184,Moderate,PM2.5
+2027-01-01,Maharashtra,Bhiwandi,PM2.5,130,Moderate,PM2.5
+2027-01-01,Haryana,Bhiwani,PM2.5,127,Moderate,PM2.5
+2027-01-01,Madhya Pradesh,Bhopal,PM10,97,Satisfactory,PM10
+2027-01-01,Odisha,Bhubaneswar,PM2.5 PM10,119,Moderate,PM2.5
+2027-01-01,Bihar,Bihar Sharif,PM2.5,113,Moderate,PM2.5
+2027-01-01,Rajasthan,Bikaner,PM10,306,Very Poor,PM10
+2027-01-01,Chhattisgarh,Bilaspur,PM2.5,106,Moderate,PM2.5
+2027-01-01,Odisha,Bileipada,PM2.5,303,Very Poor,PM2.5
+2027-01-01,Odisha,Brajrajnagar,PM10,120,Moderate,PM10
+2027-01-01,Uttar Pradesh,Bulandshahr,PM2.5,166,Moderate,PM2.5
+2027-01-01,Rajasthan,Bundi,PM10,131,Moderate,PM10
+2027-01-01,Bihar,Buxar,SO2,31,Good,SO2
+2027-01-01,Odisha,Byasanagar,PM2.5,61,Satisfactory,PM2.5
+2027-01-01,Assam,Byrnihat (Assam),PM2.5,214,Poor,PM2.5
+2027-01-01,Meghalaya,Byrnihat (Meghalaya),PM10,168,Moderate,PM10
+2027-01-01,Karnataka,Chamarajanagar,PM10,46,Good,PM10
+2027-01-01,Chandigarh,Chandigarh,PM2.5,154,Moderate,PM2.5
+2027-01-01,Maharashtra,Chandrapur,PM2.5,256,Poor,PM2.5
+2027-01-01,Haryana,Charkhi Dadri,PM2.5,163,Moderate,PM2.5
+2027-01-01,Tamil Nadu,Chennai,PM2.5 PM10,117,Moderate,PM2.5
+2027-01-01,Chhattisgarh,Chhal,PM2.5,89,Satisfactory,PM2.5
+2027-01-01,Bihar,Chhapra,PM2.5,93,Satisfactory,PM2.5
+2027-01-01,Karnataka,Chikkamagaluru,PM10,44,Good,PM10
+2027-01-01,Andhra Pradesh,Chittoor,PM2.5,60,Satisfactory,PM2.5
+2027-01-01,Rajasthan,Chittorgarh,PM2.5,228,Poor,PM2.5
+2027-01-01,Rajasthan,Churu,PM2.5,253,Poor,PM2.5
+2027-01-01,Odisha,Cuttack,NO2,104,Moderate,NO2
+2027-01-01,Madhya Pradesh,Damoh,PM10,32,Good,PM10
+2027-01-01,Rajasthan,Dausa,PM10,158,Moderate,PM10
+2027-01-01,,Deeg,PM2.5,211,Poor,PM2.5
+2027-01-01,Uttarakhand,Dehradun,PM2.5,186,Moderate,PM2.5
+2027-01-01,Delhi,Delhi,PM2.5,283,Poor,PM2.5
+2027-01-01,Madhya Pradesh,Dewas,PM10,92,Satisfactory,PM10
+2027-01-01,Haryana,Dharuhera,PM2.5,169,Moderate,PM2.5
+2027-01-01,Karnataka,Dharwad,PM10,89,Satisfactory,PM10
+2027-01-01,Rajasthan,Dholpur,PM2.5,90,Satisfactory,PM2.5
+2027-01-01,Maharashtra,Dhule,PM2.5,202,Poor,PM2.5
+2027-01-01,Maharashtra,Dombivli,PM2.5,148,Moderate,PM2.5
+2027-01-01,Rajasthan,Dungarpur,O3,82,Satisfactory,O3
+2027-01-01,West Bengal,Durgapur,PM2.5,123,Moderate,PM2.5
+2027-01-01,Kerala,Eloor,PM2.5,59,Satisfactory,PM2.5
+2027-01-01,Andhra Pradesh,Eluru,PM10,87,Satisfactory,PM10
+2027-01-01,Haryana,Faridabad,PM2.5,168,Moderate,PM2.5
+2027-01-01,Haryana,Fatehabad,PM2.5,168,Moderate,PM2.5
+2027-01-01,Uttar Pradesh,Firozabad,PM2.5 PM10,108,Moderate,PM2.5
+2027-01-01,,Gajraula,PM2.5,196,Moderate,PM2.5
+2027-01-01,Gujarat,Gandhinagar,PM10,106,Moderate,PM10
+2027-01-01,Bihar,Gaya,PM10,92,Satisfactory,PM10
+2027-01-01,Uttar Pradesh,Ghaziabad,PM2.5,189,Moderate,PM2.5
+2027-01-01,,Gopalganj,PM2.5,189,Moderate,PM2.5
+2027-01-01,Uttar Pradesh,Gorakhpur,PM2.5,114,Moderate,PM2.5
+2027-01-01,Uttar Pradesh,Greater Noida,PM2.5,173,Moderate,PM2.5
+2027-01-01,Tamil Nadu,Gummidipoondi,PM2.5,215,Poor,PM2.5
+2027-01-01,Andhra Pradesh,Guntur,PM10,91,Satisfactory,PM10
+2027-01-01,Haryana,Gurugram,PM2.5,206,Poor,PM2.5
+2027-01-01,Assam,Guwahati,PM2.5 PM10,147,Moderate,PM2.5
+2027-01-01,Madhya Pradesh,Gwalior,PM2.5 PM10,147,Moderate,PM2.5
+2027-01-01,Bihar,Hajipur,PM2.5,157,Moderate,PM2.5
+2027-01-01,West Bengal,Haldia,PM2.5,212,Poor,PM2.5
+2027-01-01,Rajasthan,Hanumangarh,PM10,206,Poor,PM10
+2027-01-01,Uttar Pradesh,Hapur,PM2.5,139,Moderate,PM2.5
+2027-01-01,Maharashtra,Hingoli,O3,116,Moderate,O3
+2027-01-01,Haryana,Hisar,PM10,157,Moderate,PM10
+2027-01-01,West Bengal,Howrah,PM2.5,155,Moderate,PM2.5
+2027-01-01,Karnataka,Hubballi,PM10,67,Satisfactory,PM10
+2027-01-01,Telangana,Hyderabad,PM10,63,Satisfactory,PM10
+2027-01-01,Madhya Pradesh,Indore,PM10,68,Satisfactory,PM10
+2027-01-01,Madhya Pradesh,Jabalpur,PM10,85,Satisfactory,PM10
+2027-01-01,Rajasthan,Jaipur,PM2.5,181,Moderate,PM2.5
+2027-01-01,Rajasthan,Jaisalmer,PM10,106,Moderate,PM10
+2027-01-01,Punjab,Jalandhar,PM2.5,121,Moderate,PM2.5
+2027-01-01,Maharashtra,Jalna,PM2.5,130,Moderate,PM2.5
+2027-01-01,Rajasthan,Jalore,PM10,136,Moderate,PM10
+2027-01-01,,Jamui,PM2.5,173,Moderate,PM2.5
+2027-01-01,,Jehanabad,PM10,85,Satisfactory,PM10
+2027-01-01,Rajasthan,Jhalawar,PM10,130,Moderate,PM10
+2027-01-01,Uttar Pradesh,Jhansi,PM10,76,Satisfactory,PM10
+2027-01-01,Rajasthan,Jhunjhunu,PM2.5,176,Moderate,PM2.5
+2027-01-01,Haryana,Jind,PM10,91,Satisfactory,PM10
+2027-01-01,Rajasthan,Jodhpur,PM10,118,Moderate,PM10
+2027-01-01,Jharkhand,Jorapokhar,PM10,114,Moderate,PM10
+2027-01-01,Andhra Pradesh,Kadapa,CO,63,Satisfactory,CO
+2027-01-01,Haryana,Kaithal,PM10,121,Moderate,PM10
+2027-01-01,,Kakinada,CO,74,Satisfactory,CO
+2027-01-01,Karnataka,Kalaburagi,PM10,36,Good,PM10
+2027-01-01,Maharashtra,Kalyan,PM10,88,Satisfactory,PM10
+2027-01-01,Kerala,Kannur,PM10,67,Satisfactory,PM10
+2027-01-01,Uttar Pradesh,Kanpur,PM2.5 PM10,125,Moderate,PM2.5
+2027-01-01,Rajasthan,Karauli,PM2.5,181,Moderate,PM2.5
+2027-01-01,Haryana,Karnal,PM10,110,Moderate,PM10
+2027-01-01,Karnataka,Karwar,PM10,44,Good,PM10
+2027-01-01,Uttarakhand,Kashipur,PM2.5,73,Satisfactory,PM2.5
+2027-01-01,Bihar,Katihar,PM10,116,Moderate,PM10
+2027-01-01,Madhya Pradesh,Katni,PM2.5,78,Satisfactory,PM2.5
+2027-01-01,Odisha,Keonjhar,PM10,130,Moderate,PM10
+2027-01-01,Rajasthan,Khairthal,PM2.5,147,Moderate,PM2.5
+2027-01-01,Punjab,Khanna,PM2.5,188,Moderate,PM2.5
+2027-01-01,Uttar Pradesh,Khora,PM2.5,184,Moderate,PM2.5
+2027-01-01,Uttar Pradesh,Khurja,PM2.5,153,Moderate,PM2.5
+2027-01-01,Bihar,Kishanganj,PM2.5,150,Moderate,PM2.5
+2027-01-01,,Kiul,PM10,125,Moderate,PM10
+2027-01-01,Nagaland,Kohima,SO2,69,Satisfactory,SO2
+2027-01-01,Maharashtra,Kolhapur,PM10,83,Satisfactory,PM10
+2027-01-01,West Bengal,Kolkata,PM2.5,124,Moderate,PM2.5
+2027-01-01,Karnataka,Koppal,PM10,115,Moderate,PM10
+2027-01-01,Chhattisgarh,Korba,PM10,39,Good,PM10
+2027-01-01,Rajasthan,Kota,PM2.5 PM10,199,Moderate,PM2.5
+2027-01-01,,Kotputli,PM10,91,Satisfactory,PM10
+2027-01-01,Chhattisgarh,Kunjemura,PM10,90,Satisfactory,PM10
+2027-01-01,,Kurnool,PM2.5,76,Satisfactory,PM2.5
+2027-01-01,Haryana,Kurukshetra,PM2.5,158,Moderate,PM2.5
+2027-01-01,Maharashtra,Latur,PM10,80,Satisfactory,PM10
+2027-01-01,Uttar Pradesh,Lucknow,PM10,139,Moderate,PM10
+2027-01-01,Punjab,Ludhiana,PM2.5,126,Moderate,PM2.5
+2027-01-01,Andhra Pradesh,Machilipatnam,PM10,84,Satisfactory,PM10
+2027-01-01,,Madhubani,PM10,149,Moderate,PM10
+2027-01-01,Karnataka,Madikeri,PM2.5,28,Good,PM2.5
+2027-01-01,Maharashtra,Mahad,PM10,76,Satisfactory,PM10
+2027-01-01,Madhya Pradesh,Maihar,PM10,57,Satisfactory,PM10
+2027-01-01,Maharashtra,Malegaon,PM10,131,Moderate,PM10
+2027-01-01,Madhya Pradesh,Mandideep,PM10,115,Moderate,PM10
+2027-01-01,Punjab,Mandi Gobindgarh,PM10,107,Moderate,PM10
+2027-01-01,Haryana,Mandikhera,CO,90,Satisfactory,CO
+2027-01-01,Haryana,Manesar,PM2.5,105,Moderate,PM2.5
+2027-01-01,Uttar Pradesh,Mathura,PM2.5,126,Moderate,PM2.5
+2027-01-01,Uttar Pradesh,Meerut,PM2.5,139,Moderate,PM2.5
+2027-01-01,Gujarat,Mehsana,PM10,86,Satisfactory,PM10
+2027-01-01,Maharashtra,Mira-Bhayandar,PM2.5 PM10,147,Moderate,PM2.5
+2027-01-01,Uttar Pradesh,Modinagar,PM10,147,Moderate,PM10
+2027-01-01,Uttar Pradesh,Moradabad,PM2.5 PM10,102,Moderate,PM2.5
+2027-01-01,Maharashtra,Mumbai,PM2.5,146,Moderate,PM2.5
+2027-01-01,Bihar,Munger,PM10,76,Satisfactory,PM10
+2027-01-01,Uttar Pradesh,Muzaffarnagar,PM2.5,192,Moderate,PM2.5
+2027-01-01,Bihar,Muzaffarpur,PM2.5,131,Moderate,PM2.5
+2027-01-01,Karnataka,Mysuru,O3,213,Poor,O3
+2027-01-01,Assam,Nagaon,PM2.5,74,Satisfactory,PM2.5
+2027-01-01,Rajasthan,Nagaur,PM10,174,Moderate,PM10
+2027-01-01,Maharashtra,Nagpur,PM2.5,236,Poor,PM2.5
+2027-01-01,Arunachal Pradesh,Naharlagun,CO,19,Good,CO
+2027-01-01,Assam,Nalbari,PM2.5,38,Good,PM2.5
+2027-01-01,Maharashtra,Nanded,PM10,79,Satisfactory,PM10
+2027-01-01,Haryana,Narnaul,PM10,157,Moderate,PM10
+2027-01-01,Maharashtra,Nashik,PM10,107,Moderate,PM10
+2027-01-01,Maharashtra,Navi Mumbai,PM10,110,Moderate,PM10
+2027-01-01,Odisha,Nayagarh,PM2.5,111,Moderate,PM2.5
+2027-01-01,,Neemrana,PM10,95,Satisfactory,PM10
+2027-01-01,Andhra Pradesh,Nellore,PM10,55,Satisfactory,PM10
+2027-01-01,Uttar Pradesh,Noida,PM2.5,174,Moderate,PM2.5
+2027-01-01,,Ongole,PM2.5,114,Moderate,PM2.5
+2027-01-01,Rajasthan,Pali,PM2.5,72,Satisfactory,PM2.5
+2027-01-01,Haryana,Palwal,PM10,63,Satisfactory,PM10
+2027-01-01,Haryana,Panchgaon,PM2.5,149,Moderate,PM2.5
+2027-01-01,Haryana,Panchkula,PM2.5,260,Poor,PM2.5
+2027-01-01,Haryana,Panipat,PM2.5,90,Satisfactory,PM2.5
+2027-01-01,,Paradeep,PM2.5,285,Poor,PM2.5
+2027-01-01,Maharashtra,Parbhani,PM10,111,Moderate,PM10
+2027-01-01,Punjab,Patiala,PM10,106,Moderate,PM10
+2027-01-01,Bihar,Patna,PM2.5 PM10,126,Moderate,PM2.5
+2027-01-01,Tamil Nadu,Perundurai,PM10,56,Satisfactory,PM10
+2027-01-01,Maharashtra,Pimpri-Chinchwad,PM2.5 PM10,151,Moderate,PM2.5
+2027-01-01,Madhya Pradesh,Pithampur,PM10,109,Moderate,PM10
+2027-01-01,Rajasthan,Pratapgarh,O3,85,Satisfactory,O3
+2027-01-01,Uttar Pradesh,Prayagraj,PM10,82,Satisfactory,PM10
+2027-01-01,Puducherry,Puducherry,PM2.5,97,Satisfactory,PM2.5
+2027-01-01,Maharashtra,Pune,PM2.5 PM10,141,Moderate,PM2.5
+2027-01-01,Bihar,Purnia,PM2.5,115,Moderate,PM2.5
+2027-01-01,Uttar Pradesh,Raebareli,PM10 CO,94,Satisfactory,PM10
+2027-01-01,Chhattisgarh,Raipur,PM10,119,Moderate,PM10
+2027-01-01,Odisha,Rairangpur,PM2.5,150,Moderate,PM2.5
+2027-01-01,Andhra Pradesh,Rajamahendravaram,PM2.5,190,Moderate,PM2.5
+2027-01-01,Bihar,Rajgir,PM2.5,127,Moderate,PM2.5
+2027-01-01,Gujarat,Rajkot,PM2.5,96,Satisfactory,PM2.5
+2027-01-01,Rajasthan,Rajsamand,PM2.5,99,Satisfactory,PM2.5
+2027-01-01,Karnataka,Ramanagara,PM10,69,Satisfactory,PM10
+2027-01-01,,Ramgarh,PM10,107,Moderate,PM10
+2027-01-01,Madhya Pradesh,Ratlam,PM2.5,79,Satisfactory,PM2.5
+2027-01-01,Uttarakhand,Rishikesh,PM2.5,137,Moderate,PM2.5
+2027-01-01,Haryana,Rohtak,PM2.5,145,Moderate,PM2.5
+2027-01-01,Odisha,Rourkela,PM2.5 PM10,103,Moderate,PM2.5
+2027-01-01,Punjab,Rupnagar,PM10,55,Satisfactory,PM10
+2027-01-01,Madhya Pradesh,Sagar,UNKNOWN,78,Satisfactory,UNKNOWN
+2027-01-01,Bihar,Saharsa,PM10,127,Moderate,PM10
+2027-01-01,Bihar,Samastipur,PM10,76,Satisfactory,PM10
+2027-01-01,Maharashtra,Sangli,PM10,49,Good,PM10
+2027-01-01,Bihar,Sasaram,PM10,37,Good,PM10
+2027-01-01,Maharashtra,Satara,PM10,109,Moderate,PM10
+2027-01-01,Madhya Pradesh,Satna,PM10,71,Satisfactory,PM10
+2027-01-01,Rajasthan,Sawai Madhopur,PM10,172,Moderate,PM10
+2027-01-01,,Shamli,PM2.5,225,Poor,PM2.5
+2027-01-01,,Sheohar,PM2.5,213,Poor,PM2.5
+2027-01-01,Karnataka,Shivamogga,PM10,59,Satisfactory,PM10
+2027-01-01,Rajasthan,Sikar,PM2.5,270,Poor,PM2.5
+2027-01-01,Assam,Silchar,PM10,69,Satisfactory,PM10
+2027-01-01,West Bengal,Siliguri,PM2.5,121,Moderate,PM2.5
+2027-01-01,Madhya Pradesh,Singrauli,PM10,138,Moderate,PM10
+2027-01-01,Rajasthan,Sirohi,PM10,128,Moderate,PM10
+2027-01-01,Haryana,Sirsa,PM2.5,271,Poor,PM2.5
+2027-01-01,,Sitamarhi,PM10,124,Moderate,PM10
+2027-01-01,Assam,Sivasagar,PM10,60,Satisfactory,PM10
+2027-01-01,Bihar,Siwan,PM2.5,72,Satisfactory,PM2.5
+2027-01-01,Maharashtra,Solapur,PM10,70,Satisfactory,PM10
+2027-01-01,Haryana,Sonipat,PM2.5,83,Satisfactory,PM2.5
+2027-01-01,Rajasthan,Sri Ganganagar,PM10,245,Poor,PM10
+2027-01-01,,Srikakulam,PM2.5,206,Poor,PM2.5
+2027-01-01,Jammu and Kashmir,Srinagar,PM10,73,Satisfactory,PM10
+2027-01-01,,Supaul,PM2.5,258,Poor,PM2.5
+2027-01-01,Gujarat,Surat,PM2.5,128,Moderate,PM2.5
+2027-01-01,Odisha,Talcher,PM2.5,245,Poor,PM2.5
+2027-01-01,Maharashtra,Thane,PM10,124,Moderate,PM10
+2027-01-01,Kerala,Thiruvananthapuram,PM10,40,Good,PM10
+2027-01-01,Tamil Nadu,Thoothukudi,PM10,40,Good,PM10
+2027-01-01,Kerala,Thrissur,PM10,65,Satisfactory,PM10
+2027-01-01,Andhra Pradesh,Tirumala,PM2.5,101,Moderate,PM2.5
+2027-01-01,Andhra Pradesh,Tirupati,PM2.5,56,Satisfactory,PM2.5
+2027-01-01,Karnataka,Tumakuru,PM10,65,Satisfactory,PM10
+2027-01-01,Chhattisgarh,Tumidih,PM2.5,124,Moderate,PM2.5
+2027-01-01,Rajasthan,Udaipur,PM2.5,205,Poor,PM2.5
+2027-01-01,Karnataka,Udupi,CO,81,Satisfactory,CO
+2027-01-01,Madhya Pradesh,Ujjain,O3,97,Satisfactory,O3
+2027-01-01,Maharashtra,Ulhasnagar,PM10,122,Moderate,PM10
+2027-01-01,Gujarat,Vadodara,CO,99,Satisfactory,CO
+2027-01-01,Gujarat,Vapi,PM10,87,Satisfactory,PM10
+2027-01-01,Uttar Pradesh,Varanasi,PM10,110,Moderate,PM10
+2027-01-01,,Vasai-Virar,PM10 CO,135,Moderate,PM10
+2027-01-01,Gujarat,Vatva,PM2.5,97,Satisfactory,PM2.5
+2027-01-01,Andhra Pradesh,Vijayawada,PM2.5 PM10,103,Moderate,PM2.5
+2027-01-01,Andhra Pradesh,Visakhapatnam,PM2.5,272,Poor,PM2.5
+2027-01-01,Uttar Pradesh,Vrindavan,PM10,76,Satisfactory,PM10
+2027-01-01,Karnataka,Yadgir,PM10,69,Satisfactory,PM10
+2027-01-01,Haryana,Yamuna Nagar,PM2.5,133,Moderate,PM2.5

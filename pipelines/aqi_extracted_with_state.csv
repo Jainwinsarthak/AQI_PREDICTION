@@ -1,284 +1,281 @@
 date,state,area,prominent_pollutants,aqi_value,air_quality_status
-2026-12-31,Tripura,Agartala,PM 10,112,Moderate
-2026-12-31,Uttar Pradesh,Agra,PM 10,88,Satisfactory
-2026-12-31,Gujarat,Ahmedabad,PM 10,100,Satisfactory
-2026-12-31,Maharashtra,Ahmednagar,PM 2.5,114,Moderate
-2026-12-31,Mizoram,Aizawl,PM 10,33,Good
-2026-12-31,Rajasthan,Ajmer,PM 10,91,Satisfactory
-2026-12-31,Maharashtra,Akola,PM 10,112,Moderate
-2026-12-31,,Alibaug,PM 2.5,160,Moderate
-2026-12-31,Rajasthan,Alwar,PM 2.5,109,Moderate
-2026-12-31,Andhra Pradesh,Amaravati,PM 10,63,Satisfactory
-2026-12-31,Haryana,Ambala,PM 2.5,124,Moderate
-2026-12-31,Maharashtra,Ambernath,PM 10,148,Moderate
-2026-12-31,Maharashtra,Amravati,PM 10,138,Moderate
-2026-12-31,Punjab,Amritsar,PM 10,87,Satisfactory
-2026-12-31,Andhra Pradesh,Anantapur,PM 2.5,85,Satisfactory
-2026-12-31,Odisha,Angul,O 3,127,Moderate
-2026-12-31,Gujarat,Ankleshwar,PM 2.5,202,Poor
-2026-12-31,,Anpara,PM 2.5,259,Poor
-2026-12-31,Bihar,Araria,PM 2.5,182,Moderate
-2026-12-31,Bihar,Arrah,PM 2.5,114,Moderate
-2026-12-31,West Bengal,Asansol,PM 2.5,123,Moderate
-2026-12-31,Bihar,Aurangabad (Bihar),PM 2.5,101,Moderate
-2026-12-31,Maharashtra,Aurangabad (Maharashtra),PM 2.5,105,Moderate
-2026-12-31,Himachal Pradesh,Baddi,PM 2.5,260,Poor
-2026-12-31,Maharashtra,Badlapur,PM 2.5,199,Moderate
-2026-12-31,Uttar Pradesh,Baghpat,PM 10,113,Moderate
-2026-12-31,Haryana,Bahadurgarh,PM 2.5,213,Poor
-2026-12-31,Odisha,Balasore,PM 2.5,105,Moderate
-2026-12-31,Haryana,Ballabgarh,PM 10,134,Moderate
-2026-12-31,,Banka,PM 10,117,Moderate
-2026-12-31,Rajasthan,Banswara,PM 10,98,Satisfactory
-2026-12-31,Rajasthan,Baran,PM 2.5,151,Moderate
-2026-12-31,,Baraut,PM 2.5,173,Moderate
-2026-12-31,Odisha,Barbil,PM 10,83,Satisfactory
-2026-12-31,Uttar Pradesh,Bareilly,PM 10,79,Satisfactory
-2026-12-31,Odisha,Baripada,PM 2.5,131,Moderate
-2026-12-31,Rajasthan,Barmer,PM 10,86,Satisfactory
-2026-12-31,West Bengal,Barrackpore,PM 2.5,164,Moderate
-2026-12-31,Maharashtra,Beed,PM 10,78,Satisfactory
-2026-12-31,Bihar,Begusarai,PM 10,81,Satisfactory
-2026-12-31,Maharashtra,Belapur,PM 10,104,Moderate
-2026-12-31,Karnataka,Bengaluru,"CO, O , PM 3 10",67,Satisfactory
-2026-12-31,Bihar,Bettiah,PM 10,92,Satisfactory
-2026-12-31,Bihar,Bhagalpur,PM 2.5,97,Satisfactory
-2026-12-31,Gujarat,Bhavnagar,PM 2.5,104,Moderate
-2026-12-31,Chhattisgarh,Bhilai,PM 10,71,Satisfactory
-2026-12-31,Rajasthan,Bhilwara,PM 2.5,152,Moderate
-2026-12-31,Rajasthan,Bhiwadi,PM 2.5,151,Moderate
-2026-12-31,Maharashtra,Bhiwandi,PM 2.5,94,Satisfactory
-2026-12-31,Haryana,Bhiwani,PM 2.5,131,Moderate
-2026-12-31,Madhya Pradesh,Bhopal,PM 2.5,152,Moderate
-2026-12-31,Odisha,Bhubaneswar,"PM , PM 10 2.5",120,Moderate
-2026-12-31,Bihar,Bihar Sharif,PM 2.5,88,Satisfactory
-2026-12-31,Rajasthan,Bikaner,PM 10,240,Poor
-2026-12-31,Chhattisgarh,Bilaspur,PM 2.5,118,Moderate
-2026-12-31,Odisha,Bileipada,PM 10,118,Moderate
-2026-12-31,Maharashtra,Boisar,PM 10,77,Satisfactory
-2026-12-31,Odisha,Brajrajnagar,PM 10,117,Moderate
-2026-12-31,Uttar Pradesh,Bulandshahr,PM 10,137,Moderate
-2026-12-31,Rajasthan,Bundi,PM 10,138,Moderate
-2026-12-31,Bihar,Buxar,PM 2.5,88,Satisfactory
-2026-12-31,Odisha,Byasanagar,O 3,132,Moderate
-2026-12-31,Assam,Byrnihat (Assam),PM 2.5,195,Moderate
-2026-12-31,Meghalaya,Byrnihat (Meghalaya),PM 10,131,Moderate
-2026-12-31,Karnataka,Chamarajanagar,PM 10,46,Good
-2026-12-31,Chandigarh,Chandigarh,"PM , PM 2.5 10",97,Satisfactory
-2026-12-31,Maharashtra,Chandrapur,PM 2.5,298,Poor
-2026-12-31,Haryana,Charkhi Dadri,PM 2.5,178,Moderate
-2026-12-31,Tamil Nadu,Chennai,PM 10,55,Satisfactory
-2026-12-31,Chhattisgarh,Chhal,PM 2.5,107,Moderate
-2026-12-31,Bihar,Chhapra,PM 2.5,67,Satisfactory
-2026-12-31,Karnataka,Chikkaballapur,PM 10,40,Good
-2026-12-31,Andhra Pradesh,Chittoor,PM 2.5,52,Satisfactory
-2026-12-31,Rajasthan,Chittorgarh,PM 2.5,211,Poor
-2026-12-31,Rajasthan,Churu,PM 2.5,167,Moderate
-2026-12-31,Tamil Nadu,Coimbatore,PM 2.5,42,Good
-2026-12-31,Odisha,Cuttack,PM 2.5,83,Satisfactory
-2026-12-31,Madhya Pradesh,Damoh,PM 10,39,Good
-2026-12-31,Bihar,Darbhanga,PM 2.5,67,Satisfactory
-2026-12-31,Rajasthan,Dausa,PM 10,128,Moderate
-2026-12-31,,Deeg,PM 2.5,151,Moderate
-2026-12-31,Uttarakhand,Dehradun,PM 2.5,142,Moderate
-2026-12-31,Delhi,Delhi,PM 2.5,246,Poor
-2026-12-31,Madhya Pradesh,Dewas,PM 10,126,Moderate
-2026-12-31,Haryana,Dharuhera,PM 2.5,147,Moderate
-2026-12-31,Karnataka,Dharwad,PM 10,91,Satisfactory
-2026-12-31,Rajasthan,Dholpur,PM 10,68,Satisfactory
-2026-12-31,Maharashtra,Dhule,PM 2.5,213,Poor
-2026-12-31,Maharashtra,Dombivli,PM 2.5,154,Moderate
-2026-12-31,Rajasthan,Dungarpur,O 3,73,Satisfactory
-2026-12-31,West Bengal,Durgapur,"PM , PM 10 2.5",103,Moderate
-2026-12-31,Kerala,Eloor,PM 2.5,59,Satisfactory
-2026-12-31,Andhra Pradesh,Eluru,PM 10,56,Satisfactory
-2026-12-31,Haryana,Faridabad,"PM , PM 2.5 10",125,Moderate
-2026-12-31,Haryana,Fatehabad,PM 2.5,177,Moderate
-2026-12-31,Uttar Pradesh,Firozabad,PM 2.5,111,Moderate
-2026-12-31,,Gajraula,PM 2.5,165,Moderate
-2026-12-31,Gujarat,Gandhinagar,PM 10,86,Satisfactory
-2026-12-31,Bihar,Gaya,PM 10,100,Satisfactory
-2026-12-31,Uttar Pradesh,Ghaziabad,PM 2.5,145,Moderate
-2026-12-31,,Gopalganj,PM 2.5,91,Satisfactory
-2026-12-31,Uttar Pradesh,Gorakhpur,PM 10,107,Moderate
-2026-12-31,Uttar Pradesh,Greater Noida,PM 2.5,130,Moderate
-2026-12-31,Tamil Nadu,Gummidipoondi,PM 2.5,101,Moderate
-2026-12-31,Andhra Pradesh,Guntur,PM 10,74,Satisfactory
-2026-12-31,Haryana,Gurugram,PM 2.5,195,Moderate
-2026-12-31,Assam,Guwahati,"PM , PM 2.5 10",116,Moderate
-2026-12-31,Madhya Pradesh,Gwalior,"PM , CO 10",111,Moderate
-2026-12-31,Bihar,Hajipur,PM 2.5,91,Satisfactory
-2026-12-31,West Bengal,Haldia,PM 2.5,272,Poor
-2026-12-31,Rajasthan,Hanumangarh,PM 10,139,Moderate
-2026-12-31,Uttar Pradesh,Hapur,PM 2.5,101,Moderate
-2026-12-31,Karnataka,Haveri,PM 10,53,Satisfactory
-2026-12-31,Maharashtra,Hingoli,O 3,129,Moderate
-2026-12-31,Haryana,Hisar,PM 10,134,Moderate
-2026-12-31,West Bengal,Howrah,PM 2.5,193,Moderate
-2026-12-31,Karnataka,Hubballi,PM 10,68,Satisfactory
-2026-12-31,Telangana,Hyderabad,PM 10,64,Satisfactory
-2026-12-31,Madhya Pradesh,Indore,PM 10,83,Satisfactory
-2026-12-31,Madhya Pradesh,Jabalpur,"PM , PM 2.5 10",118,Moderate
-2026-12-31,Rajasthan,Jaipur,"PM , PM 2.5 10",129,Moderate
-2026-12-31,Punjab,Jalandhar,PM 2.5,142,Moderate
-2026-12-31,Maharashtra,Jalgaon,PM 2.5,103,Moderate
-2026-12-31,Rajasthan,Jalore,PM 10,115,Moderate
-2026-12-31,,Jamui,PM 2.5,164,Moderate
-2026-12-31,,Jehanabad,PM 10,72,Satisfactory
-2026-12-31,Rajasthan,Jhalawar,PM 10,145,Moderate
-2026-12-31,Uttar Pradesh,Jhansi,PM 10,63,Satisfactory
-2026-12-31,Rajasthan,Jhunjhunu,PM 10,137,Moderate
-2026-12-31,Haryana,Jind,PM 2.5,95,Satisfactory
-2026-12-31,Rajasthan,Jodhpur,PM 10,110,Moderate
-2026-12-31,Jharkhand,Jorapokhar,PM 10,117,Moderate
-2026-12-31,Haryana,Kaithal,PM 10,104,Moderate
-2026-12-31,,Kakinada,CO,47,Good
-2026-12-31,Karnataka,Kalaburagi,PM 10,29,Good
-2026-12-31,Maharashtra,Kalyan,"PM , PM 2.5 10",128,Moderate
-2026-12-31,Kerala,Kannur,PM 10,67,Satisfactory
-2026-12-31,Uttar Pradesh,Kanpur,"PM , PM 2.5 10",95,Satisfactory
-2026-12-31,Rajasthan,Karauli,PM 10,136,Moderate
-2026-12-31,Haryana,Karnal,PM 10,102,Moderate
-2026-12-31,Karnataka,Karwar,PM 10,51,Satisfactory
-2026-12-31,Uttarakhand,Kashipur,PM 2.5,177,Moderate
-2026-12-31,Bihar,Katihar,PM 10,113,Moderate
-2026-12-31,Madhya Pradesh,Katni,PM 10,105,Moderate
-2026-12-31,Odisha,Keonjhar,PM 10,121,Moderate
-2026-12-31,Rajasthan,Khairthal,PM 10,80,Satisfactory
-2026-12-31,Punjab,Khanna,PM 2.5,206,Poor
-2026-12-31,Uttar Pradesh,Khora,PM 2.5,120,Moderate
-2026-12-31,Uttar Pradesh,Khurja,PM 2.5,114,Moderate
-2026-12-31,Bihar,Kishanganj,PM 2.5,93,Satisfactory
-2026-12-31,,Kiul,PM 10,110,Moderate
-2026-12-31,Nagaland,Kohima,SO2,71,Satisfactory
-2026-12-31,Maharashtra,Kolhapur,PM 10,64,Satisfactory
-2026-12-31,West Bengal,Kolkata,PM 2.5,161,Moderate
-2026-12-31,Chhattisgarh,Korba,PM 2.5,95,Satisfactory
-2026-12-31,Rajasthan,Kota,"PM , PM 2.5 10",158,Moderate
-2026-12-31,,Kotputli,PM 10,99,Satisfactory
-2026-12-31,Chhattisgarh,Kunjemura,PM 10,103,Moderate
-2026-12-31,,Kurnool,PM 2.5,68,Satisfactory
-2026-12-31,Haryana,Kurukshetra,PM 2.5,132,Moderate
-2026-12-31,Maharashtra,Latur,PM 2.5,77,Satisfactory
-2026-12-31,Uttar Pradesh,Lucknow,"PM , PM 10 2.5",92,Satisfactory
-2026-12-31,Punjab,Ludhiana,PM 2.5,170,Moderate
-2026-12-31,Andhra Pradesh,Machilipatnam,PM 10,89,Satisfactory
-2026-12-31,,Madhubani,PM 10,124,Moderate
-2026-12-31,Karnataka,Madikeri,PM 2.5,23,Good
-2026-12-31,Maharashtra,Mahad,PM 10,95,Satisfactory
-2026-12-31,Madhya Pradesh,Maihar,PM 10,58,Satisfactory
-2026-12-31,Maharashtra,Malegaon,PM 2.5,174,Moderate
-2026-12-31,Madhya Pradesh,Mandideep,PM 2.5,157,Moderate
-2026-12-31,Punjab,Mandi Gobindgarh,PM 10,97,Satisfactory
-2026-12-31,Haryana,Mandikhera,CO,89,Satisfactory
-2026-12-31,Haryana,Manesar,PM 10,84,Satisfactory
-2026-12-31,Bihar,Manguraha,PM 10,59,Satisfactory
-2026-12-31,Uttar Pradesh,Mathura,PM 10,91,Satisfactory
-2026-12-31,Uttar Pradesh,Meerut,PM 2.5,113,Moderate
-2026-12-31,Gujarat,Mehsana,PM 10,78,Satisfactory
-2026-12-31,Chhattisgarh,Milupara,PM 2.5,98,Satisfactory
-2026-12-31,Maharashtra,Mira-Bhayandar,"PM , PM 2.5 10",143,Moderate
-2026-12-31,Uttar Pradesh,Modinagar,PM 10,127,Moderate
-2026-12-31,Uttar Pradesh,Moradabad,"PM , PM 2.5 10",86,Satisfactory
-2026-12-31,Bihar,Motihari,PM 2.5,107,Moderate
-2026-12-31,Maharashtra,Mumbai,PM 2.5,163,Moderate
-2026-12-31,Bihar,Munger,PM 10,69,Satisfactory
-2026-12-31,Uttar Pradesh,Muzaffarnagar,PM 2.5,164,Moderate
-2026-12-31,Bihar,Muzaffarpur,PM 2.5,104,Moderate
-2026-12-31,Karnataka,Mysuru,O 3,150,Moderate
-2026-12-31,Assam,Nagaon,PM 2.5,79,Satisfactory
-2026-12-31,Rajasthan,Nagaur,PM 2.5,183,Moderate
-2026-12-31,Maharashtra,Nagpur,PM 2.5,251,Poor
-2026-12-31,Assam,Nalbari,PM 2.5,68,Satisfactory
-2026-12-31,Maharashtra,Nanded,PM 10,77,Satisfactory
-2026-12-31,Gujarat,Nandesari,PM 10,68,Satisfactory
-2026-12-31,Haryana,Narnaul,PM 10,118,Moderate
-2026-12-31,Maharashtra,Nashik,"PM , PM 10 2.5",112,Moderate
-2026-12-31,Maharashtra,Navi Mumbai,"PM , PM 10 2.5",134,Moderate
-2026-12-31,Odisha,Nayagarh,PM 10,109,Moderate
-2026-12-31,,Neemrana,PM 10,88,Satisfactory
-2026-12-31,Andhra Pradesh,Nellore,PM 2.5,60,Satisfactory
-2026-12-31,Uttar Pradesh,Noida,PM 2.5,130,Moderate
-2026-12-31,,Ongole,PM 10,70,Satisfactory
-2026-12-31,Rajasthan,Pali,PM 2.5,126,Moderate
-2026-12-31,Haryana,Palwal,PM 10,64,Satisfactory
-2026-12-31,Jammu and Kashmir,Pampore,PM 10,51,Satisfactory
-2026-12-31,Haryana,Panchgaon,PM 2.5,145,Moderate
-2026-12-31,Haryana,Panchkula,PM 2.5,173,Moderate
-2026-12-31,Haryana,Panipat,PM 2.5,125,Moderate
-2026-12-31,,Paradeep,PM 2.5,328,Very Poor
-2026-12-31,Maharashtra,Parbhani,PM 10,111,Moderate
-2026-12-31,Punjab,Patiala,PM 10,96,Satisfactory
-2026-12-31,Bihar,Patna,"PM , CO, PM 2.5 10",104,Moderate
-2026-12-31,Tamil Nadu,Perundurai,CO,28,Good
-2026-12-31,Maharashtra,Pimpri-Chinchwad,PM 2.5,173,Moderate
-2026-12-31,Madhya Pradesh,Pithampur,PM 2.5,149,Moderate
-2026-12-31,Rajasthan,Pratapgarh,PM 10,86,Satisfactory
-2026-12-31,Uttar Pradesh,Prayagraj,"SO2, PM 10",91,Satisfactory
-2026-12-31,Puducherry,Puducherry,CO,29,Good
-2026-12-31,Maharashtra,Pune,"PM , PM 2.5 10",149,Moderate
-2026-12-31,Uttar Pradesh,Raebareli,"CO, O 3",92,Satisfactory
-2026-12-31,Chhattisgarh,Raipur,"PM , PM 10 2.5",114,Moderate
-2026-12-31,Odisha,Rairangpur,PM 2.5,138,Moderate
-2026-12-31,Andhra Pradesh,Rajamahendravaram,CO,60,Satisfactory
-2026-12-31,Bihar,Rajgir,PM 2.5,109,Moderate
-2026-12-31,Gujarat,Rajkot,NO2,175,Moderate
-2026-12-31,Rajasthan,Rajsamand,O 3,96,Satisfactory
-2026-12-31,Karnataka,Ramanagara,CO,37,Good
-2026-12-31,,Ramgarh,PM 10,101,Moderate
-2026-12-31,Madhya Pradesh,Ratlam,PM 2.5,85,Satisfactory
-2026-12-31,Uttarakhand,Rishikesh,PM 2.5,110,Moderate
-2026-12-31,Haryana,Rohtak,PM 2.5,132,Moderate
-2026-12-31,Odisha,Rourkela,"PM , PM 2.5 10",106,Moderate
-2026-12-31,Punjab,Rupnagar,CO,44,Good
-2026-12-31,Madhya Pradesh,Sagar,PM 2.5,148,Moderate
-2026-12-31,Bihar,Saharsa,PM 10,90,Satisfactory
-2026-12-31,Bihar,Samastipur,PM 2.5,55,Satisfactory
-2026-12-31,Maharashtra,Sangli,PM 10,53,Satisfactory
-2026-12-31,Bihar,Sasaram,PM 10,50,Good
-2026-12-31,Madhya Pradesh,Satna,PM 10,70,Satisfactory
-2026-12-31,Rajasthan,Sawai Madhopur,PM 10,136,Moderate
-2026-12-31,,Shamli,PM 2.5,70,Satisfactory
-2026-12-31,,Sheohar,PM 2.5,103,Moderate
-2026-12-31,Karnataka,Shivamogga,PM 10,65,Satisfactory
-2026-12-31,Rajasthan,Sikar,PM 10,149,Moderate
-2026-12-31,Assam,Silchar,PM 10,67,Satisfactory
-2026-12-31,West Bengal,Siliguri,PM 2.5,166,Moderate
-2026-12-31,Madhya Pradesh,Singrauli,PM 10,122,Moderate
-2026-12-31,Rajasthan,Sirohi,PM 10,106,Moderate
-2026-12-31,Haryana,Sirsa,PM 2.5,195,Moderate
-2026-12-31,,Sitamarhi,PM 10,90,Satisfactory
-2026-12-31,Assam,Sivasagar,PM 10,68,Satisfactory
-2026-12-31,Bihar,Siwan,CO,65,Satisfactory
-2026-12-31,Maharashtra,Solapur,"CO, PM 10",71,Satisfactory
-2026-12-31,Haryana,Sonipat,PM 2.5,75,Satisfactory
-2026-12-31,Rajasthan,Sri Ganganagar,PM 10,209,Poor
-2026-12-31,,Srikakulam,PM 2.5,103,Moderate
-2026-12-31,Jammu and Kashmir,Srinagar,PM 10,43,Good
-2026-12-31,Odisha,Suakati,PM 10,124,Moderate
-2026-12-31,,Supaul,PM 2.5,147,Moderate
-2026-12-31,Gujarat,Surat,PM 10,114,Moderate
-2026-12-31,Odisha,Talcher,PM 2.5,264,Poor
-2026-12-31,Odisha,Tensa,PM 10,101,Moderate
-2026-12-31,Maharashtra,Thane,"PM , PM 10 2.5",154,Moderate
-2026-12-31,Kerala,Thiruvananthapuram,PM 10,56,Satisfactory
-2026-12-31,Tamil Nadu,Thoothukudi,O 3,30,Good
-2026-12-31,Andhra Pradesh,Tirumala,NO2,61,Satisfactory
-2026-12-31,Andhra Pradesh,Tirupati,PM 10,56,Satisfactory
-2026-12-31,Rajasthan,Tonk,PM 10,170,Moderate
-2026-12-31,Karnataka,Tumakuru,PM 10,61,Satisfactory
-2026-12-31,Chhattisgarh,Tumidih,PM 2.5,189,Moderate
-2026-12-31,Rajasthan,Udaipur,PM 10,111,Moderate
-2026-12-31,Karnataka,Udupi,CO,82,Satisfactory
-2026-12-31,Madhya Pradesh,Ujjain,PM 2.5,88,Satisfactory
-2026-12-31,Maharashtra,Ulhasnagar,"PM , PM 2.5 10",169,Moderate
-2026-12-31,Gujarat,Vadodara,PM 2.5,122,Moderate
-2026-12-31,Gujarat,Vapi,PM 10,93,Satisfactory
-2026-12-31,Uttar Pradesh,Varanasi,PM 10,91,Satisfactory
-2026-12-31,,Vasai-Virar,"PM , CO 10",118,Moderate
-2026-12-31,Gujarat,Vatva,PM 10,89,Satisfactory
-2026-12-31,Andhra Pradesh,Vijayawada,PM 10,72,Satisfactory
-2026-12-31,Andhra Pradesh,Visakhapatnam,"SO2, CO, PM 10",95,Satisfactory
-2026-12-31,Uttar Pradesh,Vrindavan,PM 10,63,Satisfactory
-2026-12-31,Karnataka,Yadgir,PM 10,61,Satisfactory
-2026-12-31,Haryana,Yamuna Nagar,PM 10,103,Moderate
+2027-01-01,Tripura,Agartala,PM 10,129,Moderate
+2027-01-01,Uttar Pradesh,Agra,"PM , PM 10 2.5",110,Moderate
+2027-01-01,Gujarat,Ahmedabad,"PM , PM 10 2.5",107,Moderate
+2027-01-01,Maharashtra,Ahmednagar,PM 2.5,125,Moderate
+2027-01-01,Mizoram,Aizawl,PM 10,77,Satisfactory
+2027-01-01,Rajasthan,Ajmer,PM 10,106,Moderate
+2027-01-01,Maharashtra,Akola,PM 10,124,Moderate
+2027-01-01,,Alibaug,PM 2.5,132,Moderate
+2027-01-01,Rajasthan,Alwar,PM 2.5,148,Moderate
+2027-01-01,Andhra Pradesh,Amaravati,PM 10,128,Moderate
+2027-01-01,Haryana,Ambala,PM 2.5,253,Poor
+2027-01-01,Maharashtra,Ambernath,PM 10,141,Moderate
+2027-01-01,Maharashtra,Amravati,PM 10,141,Moderate
+2027-01-01,Punjab,Amritsar,PM 10,89,Satisfactory
+2027-01-01,Andhra Pradesh,Anantapur,PM 10,80,Satisfactory
+2027-01-01,Odisha,Angul,PM 2.5,172,Moderate
+2027-01-01,Gujarat,Ankleshwar,PM 2.5,221,Poor
+2027-01-01,,Anpara,PM 2.5,145,Moderate
+2027-01-01,Bihar,Araria,PM 2.5,297,Poor
+2027-01-01,Bihar,Arrah,PM 2.5,111,Moderate
+2027-01-01,West Bengal,Asansol,PM 2.5,142,Moderate
+2027-01-01,Bihar,Aurangabad (Bihar),PM 2.5,58,Satisfactory
+2027-01-01,Maharashtra,Aurangabad (Maharashtra),"PM , O 2.5 3",121,Moderate
+2027-01-01,Himachal Pradesh,Baddi,PM 2.5,297,Poor
+2027-01-01,Maharashtra,Badlapur,PM 2.5,165,Moderate
+2027-01-01,Uttar Pradesh,Baghpat,PM 10,126,Moderate
+2027-01-01,Haryana,Bahadurgarh,PM 2.5,276,Poor
+2027-01-01,Odisha,Balasore,PM 2.5,124,Moderate
+2027-01-01,Haryana,Ballabgarh,PM 2.5,235,Poor
+2027-01-01,,Banka,PM 10,129,Moderate
+2027-01-01,Rajasthan,Banswara,O 3,102,Moderate
+2027-01-01,Rajasthan,Baran,PM 2.5,129,Moderate
+2027-01-01,,Baraut,PM 2.5,231,Poor
+2027-01-01,Odisha,Barbil,PM 10,96,Satisfactory
+2027-01-01,Uttar Pradesh,Bareilly,PM 10,95,Satisfactory
+2027-01-01,Odisha,Baripada,PM 2.5,168,Moderate
+2027-01-01,Rajasthan,Barmer,O 3,101,Moderate
+2027-01-01,West Bengal,Barrackpore,PM 2.5,119,Moderate
+2027-01-01,Punjab,Bathinda,PM 2.5,100,Satisfactory
+2027-01-01,Maharashtra,Beed,PM 10,89,Satisfactory
+2027-01-01,Bihar,Begusarai,PM 2.5,160,Moderate
+2027-01-01,Maharashtra,Belapur,PM 10,79,Satisfactory
+2027-01-01,Karnataka,Bengaluru,"CO, O , PM 3 10",80,Satisfactory
+2027-01-01,Bihar,Bettiah,PM 10,95,Satisfactory
+2027-01-01,Bihar,Bhagalpur,PM 10,113,Moderate
+2027-01-01,Rajasthan,Bharatpur,PM 10,109,Moderate
+2027-01-01,Gujarat,Bhavnagar,PM 2.5,112,Moderate
+2027-01-01,Chhattisgarh,Bhilai,PM 10,79,Satisfactory
+2027-01-01,Rajasthan,Bhilwara,PM 2.5,207,Poor
+2027-01-01,Rajasthan,Bhiwadi,PM 2.5,184,Moderate
+2027-01-01,Maharashtra,Bhiwandi,PM 2.5,130,Moderate
+2027-01-01,Haryana,Bhiwani,PM 2.5,127,Moderate
+2027-01-01,Madhya Pradesh,Bhopal,PM 10,97,Satisfactory
+2027-01-01,Odisha,Bhubaneswar,"PM , PM 2.5 10",119,Moderate
+2027-01-01,Bihar,Bihar Sharif,PM 2.5,113,Moderate
+2027-01-01,Rajasthan,Bikaner,PM 10,306,Very Poor
+2027-01-01,Chhattisgarh,Bilaspur,PM 2.5,106,Moderate
+2027-01-01,Odisha,Bileipada,PM 2.5,303,Very Poor
+2027-01-01,Odisha,Brajrajnagar,PM 10,120,Moderate
+2027-01-01,Uttar Pradesh,Bulandshahr,PM 2.5,166,Moderate
+2027-01-01,Rajasthan,Bundi,PM 10,131,Moderate
+2027-01-01,Bihar,Buxar,SO2,31,Good
+2027-01-01,Odisha,Byasanagar,PM 2.5,61,Satisfactory
+2027-01-01,Assam,Byrnihat (Assam),PM 2.5,214,Poor
+2027-01-01,Meghalaya,Byrnihat (Meghalaya),PM 10,168,Moderate
+2027-01-01,Karnataka,Chamarajanagar,PM 10,46,Good
+2027-01-01,Chandigarh,Chandigarh,PM 2.5,154,Moderate
+2027-01-01,Maharashtra,Chandrapur,PM 2.5,256,Poor
+2027-01-01,Haryana,Charkhi Dadri,PM 2.5,163,Moderate
+2027-01-01,Tamil Nadu,Chennai,"PM , PM 2.5 10",117,Moderate
+2027-01-01,Chhattisgarh,Chhal,PM 2.5,89,Satisfactory
+2027-01-01,Bihar,Chhapra,PM 2.5,93,Satisfactory
+2027-01-01,Karnataka,Chikkamagaluru,PM 10,44,Good
+2027-01-01,Andhra Pradesh,Chittoor,PM 2.5,60,Satisfactory
+2027-01-01,Rajasthan,Chittorgarh,PM 2.5,228,Poor
+2027-01-01,Rajasthan,Churu,PM 2.5,253,Poor
+2027-01-01,Odisha,Cuttack,NO2,104,Moderate
+2027-01-01,Madhya Pradesh,Damoh,PM 10,32,Good
+2027-01-01,Rajasthan,Dausa,PM 10,158,Moderate
+2027-01-01,,Deeg,PM 2.5,211,Poor
+2027-01-01,Uttarakhand,Dehradun,PM 2.5,186,Moderate
+2027-01-01,Delhi,Delhi,PM 2.5,283,Poor
+2027-01-01,Madhya Pradesh,Dewas,PM 10,92,Satisfactory
+2027-01-01,Haryana,Dharuhera,PM 2.5,169,Moderate
+2027-01-01,Karnataka,Dharwad,PM 10,89,Satisfactory
+2027-01-01,Rajasthan,Dholpur,PM 2.5,90,Satisfactory
+2027-01-01,Maharashtra,Dhule,PM 2.5,202,Poor
+2027-01-01,Maharashtra,Dombivli,PM 2.5,148,Moderate
+2027-01-01,Rajasthan,Dungarpur,O 3,82,Satisfactory
+2027-01-01,West Bengal,Durgapur,PM 2.5,123,Moderate
+2027-01-01,Kerala,Eloor,PM 2.5,59,Satisfactory
+2027-01-01,Andhra Pradesh,Eluru,PM 10,87,Satisfactory
+2027-01-01,Haryana,Faridabad,PM 2.5,168,Moderate
+2027-01-01,Haryana,Fatehabad,PM 2.5,168,Moderate
+2027-01-01,Uttar Pradesh,Firozabad,"PM , PM 2.5 10",108,Moderate
+2027-01-01,,Gajraula,PM 2.5,196,Moderate
+2027-01-01,Gujarat,Gandhinagar,PM 10,106,Moderate
+2027-01-01,Bihar,Gaya,PM 10,92,Satisfactory
+2027-01-01,Uttar Pradesh,Ghaziabad,PM 2.5,189,Moderate
+2027-01-01,,Gopalganj,PM 2.5,189,Moderate
+2027-01-01,Uttar Pradesh,Gorakhpur,PM 2.5,114,Moderate
+2027-01-01,Uttar Pradesh,Greater Noida,PM 2.5,173,Moderate
+2027-01-01,Tamil Nadu,Gummidipoondi,PM 2.5,215,Poor
+2027-01-01,Andhra Pradesh,Guntur,PM 10,91,Satisfactory
+2027-01-01,Haryana,Gurugram,PM 2.5,206,Poor
+2027-01-01,Assam,Guwahati,"PM , PM 2.5 10",147,Moderate
+2027-01-01,Madhya Pradesh,Gwalior,"PM , PM 2.5 10",147,Moderate
+2027-01-01,Bihar,Hajipur,PM 2.5,157,Moderate
+2027-01-01,West Bengal,Haldia,PM 2.5,212,Poor
+2027-01-01,Rajasthan,Hanumangarh,PM 10,206,Poor
+2027-01-01,Uttar Pradesh,Hapur,PM 2.5,139,Moderate
+2027-01-01,Maharashtra,Hingoli,O 3,116,Moderate
+2027-01-01,Haryana,Hisar,PM 10,157,Moderate
+2027-01-01,West Bengal,Howrah,PM 2.5,155,Moderate
+2027-01-01,Karnataka,Hubballi,PM 10,67,Satisfactory
+2027-01-01,Telangana,Hyderabad,PM 10,63,Satisfactory
+2027-01-01,Madhya Pradesh,Indore,PM 10,68,Satisfactory
+2027-01-01,Madhya Pradesh,Jabalpur,"PM , PM , O 2.5 10 3",85,Satisfactory
+2027-01-01,Rajasthan,Jaipur,PM 2.5,181,Moderate
+2027-01-01,Rajasthan,Jaisalmer,PM 10,106,Moderate
+2027-01-01,Punjab,Jalandhar,PM 2.5,121,Moderate
+2027-01-01,Maharashtra,Jalna,PM 2.5,130,Moderate
+2027-01-01,Rajasthan,Jalore,PM 10,136,Moderate
+2027-01-01,,Jamui,PM 2.5,173,Moderate
+2027-01-01,,Jehanabad,PM 10,85,Satisfactory
+2027-01-01,Rajasthan,Jhalawar,PM 10,130,Moderate
+2027-01-01,Uttar Pradesh,Jhansi,PM 10,76,Satisfactory
+2027-01-01,Rajasthan,Jhunjhunu,PM 2.5,176,Moderate
+2027-01-01,Haryana,Jind,PM 10,91,Satisfactory
+2027-01-01,Rajasthan,Jodhpur,"PM , O 10 3",118,Moderate
+2027-01-01,Jharkhand,Jorapokhar,PM 10,114,Moderate
+2027-01-01,Andhra Pradesh,Kadapa,CO,63,Satisfactory
+2027-01-01,Haryana,Kaithal,PM 10,121,Moderate
+2027-01-01,,Kakinada,CO,74,Satisfactory
+2027-01-01,Karnataka,Kalaburagi,PM 10,36,Good
+2027-01-01,Maharashtra,Kalyan,PM 10,88,Satisfactory
+2027-01-01,Kerala,Kannur,PM 10,67,Satisfactory
+2027-01-01,Uttar Pradesh,Kanpur,"PM , PM 2.5 10",125,Moderate
+2027-01-01,Rajasthan,Karauli,PM 2.5,181,Moderate
+2027-01-01,Haryana,Karnal,PM 10,110,Moderate
+2027-01-01,Karnataka,Karwar,PM 10,44,Good
+2027-01-01,Uttarakhand,Kashipur,PM 2.5,73,Satisfactory
+2027-01-01,Bihar,Katihar,PM 10,116,Moderate
+2027-01-01,Madhya Pradesh,Katni,PM 2.5,78,Satisfactory
+2027-01-01,Odisha,Keonjhar,PM 10,130,Moderate
+2027-01-01,Rajasthan,Khairthal,PM 2.5,147,Moderate
+2027-01-01,Punjab,Khanna,PM 2.5,188,Moderate
+2027-01-01,Uttar Pradesh,Khora,PM 2.5,184,Moderate
+2027-01-01,Uttar Pradesh,Khurja,PM 2.5,153,Moderate
+2027-01-01,Bihar,Kishanganj,PM 2.5,150,Moderate
+2027-01-01,,Kiul,PM 10,125,Moderate
+2027-01-01,Nagaland,Kohima,SO2,69,Satisfactory
+2027-01-01,Maharashtra,Kolhapur,PM 10,83,Satisfactory
+2027-01-01,West Bengal,Kolkata,PM 2.5,124,Moderate
+2027-01-01,Karnataka,Koppal,PM 10,115,Moderate
+2027-01-01,Chhattisgarh,Korba,PM 10,39,Good
+2027-01-01,Rajasthan,Kota,"PM , PM 2.5 10",199,Moderate
+2027-01-01,,Kotputli,PM 10,91,Satisfactory
+2027-01-01,Chhattisgarh,Kunjemura,PM 10,90,Satisfactory
+2027-01-01,,Kurnool,PM 2.5,76,Satisfactory
+2027-01-01,Haryana,Kurukshetra,PM 2.5,158,Moderate
+2027-01-01,Maharashtra,Latur,PM 10,80,Satisfactory
+2027-01-01,Uttar Pradesh,Lucknow,"PM , PM 10 2.5",139,Moderate
+2027-01-01,Punjab,Ludhiana,PM 2.5,126,Moderate
+2027-01-01,Andhra Pradesh,Machilipatnam,PM 10,84,Satisfactory
+2027-01-01,,Madhubani,PM 10,149,Moderate
+2027-01-01,Karnataka,Madikeri,PM 2.5,28,Good
+2027-01-01,Maharashtra,Mahad,PM 10,76,Satisfactory
+2027-01-01,Madhya Pradesh,Maihar,PM 10,57,Satisfactory
+2027-01-01,Maharashtra,Malegaon,PM 10,131,Moderate
+2027-01-01,Madhya Pradesh,Mandideep,PM 10,115,Moderate
+2027-01-01,Punjab,Mandi Gobindgarh,PM 10,107,Moderate
+2027-01-01,Haryana,Mandikhera,CO,90,Satisfactory
+2027-01-01,Haryana,Manesar,PM 2.5,105,Moderate
+2027-01-01,Uttar Pradesh,Mathura,PM 2.5,126,Moderate
+2027-01-01,Uttar Pradesh,Meerut,PM 2.5,139,Moderate
+2027-01-01,Gujarat,Mehsana,PM 10,86,Satisfactory
+2027-01-01,Maharashtra,Mira-Bhayandar,"PM , PM 2.5 10",147,Moderate
+2027-01-01,Uttar Pradesh,Modinagar,PM 10,147,Moderate
+2027-01-01,Uttar Pradesh,Moradabad,"PM , PM 2.5 10",102,Moderate
+2027-01-01,Maharashtra,Mumbai,PM 2.5,146,Moderate
+2027-01-01,Bihar,Munger,PM 10,76,Satisfactory
+2027-01-01,Uttar Pradesh,Muzaffarnagar,PM 2.5,192,Moderate
+2027-01-01,Bihar,Muzaffarpur,PM 2.5,131,Moderate
+2027-01-01,Karnataka,Mysuru,O 3,213,Poor
+2027-01-01,Assam,Nagaon,PM 2.5,74,Satisfactory
+2027-01-01,Rajasthan,Nagaur,PM 10,174,Moderate
+2027-01-01,Maharashtra,Nagpur,PM 2.5,236,Poor
+2027-01-01,Arunachal Pradesh,Naharlagun,CO,19,Good
+2027-01-01,Assam,Nalbari,PM 2.5,38,Good
+2027-01-01,Maharashtra,Nanded,PM 10,79,Satisfactory
+2027-01-01,Haryana,Narnaul,PM 10,157,Moderate
+2027-01-01,Maharashtra,Nashik,"PM , PM 10 2.5",107,Moderate
+2027-01-01,Maharashtra,Navi Mumbai,"PM , PM 10 2.5",110,Moderate
+2027-01-01,Odisha,Nayagarh,PM 2.5,111,Moderate
+2027-01-01,,Neemrana,PM 10,95,Satisfactory
+2027-01-01,Andhra Pradesh,Nellore,PM 10,55,Satisfactory
+2027-01-01,Uttar Pradesh,Noida,PM 2.5,174,Moderate
+2027-01-01,,Ongole,PM 2.5,114,Moderate
+2027-01-01,Rajasthan,Pali,PM 2.5,72,Satisfactory
+2027-01-01,Haryana,Palwal,PM 10,63,Satisfactory
+2027-01-01,Haryana,Panchgaon,PM 2.5,149,Moderate
+2027-01-01,Haryana,Panchkula,PM 2.5,260,Poor
+2027-01-01,Haryana,Panipat,PM 2.5,90,Satisfactory
+2027-01-01,,Paradeep,PM 2.5,285,Poor
+2027-01-01,Maharashtra,Parbhani,PM 10,111,Moderate
+2027-01-01,Punjab,Patiala,PM 10,106,Moderate
+2027-01-01,Bihar,Patna,"PM , PM 2.5 10",126,Moderate
+2027-01-01,Tamil Nadu,Perundurai,PM 10,56,Satisfactory
+2027-01-01,Maharashtra,Pimpri-Chinchwad,"PM , PM 2.5 10",151,Moderate
+2027-01-01,Madhya Pradesh,Pithampur,PM 10,109,Moderate
+2027-01-01,Rajasthan,Pratapgarh,O 3,85,Satisfactory
+2027-01-01,Uttar Pradesh,Prayagraj,PM 10,82,Satisfactory
+2027-01-01,Puducherry,Puducherry,PM 2.5,97,Satisfactory
+2027-01-01,Maharashtra,Pune,"PM , PM 2.5 10",141,Moderate
+2027-01-01,Bihar,Purnia,PM 2.5,115,Moderate
+2027-01-01,Uttar Pradesh,Raebareli,"PM , CO 10",94,Satisfactory
+2027-01-01,Chhattisgarh,Raipur,"PM , PM 10 2.5",119,Moderate
+2027-01-01,Odisha,Rairangpur,PM 2.5,150,Moderate
+2027-01-01,Andhra Pradesh,Rajamahendravaram,PM 2.5,190,Moderate
+2027-01-01,Bihar,Rajgir,PM 2.5,127,Moderate
+2027-01-01,Gujarat,Rajkot,PM 2.5,96,Satisfactory
+2027-01-01,Rajasthan,Rajsamand,PM 2.5,99,Satisfactory
+2027-01-01,Karnataka,Ramanagara,PM 10,69,Satisfactory
+2027-01-01,,Ramgarh,PM 10,107,Moderate
+2027-01-01,Madhya Pradesh,Ratlam,PM 2.5,79,Satisfactory
+2027-01-01,Uttarakhand,Rishikesh,PM 2.5,137,Moderate
+2027-01-01,Haryana,Rohtak,PM 2.5,145,Moderate
+2027-01-01,Odisha,Rourkela,"PM , PM 2.5 10",103,Moderate
+2027-01-01,Punjab,Rupnagar,PM 10,55,Satisfactory
+2027-01-01,Madhya Pradesh,Sagar,"O , PM 3 2.5",78,Satisfactory
+2027-01-01,Bihar,Saharsa,PM 10,127,Moderate
+2027-01-01,Bihar,Samastipur,PM 10,76,Satisfactory
+2027-01-01,Maharashtra,Sangli,PM 10,49,Good
+2027-01-01,Bihar,Sasaram,PM 10,37,Good
+2027-01-01,Maharashtra,Satara,PM 10,109,Moderate
+2027-01-01,Madhya Pradesh,Satna,PM 10,71,Satisfactory
+2027-01-01,Rajasthan,Sawai Madhopur,PM 10,172,Moderate
+2027-01-01,,Shamli,PM 2.5,225,Poor
+2027-01-01,,Sheohar,PM 2.5,213,Poor
+2027-01-01,Karnataka,Shivamogga,PM 10,59,Satisfactory
+2027-01-01,Rajasthan,Sikar,PM 2.5,270,Poor
+2027-01-01,Assam,Silchar,PM 10,69,Satisfactory
+2027-01-01,West Bengal,Siliguri,PM 2.5,121,Moderate
+2027-01-01,Madhya Pradesh,Singrauli,PM 10,138,Moderate
+2027-01-01,Rajasthan,Sirohi,PM 10,128,Moderate
+2027-01-01,Haryana,Sirsa,PM 2.5,271,Poor
+2027-01-01,,Sitamarhi,PM 10,124,Moderate
+2027-01-01,Assam,Sivasagar,PM 10,60,Satisfactory
+2027-01-01,Bihar,Siwan,PM 2.5,72,Satisfactory
+2027-01-01,Maharashtra,Solapur,PM 10,70,Satisfactory
+2027-01-01,Haryana,Sonipat,PM 2.5,83,Satisfactory
+2027-01-01,Rajasthan,Sri Ganganagar,PM 10,245,Poor
+2027-01-01,,Srikakulam,PM 2.5,206,Poor
+2027-01-01,Jammu and Kashmir,Srinagar,PM 10,73,Satisfactory
+2027-01-01,,Supaul,PM 2.5,258,Poor
+2027-01-01,Gujarat,Surat,PM 2.5,128,Moderate
+2027-01-01,Odisha,Talcher,PM 2.5,245,Poor
+2027-01-01,Maharashtra,Thane,PM 10,124,Moderate
+2027-01-01,Kerala,Thiruvananthapuram,PM 10,40,Good
+2027-01-01,Tamil Nadu,Thoothukudi,PM 10,40,Good
+2027-01-01,Kerala,Thrissur,PM 10,65,Satisfactory
+2027-01-01,Andhra Pradesh,Tirumala,PM 2.5,101,Moderate
+2027-01-01,Andhra Pradesh,Tirupati,PM 2.5,56,Satisfactory
+2027-01-01,Karnataka,Tumakuru,PM 10,65,Satisfactory
+2027-01-01,Chhattisgarh,Tumidih,PM 2.5,124,Moderate
+2027-01-01,Rajasthan,Udaipur,PM 2.5,205,Poor
+2027-01-01,Karnataka,Udupi,CO,81,Satisfactory
+2027-01-01,Madhya Pradesh,Ujjain,O 3,97,Satisfactory
+2027-01-01,Maharashtra,Ulhasnagar,"PM , PM 10 2.5",122,Moderate
+2027-01-01,Gujarat,Vadodara,CO,99,Satisfactory
+2027-01-01,Gujarat,Vapi,PM 10,87,Satisfactory
+2027-01-01,Uttar Pradesh,Varanasi,PM 10,110,Moderate
+2027-01-01,,Vasai-Virar,"PM , PM , CO 2.5 10",135,Moderate
+2027-01-01,Gujarat,Vatva,PM 2.5,97,Satisfactory
+2027-01-01,Andhra Pradesh,Vijayawada,"PM , PM 2.5 10",103,Moderate
+2027-01-01,Andhra Pradesh,Visakhapatnam,PM 2.5,272,Poor
+2027-01-01,Uttar Pradesh,Vrindavan,"PM , PM 10 2.5",76,Satisfactory
+2027-01-01,Karnataka,Yadgir,PM 10,69,Satisfactory
+2027-01-01,Haryana,Yamuna Nagar,PM 2.5,133,Moderate
